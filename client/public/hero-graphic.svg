@@ -1,0 +1,90 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Globe -->
+  <circle cx="300" cy="320" r="180" fill="none" stroke="#1a3a52" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Latitude lines -->
+  <ellipse cx="300" cy="320" rx="180" ry="60" fill="none" stroke="#1a3a52" stroke-width="1" opacity="0.2"/>
+  <ellipse cx="300" cy="320" rx="180" ry="120" fill="none" stroke="#1a3a52" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Longitude lines -->
+  <ellipse cx="300" cy="320" rx="60" ry="180" fill="none" stroke="#1a3a52" stroke-width="1" opacity="0.2"/>
+  <ellipse cx="300" cy="320" rx="120" ry="180" fill="none" stroke="#1a3a52" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Continents (simplified shapes) -->
+  <path d="M 250 280 Q 270 260 290 280 Q 310 300 330 290 Q 350 280 360 300 L 350 320 Q 340 340 320 330 Q 300 320 280 330 Q 260 340 250 320 Z" 
+        fill="#2d5a3d" opacity="0.4"/>
+  <path d="M 200 350 Q 220 340 240 350 Q 260 360 250 380 Q 240 400 220 390 Q 200 380 200 350 Z" 
+        fill="#2d5a3d" opacity="0.4"/>
+  <path d="M 340 360 Q 360 350 380 360 Q 400 370 390 390 Q 380 410 360 400 Q 340 390 340 360 Z" 
+        fill="#2d5a3d" opacity="0.4"/>
+  
+  <!-- Camera (simplified professional broadcast camera) -->
+  <g transform="translate(280, 180)">
+    <!-- Camera body -->
+    <rect x="0" y="0" width="60" height="40" rx="4" fill="#1a1a1a" stroke="#333" stroke-width="2"/>
+    <!-- Lens -->
+    <circle cx="-15" cy="20" r="18" fill="#2a2a2a" stroke="#444" stroke-width="2"/>
+    <circle cx="-15" cy="20" r="12" fill="#1a3a52" opacity="0.6"/>
+    <circle cx="-15" cy="20" r="6" fill="#0a1a2a"/>
+    <!-- Viewfinder -->
+    <rect x="50" y="5" width="20" height="15" rx="2" fill="#2a2a2a" stroke="#444" stroke-width="1"/>
+    <!-- Handle -->
+    <path d="M 30 0 Q 30 -15 45 -15 L 55 -15 Q 60 -15 60 -10 L 60 0" 
+          fill="none" stroke="#333" stroke-width="2"/>
+  </g>
+  
+  <!-- Signal waves radiating from camera -->
+  <!-- Wave 1 - to top right -->
+  <path d="M 320 200 Q 380 160 440 120" 
+        fill="none" stroke="#d4af37" stroke-width="2" opacity="0.6" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="440" cy="120" r="4" fill="#d4af37" opacity="0.8"/>
+  
+  <!-- Wave 2 - to right -->
+  <path d="M 340 210 Q 420 210 500 210" 
+        fill="none" stroke="#d4af37" stroke-width="2" opacity="0.6" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="500" cy="210" r="4" fill="#d4af37" opacity="0.8"/>
+  
+  <!-- Wave 3 - to bottom right -->
+  <path d="M 330 220 Q 400 280 470 340" 
+        fill="none" stroke="#2d5a3d" stroke-width="2" opacity="0.6" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="470" cy="340" r="4" fill="#2d5a3d" opacity="0.8"/>
+  
+  <!-- Wave 4 - to left -->
+  <path d="M 280 210 Q 200 210 120 210" 
+        fill="none" stroke="#d4af37" stroke-width="2" opacity="0.6" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1.3s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="120" cy="210" r="4" fill="#d4af37" opacity="0.8"/>
+  
+  <!-- Wave 5 - to top left -->
+  <path d="M 290 200 Q 230 160 170 120" 
+        fill="none" stroke="#2d5a3d" stroke-width="2" opacity="0.6" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="170" cy="120" r="4" fill="#2d5a3d" opacity="0.8"/>
+  
+  <!-- Wave 6 - to bottom left -->
+  <path d="M 285 220 Q 220 280 150 340" 
+        fill="none" stroke="#d4af37" stroke-width="2" opacity="0.6" stroke-dasharray="5,5">
+    <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1.6s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="150" cy="340" r="4" fill="#d4af37" opacity="0.8"/>
+  
+  <!-- Additional curved waves for elegance -->
+  <path d="M 310 200 Q 350 100 420 80" 
+        fill="none" stroke="#1a3a52" stroke-width="1.5" opacity="0.4" stroke-dasharray="3,3">
+    <animate attributeName="stroke-dashoffset" from="0" to="6" dur="2s" repeatCount="indefinite"/>
+  </path>
+  
+  <path d="M 300 200 Q 260 100 190 80" 
+        fill="none" stroke="#1a3a52" stroke-width="1.5" opacity="0.4" stroke-dasharray="3,3">
+    <animate attributeName="stroke-dashoffset" from="0" to="6" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+</svg>
+
