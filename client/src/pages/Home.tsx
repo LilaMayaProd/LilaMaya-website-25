@@ -1,13 +1,9 @@
-import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useEffect } from "react";
+import Navigation from "@/components/Navigation";
 
 export default function Home() {
-  const { language, setLanguage, t } = useLanguage();
-
-  const toggleLanguage = () => {
-    setLanguage(language === 'fr' ? 'en' : 'fr');
-  };
+  const { t } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,16 +16,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen relative overflow-hidden">
-      {/* Language toggle button - top right */}
-      <div className="absolute top-6 right-6 z-20">
-        <Button 
-          onClick={toggleLanguage}
-          variant="outline"
-          className="bg-background/80 backdrop-blur-sm border-primary/30 hover:bg-primary/10 hover:border-primary text-foreground font-semibold"
-        >
-          {t('switch_language')}
-        </Button>
-      </div>
+      <Navigation />
 
       {/* Hero graphic - fixed position so it stays while scrolling */}
       <div className="fixed top-0 right-0 w-[700px] h-[700px] opacity-80 pointer-events-none z-0">
