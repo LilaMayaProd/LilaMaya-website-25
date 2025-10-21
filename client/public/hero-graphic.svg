@@ -1,200 +1,195 @@
-<svg width="700" height="700" viewBox="0 0 700 700" xmlns="http://www.w3.org/2000/svg">
-  <!-- Glow effects -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="700" height="500">
   <defs>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+    <!-- Enhanced neon glow filters -->
+    <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="3"/>
+      </feComponentTransfer>
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
+        <feMergeNode/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="strongGlow">
-      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+    
+    <filter id="strongNeonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="12"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="4"/>
+      </feComponentTransfer>
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
+        <feMergeNode/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
+
+  <!-- Globe with neon purple -->
+  <circle cx="350" cy="230" r="140" fill="none" stroke="#b030ff" stroke-width="3" opacity="0.6" filter="url(#neonGlow)"/>
+  <circle cx="350" cy="230" r="120" fill="none" stroke="#d060ff" stroke-width="2" opacity="0.4" filter="url(#neonGlow)"/>
   
-  <!-- Globe - BRIGHT PURPLE -->
-  <circle cx="350" cy="370" r="200" fill="none" stroke="#c084fc" stroke-width="4" opacity="0.9" filter="url(#strongGlow)"/>
+  <!-- Latitude lines - neon purple -->
+  <ellipse cx="350" cy="230" rx="140" ry="40" fill="none" stroke="#c040ff" stroke-width="1.5" opacity="0.5" filter="url(#neonGlow)"/>
+  <ellipse cx="350" cy="230" rx="140" ry="80" fill="none" stroke="#c040ff" stroke-width="1.5" opacity="0.5" filter="url(#neonGlow)"/>
+  <line x1="210" y1="230" x2="490" y2="230" stroke="#c040ff" stroke-width="1.5" opacity="0.5" filter="url(#neonGlow)"/>
   
-  <!-- Latitude lines - BRIGHT PURPLE -->
-  <ellipse cx="350" cy="370" rx="200" ry="70" fill="none" stroke="#c084fc" stroke-width="3" opacity="0.7" filter="url(#glow)"/>
-  <ellipse cx="350" cy="370" rx="200" ry="140" fill="none" stroke="#c084fc" stroke-width="3" opacity="0.7" filter="url(#glow)"/>
+  <!-- Longitude lines - neon purple -->
+  <ellipse cx="350" cy="230" rx="40" ry="140" fill="none" stroke="#c040ff" stroke-width="1.5" opacity="0.5" filter="url(#neonGlow)"/>
+  <ellipse cx="350" cy="230" rx="80" ry="140" fill="none" stroke="#c040ff" stroke-width="1.5" opacity="0.5" filter="url(#neonGlow)"/>
   
-  <!-- Longitude lines - BRIGHT PURPLE -->
-  <ellipse cx="350" cy="370" rx="70" ry="200" fill="none" stroke="#c084fc" stroke-width="3" opacity="0.7" filter="url(#glow)"/>
-  <ellipse cx="350" cy="370" rx="140" ry="200" fill="none" stroke="#c084fc" stroke-width="3" opacity="0.7" filter="url(#glow)"/>
+  <!-- Continents - bright neon purple -->
+  <path d="M 280 200 Q 300 180 320 195 L 335 185 Q 345 190 340 205 L 330 220 Q 315 225 300 215 Z" 
+        fill="#e080ff" opacity="0.8" filter="url(#neonGlow)"/>
+  <path d="M 360 250 Q 385 240 400 255 L 410 245 Q 425 250 420 270 L 405 285 Q 385 290 370 275 Z" 
+        fill="#e080ff" opacity="0.8" filter="url(#neonGlow)"/>
+  <path d="M 320 270 Q 330 260 345 265 L 350 280 Q 340 290 325 285 Z" 
+        fill="#e080ff" opacity="0.8" filter="url(#neonGlow)"/>
   
-  <!-- Continents (simplified shapes) with BRIGHT PURPLE -->
-  <path d="M 290 320 Q 320 290 350 320 Q 380 350 420 340 Q 450 330 460 360 L 440 390 Q 420 420 380 400 Q 340 380 310 400 Q 280 410 290 370 Z" 
-        fill="#a855f7" opacity="0.8" filter="url(#strongGlow)"/>
-  <path d="M 220 400 Q 250 380 280 400 Q 310 420 290 450 Q 270 480 240 460 Q 210 440 220 400 Z" 
-        fill="#a855f7" opacity="0.8" filter="url(#strongGlow)"/>
-  <path d="M 400 410 Q 430 390 470 410 Q 500 430 480 470 Q 460 500 420 480 Q 390 460 400 410 Z" 
-        fill="#a855f7" opacity="0.8" filter="url(#strongGlow)"/>
+  <!-- Camera/broadcast device - neon purple with yellow accents -->
+  <rect x="330" y="215" width="40" height="30" rx="4" fill="#b030ff" stroke="#f4af1b" stroke-width="2" filter="url(#strongNeonGlow)"/>
+  <circle cx="350" cy="230" r="8" fill="#f4af1b" filter="url(#strongNeonGlow)"/>
+  <circle cx="350" cy="230" r="4" fill="#e080ff" filter="url(#strongNeonGlow)"/>
+  <rect x="368" y="225" width="12" height="10" fill="#d060ff" filter="url(#neonGlow)"/>
   
-  <!-- Camera (professional broadcast camera) - BRIGHT PURPLE -->
-  <g transform="translate(320, 200)" filter="url(#strongGlow)">
-    <!-- Camera body -->
-    <rect x="0" y="0" width="70" height="50" rx="5" fill="#4c1d95" stroke="#c084fc" stroke-width="3"/>
-    <rect x="5" y="5" width="60" height="40" rx="3" fill="#5b21b6"/>
-    
-    <!-- Lens -->
-    <circle cx="-20" cy="25" r="22" fill="#5b21b6" stroke="#c084fc" stroke-width="3"/>
-    <circle cx="-20" cy="25" r="16" fill="#a855f7" opacity="0.9"/>
-    <circle cx="-20" cy="25" r="10" fill="#7c3aed"/>
-    <circle cx="-25" cy="20" r="4" fill="#e9d5ff" opacity="1"/>
-    
-    <!-- Viewfinder -->
-    <rect x="58" y="8" width="25" height="18" rx="3" fill="#5b21b6" stroke="#c084fc" stroke-width="2"/>
-    <rect x="61" y="11" width="19" height="12" rx="2" fill="#a855f7" opacity="0.7"/>
-    
-    <!-- Handle -->
-    <path d="M 35 0 Q 35 -18 52 -18 L 65 -18 Q 72 -18 72 -12 L 72 0" 
-          fill="none" stroke="#c084fc" stroke-width="3"/>
-    
-    <!-- Mic mount -->
-    <rect x="30" y="-5" width="8" height="8" rx="2" fill="#4c1d95" stroke="#c084fc" stroke-width="2"/>
-  </g>
-  
-  <!-- Main Signal waves radiating OUTWARD from camera - FLOWING OUT -->
+  <!-- Antenna -->
+  <line x1="350" y1="215" x2="350" y2="195" stroke="#f4af1b" stroke-width="2" filter="url(#strongNeonGlow)"/>
+  <circle cx="350" cy="195" r="4" fill="#f4af1b" filter="url(#strongNeonGlow)"/>
+
+  <!-- Signal waves radiating outward - neon colors -->
   <!-- Wave 1 - to top right -->
   <path d="M 370 225 Q 450 170 540 120" 
-        fill="none" stroke="#fbbf24" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#f4af1b" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3s" repeatCount="indefinite"/>
   </path>
-  <circle cx="540" cy="120" r="8" fill="#fbbf24" filter="url(#strongGlow)">
+  <circle cx="540" cy="120" r="8" fill="#f4af1b" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 2 - to right -->
   <path d="M 390 230 Q 490 230 590 230" 
-        fill="none" stroke="#c084fc" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#d060ff" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
   </path>
-  <circle cx="590" cy="230" r="8" fill="#c084fc" filter="url(#strongGlow)">
+  <circle cx="590" cy="230" r="8" fill="#d060ff" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 3 - to bottom right -->
   <path d="M 380 240 Q 470 320 560 400" 
-        fill="none" stroke="#fbbf24" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#f4af1b" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="4s" begin="0.6s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="4s" begin="0.6s" repeatCount="indefinite"/>
   </path>
-  <circle cx="560" cy="400" r="8" fill="#fbbf24" filter="url(#strongGlow)">
+  <circle cx="560" cy="400" r="8" fill="#f4af1b" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="4s" begin="0.6s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 4 - to left -->
   <path d="M 320 230 Q 220 230 120 230" 
-        fill="none" stroke="#c084fc" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#d060ff" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
   </path>
-  <circle cx="120" cy="230" r="8" fill="#c084fc" filter="url(#strongGlow)">
+  <circle cx="120" cy="230" r="8" fill="#d060ff" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 5 - to top left -->
   <path d="M 330 220 Q 250 170 160 120" 
-        fill="none" stroke="#fbbf24" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#f4af1b" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" begin="1.2s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3.8s" begin="1.2s" repeatCount="indefinite"/>
   </path>
-  <circle cx="160" cy="120" r="8" fill="#fbbf24" filter="url(#strongGlow)">
+  <circle cx="160" cy="120" r="8" fill="#f4af1b" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" begin="1.2s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 6 - to bottom left -->
   <path d="M 325 240 Q 250 320 160 400" 
-        fill="none" stroke="#c084fc" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#d060ff" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
   </path>
-  <circle cx="160" cy="400" r="8" fill="#c084fc" filter="url(#strongGlow)">
+  <circle cx="160" cy="400" r="8" fill="#d060ff" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 7 - diagonal down -->
   <path d="M 350 240 Q 350 320 350 450" 
-        fill="none" stroke="#fbbf24" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#f4af1b" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="1.8s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3.4s" begin="1.8s" repeatCount="indefinite"/>
   </path>
-  <circle cx="350" cy="450" r="8" fill="#fbbf24" filter="url(#strongGlow)">
+  <circle cx="350" cy="450" r="8" fill="#f4af1b" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="1.8s" repeatCount="indefinite"/>
   </circle>
-  
+
   <!-- Wave 8 - diagonal up -->
   <path d="M 350 220 Q 350 150 350 80" 
-        fill="none" stroke="#c084fc" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongGlow)">
+        fill="none" stroke="#d060ff" stroke-width="4" opacity="0" stroke-dasharray="10,6" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.3s" begin="2.1s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="200" dur="3.3s" begin="2.1s" repeatCount="indefinite"/>
   </path>
-  <circle cx="350" cy="80" r="8" fill="#c084fc" filter="url(#strongGlow)">
+  <circle cx="350" cy="80" r="8" fill="#d060ff" filter="url(#strongNeonGlow)">
     <animate attributeName="opacity" values="0;1;1;0" dur="3.3s" begin="2.1s" repeatCount="indefinite"/>
   </circle>
-  
-  <!-- Additional random dynamic waves around the globe -->
+
+  <!-- Random waves around the globe - neon purple and yellow -->
   <!-- Random wave 1 -->
   <path d="M 280 300 Q 200 280 150 250" 
-        fill="none" stroke="#a855f7" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="4.5s" begin="0.5s" repeatCount="indefinite"/>
+        fill="none" stroke="#b030ff" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.5s" begin="0.5s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="4.5s" begin="0.5s" repeatCount="indefinite"/>
   </path>
   
   <!-- Random wave 2 -->
   <path d="M 420 350 Q 520 330 600 310" 
-        fill="none" stroke="#a855f7" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="5s" begin="1s" repeatCount="indefinite"/>
+        fill="none" stroke="#b030ff" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="5s" begin="1s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="5s" begin="1s" repeatCount="indefinite"/>
   </path>
   
   <!-- Random wave 3 -->
   <path d="M 300 420 Q 250 500 200 560" 
-        fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="4.2s" begin="1.5s" repeatCount="indefinite"/>
+        fill="none" stroke="#f4af1b" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.2s" begin="1.5s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="4.2s" begin="1.5s" repeatCount="indefinite"/>
   </path>
   
   <!-- Random wave 4 -->
   <path d="M 400 420 Q 480 490 540 550" 
-        fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="4.8s" begin="2s" repeatCount="indefinite"/>
+        fill="none" stroke="#f4af1b" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.8s" begin="2s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="4.8s" begin="2s" repeatCount="indefinite"/>
   </path>
   
   <!-- Random wave 5 -->
-  <path d="M 360 220 Q 420 100 520 60" 
-        fill="none" stroke="#a855f7" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="5.2s" begin="2.5s" repeatCount="indefinite"/>
+  <path d="M 380 150 Q 450 100 520 60" 
+        fill="none" stroke="#d060ff" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="5.2s" begin="2.5s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="5.2s" begin="2.5s" repeatCount="indefinite"/>
   </path>
   
   <!-- Random wave 6 -->
-  <path d="M 340 220 Q 280 100 180 60" 
-        fill="none" stroke="#a855f7" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="4.6s" begin="3s" repeatCount="indefinite"/>
+  <path d="M 320 150 Q 250 100 180 60" 
+        fill="none" stroke="#d060ff" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.6s" begin="3s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="4.6s" begin="3s" repeatCount="indefinite"/>
   </path>
   
-  <!-- Random wave 7 - curved around globe -->
-  <path d="M 250 370 Q 180 350 120 360" 
-        fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="4.4s" begin="0.8s" repeatCount="indefinite"/>
+  <!-- Random wave 7 -->
+  <path d="M 260 240 Q 180 250 100 260" 
+        fill="none" stroke="#e080ff" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.4s" begin="0.8s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="4.4s" begin="0.8s" repeatCount="indefinite"/>
   </path>
   
-  <!-- Random wave 8 - curved around globe -->
-  <path d="M 450 370 Q 530 380 600 360" 
-        fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="5.5s" begin="1.3s" repeatCount="indefinite"/>
+  <!-- Random wave 8 -->
+  <path d="M 440 220 Q 520 210 600 200" 
+        fill="none" stroke="#e080ff" stroke-width="2.5" opacity="0" stroke-dasharray="6,4" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="5.5s" begin="1.3s" repeatCount="indefinite"/>
     <animate attributeName="stroke-dashoffset" from="0" to="100" dur="5.5s" begin="1.3s" repeatCount="indefinite"/>
   </path>
 </svg>
