@@ -267,6 +267,7 @@ export default function Growth() {
           </Link>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

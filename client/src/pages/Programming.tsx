@@ -224,6 +224,7 @@ export default function Programming() {
           </Link>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

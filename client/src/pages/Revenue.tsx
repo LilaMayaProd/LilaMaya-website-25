@@ -290,6 +290,7 @@ export default function Revenue() {
           </Link>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

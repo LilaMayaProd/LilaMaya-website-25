@@ -176,6 +176,7 @@ export default function HowItWorks() {
           </Link>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

@@ -234,6 +234,7 @@ export default function Engagement() {
           </Link>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

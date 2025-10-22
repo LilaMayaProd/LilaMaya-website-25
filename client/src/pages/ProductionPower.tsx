@@ -190,6 +190,7 @@ export default function ProductionPower() {
           </Link>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }
