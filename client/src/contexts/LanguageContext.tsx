@@ -28,7 +28,7 @@ const translations: Record<Language, Translations> = {
     
     // Transformation section
     transformation_headline: 'Passez en direct en quelques jours, pas en mois',
-    transformation_description: 'Les systèmes de production multi-caméras ont traditionnellement nécessité des mois de planification et d investissements massifs. LilaMaya change la donne en donnant aux organisations culturelles la possibilité d acquérir des systèmes de production complets, des capacités dédiées, ou les deux — en quelques semaines seulement.',
+    transformation_description: 'Les systèmes de production multi-caméras ont traditionnellement nécessité des mois de planification et d\'investissements massifs. LilaMaya simplifie les choses — en aidant les organisations culturelles et les salles à mettre en place des systèmes de diffusion complets ou un support de production à la demande en quelques semaines seulement.',
     
     // Capabilities section
     capabilities_headline: 'Conçu Pour Transformer Les Espaces En Studios',
@@ -483,7 +483,7 @@ const translations: Record<Language, Translations> = {
     
     // Transformation section
     transformation_headline: 'Go live in days, not months',
-    transformation_description: 'Multi-camera production systems have traditionally taken months of planning and massive investment. LilaMaya is changing that by giving cultural organizations the chance to acquire complete production systems, dedicated capacity, or both — in as little as weeks.',
+    transformation_description: 'Multi-camera production systems have traditionally taken months of planning and massive investment. LilaMaya makes it simple — helping cultural organisations and venues set up complete broadcast systems or on-demand production support in just a few weeks.',
     
     // Capabilities section
     capabilities_headline: 'Designed To Transform Spaces Into Studios',
