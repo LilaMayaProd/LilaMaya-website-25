@@ -440,6 +440,10 @@ const translations: Record<Language, Translations> = {
     
     contact_response_title: 'Temps De Réponse',
     contact_response_description: 'Nous nous efforçons de répondre à toutes les demandes dans les 48 heures. Pour les demandes urgentes, veuillez l\'indiquer dans votre message.',
+    
+    // Footer
+    footer_tagline: 'Paris',
+    footer_copyright: '© 2025 LilaMaya Productions',
   },
   en: {
     // Navigation
@@ -874,6 +878,10 @@ const translations: Record<Language, Translations> = {
     
     contact_response_title: 'Response Time',
     contact_response_description: 'We strive to respond to all inquiries within 48 hours. For urgent requests, please indicate this in your message.',
+    
+    // Footer
+    footer_tagline: 'Paris',
+    footer_copyright: '© 2025 LilaMaya Productions',
   },
 };
 

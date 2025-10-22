@@ -1,5 +1,6 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import Navigation from '@/components/Navigation';
+import Footer from '@/components/Footer';
 import { useEffect } from 'react';
 
 export default function Home() {
@@ -170,6 +171,7 @@ export default function Home() {
           </div>
         </section>
       </main>
+      <Footer />
     </div>
   );
 }
