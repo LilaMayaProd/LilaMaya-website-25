@@ -440,6 +440,14 @@ const translations: Record<Language, Translations> = {
     
     contact_response_title: 'Temps De Réponse',
     contact_response_description: 'Nous nous efforçons de répondre à toutes les demandes dans les 48 heures. Pour les demandes urgentes, veuillez l\'indiquer dans votre message.',
+    
+    // Footer
+    footer_tagline_1: 'Reviving an increasingly dead internet.',
+    footer_tagline_2: 'Reclaiming technology for culture, creativity, and human connection.',
+    footer_location: 'Based in Paris — collaborating across Europe and the world.',
+    footer_quick_links: 'Liens Rapides',
+    footer_contact_label: 'Contactez-Nous',
+    footer_copyright: '© 2025 LilaMaya Productions — Tous Droits Réservés',
   },
   en: {
     // Navigation
@@ -874,6 +882,14 @@ const translations: Record<Language, Translations> = {
     
     contact_response_title: 'Response Time',
     contact_response_description: 'We strive to respond to all inquiries within 48 hours. For urgent requests, please indicate this in your message.',
+    
+    // Footer
+    footer_tagline_1: 'Reviving an increasingly dead internet.',
+    footer_tagline_2: 'Reclaiming technology for culture, creativity, and human connection.',
+    footer_location: 'Based in Paris — collaborating across Europe and the world.',
+    footer_quick_links: 'Quick Links',
+    footer_contact_label: 'Contact Us',
+    footer_copyright: '© 2025 LilaMaya Productions — All Rights Reserved',
   },
 };
 

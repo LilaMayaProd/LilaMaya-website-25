@@ -1,3 +1,4 @@
+import Footer from '@/components/Footer';
 import Navigation from '@/components/Navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Link } from 'wouter';
@@ -24,7 +25,8 @@ export default function About() {
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
             {t('about_hero_p2')}
           </p>
-        </div>
+              <Footer />
+    </div>
       </section>
 
       {/* What We Do Section */}
@@ -37,8 +39,10 @@ export default function About() {
             <p>{t('about_what_p1')}</p>
             <p>{t('about_what_p2')}</p>
             <p>{t('about_what_p3')}</p>
-          </div>
-        </div>
+                <Footer />
+    </div>
+              <Footer />
+    </div>
       </section>
 
       {/* Why We Exist Section */}
@@ -50,8 +54,10 @@ export default function About() {
           <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
             <p>{t('about_why_p1')}</p>
             <p>{t('about_why_p2')}</p>
-          </div>
-        </div>
+                <Footer />
+    </div>
+              <Footer />
+    </div>
       </section>
 
       {/* Philosophy Section */}
@@ -69,10 +75,13 @@ export default function About() {
                 <p className="text-gray-300">
                   {t(`about_philosophy_${num}_desc`)}
                 </p>
-              </div>
+                    <Footer />
+    </div>
             ))}
-          </div>
-        </div>
+                <Footer />
+    </div>
+              <Footer />
+    </div>
       </section>
 
       {/* Vision Section */}
@@ -87,8 +96,10 @@ export default function About() {
             <p>{t('about_vision_p3')}</p>
             <p className="text-xl font-semibold text-yellow-400">{t('about_vision_p4')}</p>
             <p>{t('about_vision_p5')}</p>
-          </div>
-        </div>
+                <Footer />
+    </div>
+              <Footer />
+    </div>
       </section>
 
       {/* Careers Section */}
@@ -101,14 +112,17 @@ export default function About() {
             <p>{t('about_careers_p1')}</p>
             <p>{t('about_careers_p2')}</p>
             <p>{t('about_careers_p3')}</p>
-          </div>
+                <Footer />
+    </div>
           <Link href="/contact">
             <a className="inline-block bg-yellow-400 hover:bg-yellow-500 text-blue-950 font-bold py-4 px-8 rounded-lg text-lg transition-all transform hover:scale-105">
               {t('about_careers_button')}
             </a>
           </Link>
-        </div>
+              <Footer />
+    </div>
       </section>
+          <Footer />
     </div>
   );
 }
