@@ -260,9 +260,9 @@ const translations: Record<Language, Translations> = {
     revenue_cta_description: 'Découvrez comment LilaMaya peut débloquer de nouvelles sources de revenus pour votre organisation.',
     
     // Growth page
-    growth_hero_title: 'D une scène à un réseau culturel partagé',
-    growth_hero_subtitle: 'Lorsqu une salle locale, une association culturelle ou une organisation rejoint LilaMaya, elle ne commence pas seulement à diffuser — elle devient partie d une communauté connectée et collaborative.',
-    growth_hero_description: 'Chaque diffusion renforce la visibilité de l artiste, de l organisation et de la ville qu elle représente. Ensemble, ils forment un nouveau réseau culturel : un circuit vivant de créativité qui traverse les frontières, les langues et les générations.',
+    growth_hero_title: 'D\'une scène à un réseau culturel partagé',
+    growth_hero_subtitle: 'Lorsqu\'une salle locale, une association culturelle ou une organisation rejoint LilaMaya, elle ne commence pas seulement à diffuser — elle devient partie d\'une communauté connectée et collaborative.',
+    growth_hero_description: 'Chaque diffusion renforce la visibilité de l\'artiste, de l\'organisation et de la ville qu\'elle représente. Ensemble, ils forment un nouveau réseau culturel : un circuit vivant de créativité qui traverse les frontières, les langues et les générations.',
     growth_hero_mission: 'Notre objectif est simple : faire de chaque événement culturel une partie de quelque chose de plus grand — quelque chose de vu, partagé et valorisé bien au-delà de ses murs.',
     
     growth_capabilities_title: 'Croissance et Visibilité du Réseau',
