@@ -320,6 +320,65 @@ const translations: Record<Language, Translations> = {
     
     growth_cta_title: 'Prêt à rejoindre un réseau culturel en croissance ?',
     growth_cta_description: 'Découvrez comment LilaMaya peut amplifier votre visibilité et connecter votre organisation à une communauté mondiale.',
+    
+    // How It Works page
+    how_hero_title: 'Du Premier Contact à la Première Diffusion',
+    how_hero_subtitle: 'LilaMaya a été conçu pour rendre le chemin de la première conversation à votre premier live stream simple, guidé et sans stress.',
+    how_hero_description: 'Chaque étape est soutenue par notre équipe — donc même sans formation technique, vous vous sentirez en confiance pour passer en direct.',
+    
+    how_step1_title: 'Découverte et Consultation',
+    how_step1_desc: 'Nous commençons par comprendre vos objectifs, votre espace et votre public lors d un appel de consultation amical.',
+    how_step2_title: 'Revue du Site et Plan d Installation',
+    how_step2_desc: 'Nous effectuons une revue simple sur site ou à distance pour comprendre l acoustique, l éclairage et la connectivité Internet.',
+    how_step3_title: 'Installation et Intégration du Système',
+    how_step3_desc: 'Nos techniciens installent et configurent votre système — incluant caméras PTZ ou 4K, microphones et logiciel de contrôle.',
+    how_step4_title: 'Accès et Formation',
+    how_step4_desc: 'Chaque organisation reçoit un accès sécurisé au Portail LilaMaya — une plateforme simple et intuitive pour démarrer les diffusions.',
+    how_step5_title: 'Passage en Direct',
+    how_step5_desc: 'Votre première diffusion est assistée par un producteur LilaMaya pour garantir que tout se déroule parfaitement.',
+    how_step6_title: 'Support Technique Continu',
+    how_step6_desc: 'Nous fournissons une maintenance à distance, des mises à jour et un dépannage — rapidement et sans perturbation.',
+    how_step7_title: 'Support Créatif et de Programmation (Optionnel)',
+    how_step7_desc: 'Notre équipe créative peut aider avec de nouvelles idées d émissions, la planification de contenu et la formation des animateurs.',
+    how_step8_title: 'Revues de Revenus et de Performance',
+    how_step8_desc: 'Nous nous réunissons périodiquement pour examiner vos données de performance et résultats de revenus.',
+    how_step9_title: 'Intégration Communautaire et Réseau',
+    how_step9_desc: 'Vos événements peuvent être mis en vedette sur des chaînes culturelles partagées et promus de manière croisée avec des organisations partenaires.',
+    how_step10_title: 'Croissance Continue et Support à Long Terme',
+    how_step10_desc: 'Au fil du temps, votre équipe développe les compétences pour gérer des productions complètes de manière indépendante.',
+    
+    how_expect: 'Ce à quoi vous pouvez vous attendre :',
+    
+    how_detail1_title: '1. Découverte et Consultation',
+    how_detail1_p1: 'Nous commençons par un appel de consultation amical où vous nous parlez de votre salle, de votre programmation et de votre communauté.',
+    how_detail1_p2: 'Nous traduisons vos ambitions créatives en un plan numérique réaliste et évolutif qui correspond à votre budget et à votre niveau de confort technique.',
+    how_detail1_bullet1: 'Un aperçu clair de la façon dont le streaming pourrait fonctionner pour votre organisation',
+    how_detail1_bullet2: 'Discussion honnête sur l équipement ou le soutien que vous pourriez déjà avoir',
+    how_detail1_bullet3: 'Un aperçu personnalisé des prochaines étapes',
+    how_detail1_bullet4: 'Pas de jargon. Pas de pression. Juste de la clarté sur la façon de rendre votre travail visible au monde.',
+    
+    how_detail2_title: '2. Revue du Site et Plan d Installation',
+    how_detail2_p1: 'Nous effectuons une revue simple sur site ou à distance pour comprendre l acoustique, l éclairage et la connectivité Internet.',
+    how_detail2_p2: 'À partir de là, nous préparons un plan d installation concis montrant ce qui sera installé, comment cela s intègre dans votre espace existant et à quoi ressemble le calendrier.',
+    how_detail2_bullet1: 'Recommandations pour le placement idéal des caméras et la configuration audio',
+    how_detail2_bullet2: 'Suggestions pour optimiser votre équipement actuel',
+    how_detail2_bullet3: 'Un calendrier proposé pour l installation et la formation',
+    
+    how_detail3_title: '3. Installation et Intégration du Système',
+    how_detail3_p1: 'Nos techniciens installent et configurent votre système — incluant généralement des caméras PTZ ou 4K, des microphones et un logiciel de contrôle.',
+    how_detail3_p2: 'Dans la mesure du possible, nous réutilisons et améliorons ce que vous possédez déjà.',
+    how_detail3_p3: 'Chaque configuration est testée en direct pour garantir un fonctionnement fluide dès le premier jour.',
+    how_detail3_bullet1: 'Installation professionnelle adaptée à votre espace',
+    how_detail3_bullet2: 'Éclairage prédéfini, angles de caméra et modèles graphiques',
+    how_detail3_bullet3: 'Une démonstration rapide en personne avant notre départ',
+    how_detail3_bullet4: 'En quelques jours, votre salle est prête à passer en direct avec la qualité d un studio professionnel.',
+    
+    how_ongoing_title: 'Support Continu et Croissance',
+    how_ongoing_p1: 'Après votre première diffusion, nous restons à vos côtés. De la maintenance technique aux revues créatives, de l intégration réseau aux rapports de performance — LilaMaya est votre partenaire à long terme.',
+    how_ongoing_p2: 'Au fil du temps, votre équipe gagne en confiance, en capacité et en indépendance, tout en ayant toujours accès à notre soutien créatif et technique. Vous construisez des audiences, renforcez les partenariats locaux et créez un héritage numérique permanent pour la culture de votre ville.',
+    
+    how_cta_title: 'Prêt à commencer votre parcours de diffusion ?',
+    how_cta_description: 'Contactez-nous pour découvrir comment votre organisation peut obtenir une consultation et un plan d installation personnalisés.',
   },
   en: {
     // Navigation
@@ -634,6 +693,65 @@ const translations: Record<Language, Translations> = {
     
     growth_cta_title: 'Ready to join a growing cultural network?',
     growth_cta_description: 'Discover how LilaMaya can amplify your visibility and connect your organisation to a global community.',
+    
+    // How It Works page
+    how_hero_title: 'From First Contact to First Broadcast',
+    how_hero_subtitle: 'LilaMaya was designed to make the path from first conversation to your first live stream simple, guided, and stress-free.',
+    how_hero_description: 'Every step is supported by our team — so even without a technical background, you\'ll feel confident going live.',
+    
+    how_step1_title: 'Discovery & Consultation',
+    how_step1_desc: 'We begin by understanding your goals, your space, and your audience through a friendly consultation call.',
+    how_step2_title: 'Site Review & Setup Plan',
+    how_step2_desc: 'We conduct a simple on-site or remote review to understand acoustics, lighting, and internet connectivity.',
+    how_step3_title: 'Installation & System Integration',
+    how_step3_desc: 'Our technicians install and configure your system — typically including PTZ or 4K cameras, microphones, and control software.',
+    how_step4_title: 'Access & Training',
+    how_step4_desc: 'Each organisation receives a secure login to the LilaMaya Portal — a simple, intuitive platform to start broadcasts.',
+    how_step5_title: 'Going Live',
+    how_step5_desc: 'Your first stream is assisted by a LilaMaya producer to ensure everything runs perfectly.',
+    how_step6_title: 'Ongoing Technical Support',
+    how_step6_desc: 'We provide remote maintenance, updates, and troubleshooting — quickly and without disruption.',
+    how_step7_title: 'Creative & Programming Support (Optional)',
+    how_step7_desc: 'Our creative team can assist with new show ideas, content planning, and host training.',
+    how_step8_title: 'Revenue & Performance Reviews',
+    how_step8_desc: 'We meet periodically to review your performance data and revenue results.',
+    how_step9_title: 'Community & Network Integration',
+    how_step9_desc: 'Your events can be featured on shared cultural channels and cross-promoted with partner organisations.',
+    how_step10_title: 'Continuous Growth & Long-Term Support',
+    how_step10_desc: 'Over time, your team develops the skills to run full productions independently.',
+    
+    how_expect: 'What you can expect:',
+    
+    how_detail1_title: '1. Discovery & Consultation',
+    how_detail1_p1: 'We begin with a friendly consultation call where you tell us about your venue, your programming, and your community.',
+    how_detail1_p2: 'We translate your creative ambitions into a realistic, scalable digital plan that fits your budget and technical comfort level.',
+    how_detail1_bullet1: 'A clear overview of how streaming could work for your organisation',
+    how_detail1_bullet2: 'Honest discussion of what equipment or support you may already have',
+    how_detail1_bullet3: 'A personalised outline of next steps',
+    how_detail1_bullet4: 'No jargon. No pressure. Just clarity about how to make your work visible to the world.',
+    
+    how_detail2_title: '2. Site Review & Setup Plan',
+    how_detail2_p1: 'We conduct a simple on-site or remote review to understand acoustics, lighting, and internet connectivity.',
+    how_detail2_p2: 'From there, we prepare a concise setup plan showing what will be installed, how it fits within your existing space, and what the timeline looks like.',
+    how_detail2_bullet1: 'Recommendations for ideal camera placement and audio setup',
+    how_detail2_bullet2: 'Suggestions to optimise your current equipment',
+    how_detail2_bullet3: 'A proposed schedule for installation and training',
+    
+    how_detail3_title: '3. Installation & System Integration',
+    how_detail3_p1: 'Our technicians install and configure your system — typically including PTZ or 4K cameras, microphones, and control software.',
+    how_detail3_p2: 'Where possible, we reuse and enhance what you already own.',
+    how_detail3_p3: 'Every setup is tested live to ensure smooth operation from day one.',
+    how_detail3_bullet1: 'Professional installation tailored to your space',
+    how_detail3_bullet2: 'Pre-set lighting, camera angles, and graphic templates',
+    how_detail3_bullet3: 'A quick in-person demonstration before we leave',
+    how_detail3_bullet4: 'Within days, your venue is ready to go live with the quality of a professional studio.',
+    
+    how_ongoing_title: 'Ongoing Support & Growth',
+    how_ongoing_p1: 'After your first broadcast, we stay by your side. From technical maintenance to creative reviews, from network integration to performance reports — LilaMaya is your long-term partner.',
+    how_ongoing_p2: 'Over time, your team gains confidence, capacity, and independence, while always having access to our creative and technical support. You build audiences, strengthen local partnerships, and create a permanent digital legacy for your city\'s culture.',
+    
+    how_cta_title: 'Ready to start your broadcasting journey?',
+    how_cta_description: 'Contact us to discover how your organisation can get a personalised consultation and setup plan.',
   },
 };
 

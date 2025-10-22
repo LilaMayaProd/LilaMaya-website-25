@@ -1,117 +1,180 @@
-import { useLanguage } from "@/contexts/LanguageContext";
-import Navigation from "@/components/Navigation";
+import Navigation from '@/components/Navigation';
+import { useLanguage } from '@/contexts/LanguageContext';
+import { Button } from '@/components/ui/button';
+import { Link } from 'wouter';
+import { MessageCircle, MapPin, Settings, GraduationCap, Radio, Headphones, Lightbulb, TrendingUp, Users, Target } from 'lucide-react';
 
 export default function HowItWorks() {
   const { t } = useLanguage();
 
+  const steps = [
+    { icon: MessageCircle, number: 1, titleKey: 'how_step1_title', descKey: 'how_step1_desc' },
+    { icon: MapPin, number: 2, titleKey: 'how_step2_title', descKey: 'how_step2_desc' },
+    { icon: Settings, number: 3, titleKey: 'how_step3_title', descKey: 'how_step3_desc' },
+    { icon: GraduationCap, number: 4, titleKey: 'how_step4_title', descKey: 'how_step4_desc' },
+    { icon: Radio, number: 5, titleKey: 'how_step5_title', descKey: 'how_step5_desc' },
+    { icon: Headphones, number: 6, titleKey: 'how_step6_title', descKey: 'how_step6_desc' },
+    { icon: Lightbulb, number: 7, titleKey: 'how_step7_title', descKey: 'how_step7_desc' },
+    { icon: TrendingUp, number: 8, titleKey: 'how_step8_title', descKey: 'how_step8_desc' },
+    { icon: Users, number: 9, titleKey: 'how_step9_title', descKey: 'how_step9_desc' },
+    { icon: Target, number: 10, titleKey: 'how_step10_title', descKey: 'how_step10_desc' },
+  ];
+
   return (
-    <div className="min-h-screen relative overflow-hidden">
+    <div className="min-h-screen bg-[#00154f]">
       <Navigation />
-
-      {/* Hero graphic - fixed position */}
-      <div className="fixed top-0 right-0 w-[700px] h-[700px] opacity-60 pointer-events-none z-0">
-        <img 
-          src="/hero-graphic.svg" 
-          alt="LilaMaya broadcast network" 
-          className="w-full h-full object-contain drop-shadow-[0_0_30px_rgba(100,150,255,0.5)]"
-        />
-      </div>
-
-      {/* Main content */}
-      <main className="container relative z-10 pt-24 pb-20">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-6xl font-bold text-center mb-12 text-foreground">
-            {t('how_it_works_title')}
+      
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 px-4">
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent"></div>
+        <div className="container mx-auto relative z-10">
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 bg-gradient-to-r from-blue-400 via-slate-400 to-purple-600 bg-clip-text text-transparent">
+            {t('how_hero_title')}
           </h1>
-          
-          <p className="text-xl text-center text-foreground/80 mb-20 leading-relaxed">
-            {t('how_it_works_intro')}
+          <p className="text-xl md:text-2xl text-white/90 max-w-3xl mb-8">
+            {t('how_hero_subtitle')}
           </p>
+          <p className="text-lg text-white/80 max-w-4xl leading-relaxed">
+            {t('how_hero_description')}
+          </p>
+        </div>
+      </section>
 
-          {/* Steps */}
-          <div className="space-y-12">
-            {/* Step 1 */}
-            <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center">
-                  <span className="text-2xl font-bold text-primary">1</span>
+      {/* Steps Overview */}
+      <section className="py-20 px-4">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-8">
+            {steps.map((step) => {
+              const Icon = step.icon;
+              return (
+                <div key={step.number} className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
+                  <div className="flex items-start gap-4">
+                    <div className="flex-shrink-0">
+                      <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                        <Icon className="text-white" size={24} />
+                      </div>
+                      <div className="mt-2 text-center">
+                        <span className="text-2xl font-bold text-[#f4af1b]">{step.number}</span>
+                      </div>
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-xl font-bold text-white mb-3">
+                        {t(step.titleKey)}
+                      </h3>
+                      <p className="text-white/70 leading-relaxed">
+                        {t(step.descKey)}
+                      </p>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div className="flex-1 bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-6 hover:border-primary/30 transition-all duration-300">
-                <h3 className="text-2xl font-bold text-primary mb-3">{t('step1_title')}</h3>
-                <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                  {t('step1_description')}
-                </p>
-              </div>
-            </div>
-
-            {/* Step 2 */}
-            <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center">
-                  <span className="text-2xl font-bold text-primary">2</span>
-                </div>
-              </div>
-              <div className="flex-1 bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-6 hover:border-primary/30 transition-all duration-300">
-                <h3 className="text-2xl font-bold text-primary mb-3">{t('step2_title')}</h3>
-                <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                  {t('step2_description')}
-                </p>
-              </div>
-            </div>
-
-            {/* Step 3 */}
-            <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center">
-                  <span className="text-2xl font-bold text-primary">3</span>
-                </div>
-              </div>
-              <div className="flex-1 bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-6 hover:border-primary/30 transition-all duration-300">
-                <h3 className="text-2xl font-bold text-primary mb-3">{t('step3_title')}</h3>
-                <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                  {t('step3_description')}
-                </p>
-              </div>
-            </div>
-
-            {/* Step 4 */}
-            <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center">
-                  <span className="text-2xl font-bold text-primary">4</span>
-                </div>
-              </div>
-              <div className="flex-1 bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-6 hover:border-primary/30 transition-all duration-300">
-                <h3 className="text-2xl font-bold text-primary mb-3">{t('step4_title')}</h3>
-                <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                  {t('step4_description')}
-                </p>
-              </div>
-            </div>
-
-            {/* Step 5 */}
-            <div className="flex gap-6">
-              <div className="flex-shrink-0">
-                <div className="w-16 h-16 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center">
-                  <span className="text-2xl font-bold text-primary">5</span>
-                </div>
-              </div>
-              <div className="flex-1 bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-6 hover:border-primary/30 transition-all duration-300">
-                <h3 className="text-2xl font-bold text-primary mb-3">{t('step5_title')}</h3>
-                <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                  {t('step5_description')}
-                </p>
-              </div>
-            </div>
+              );
+            })}
           </div>
         </div>
-      </main>
+      </section>
 
-      {/* Light blue gradient overlay */}
-      <div className="fixed inset-0 bg-gradient-to-br from-blue-700/60 via-blue-600/40 to-blue-500/30 -z-10"></div>
-      <div className="fixed inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-purple-500/30 via-transparent to-transparent -z-10"></div>
+      {/* Detailed Process Sections */}
+      <section className="py-20 px-4 bg-gradient-to-b from-transparent to-[#1e3a8a]/20">
+        <div className="container mx-auto max-w-4xl space-y-16">
+          {/* Step 1 Details */}
+          <div>
+            <h2 className="text-3xl font-bold text-white mb-6">
+              {t('how_detail1_title')}
+            </h2>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail1_p1')}
+            </p>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail1_p2')}
+            </p>
+            <div className="bg-white/5 border border-white/10 rounded-lg p-6 mt-6">
+              <h4 className="text-lg font-bold text-[#f4af1b] mb-3">{t('how_expect')}</h4>
+              <ul className="space-y-2 text-white/70">
+                <li>• {t('how_detail1_bullet1')}</li>
+                <li>• {t('how_detail1_bullet2')}</li>
+                <li>• {t('how_detail1_bullet3')}</li>
+                <li>• {t('how_detail1_bullet4')}</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Step 2 Details */}
+          <div>
+            <h2 className="text-3xl font-bold text-white mb-6">
+              {t('how_detail2_title')}
+            </h2>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail2_p1')}
+            </p>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail2_p2')}
+            </p>
+            <div className="bg-white/5 border border-white/10 rounded-lg p-6 mt-6">
+              <h4 className="text-lg font-bold text-[#f4af1b] mb-3">{t('how_expect')}</h4>
+              <ul className="space-y-2 text-white/70">
+                <li>• {t('how_detail2_bullet1')}</li>
+                <li>• {t('how_detail2_bullet2')}</li>
+                <li>• {t('how_detail2_bullet3')}</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Step 3 Details */}
+          <div>
+            <h2 className="text-3xl font-bold text-white mb-6">
+              {t('how_detail3_title')}
+            </h2>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail3_p1')}
+            </p>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail3_p2')}
+            </p>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_detail3_p3')}
+            </p>
+            <div className="bg-white/5 border border-white/10 rounded-lg p-6 mt-6">
+              <h4 className="text-lg font-bold text-[#f4af1b] mb-3">{t('how_expect')}</h4>
+              <ul className="space-y-2 text-white/70">
+                <li>• {t('how_detail3_bullet1')}</li>
+                <li>• {t('how_detail3_bullet2')}</li>
+                <li>• {t('how_detail3_bullet3')}</li>
+                <li>• {t('how_detail3_bullet4')}</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Ongoing Support Summary */}
+          <div className="bg-gradient-to-r from-purple-900/30 to-blue-900/30 border border-white/20 rounded-lg p-8">
+            <h2 className="text-3xl font-bold text-white mb-6">
+              {t('how_ongoing_title')}
+            </h2>
+            <p className="text-lg text-white/80 leading-relaxed mb-4">
+              {t('how_ongoing_p1')}
+            </p>
+            <p className="text-lg text-white/80 leading-relaxed">
+              {t('how_ongoing_p2')}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 px-4">
+        <div className="container mx-auto text-center">
+          <h2 className="text-4xl font-bold text-white mb-6">
+            {t('how_cta_title')}
+          </h2>
+          <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
+            {t('how_cta_description')}
+          </p>
+          <Link href="/contact">
+            <Button className="bg-[#f4af1b] hover:bg-[#f4af1b]/90 text-[#00154f] font-bold px-8 py-6 text-lg">
+              {t('cta_button')}
+            </Button>
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }
-
