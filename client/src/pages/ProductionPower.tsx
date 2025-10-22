@@ -1,4 +1,3 @@
-import Footer from '@/components/Footer';
 import Navigation from '@/components/Navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from '@/components/ui/button';
@@ -14,8 +13,7 @@ export default function ProductionPower() {
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent">      <Footer />
-    </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent"></div>
         <div className="container mx-auto relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 bg-gradient-to-r from-blue-400 via-slate-400 to-purple-600 bg-clip-text text-transparent">
             {t('production_hero_title')}
@@ -26,8 +24,7 @@ export default function ProductionPower() {
           <p className="text-lg text-white/80 max-w-4xl leading-relaxed">
             {t('production_hero_description')}
           </p>
-              <Footer />
-    </div>
+        </div>
       </section>
 
       {/* Capabilities Grid */}
@@ -42,95 +39,81 @@ export default function ProductionPower() {
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center mb-4">
                 <Camera className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('production_cap1_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('production_cap1_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 2 */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center mb-4">
                 <Wifi className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('production_cap2_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('production_cap2_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 3 */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-teal-500 rounded-lg flex items-center justify-center mb-4">
                 <Settings className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('production_cap3_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('production_cap3_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 4 */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-green-500 rounded-lg flex items-center justify-center mb-4">
                 <Globe className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('production_cap4_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('production_cap4_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 5 */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-yellow-500 rounded-lg flex items-center justify-center mb-4">
                 <Cloud className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('production_cap5_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('production_cap5_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 6 */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-lg flex items-center justify-center mb-4">
                 <Tv className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('production_cap6_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('production_cap6_desc')}
               </p>
-                  <Footer />
-    </div>
-                <Footer />
-    </div>
-              <Footer />
-    </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Detailed Sections */}
@@ -147,8 +130,7 @@ export default function ProductionPower() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('production_section1_p2')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Remote Production */}
           <div>
@@ -164,8 +146,7 @@ export default function ProductionPower() {
             <p className="text-lg text-white/80 leading-relaxed font-semibold">
               {t('production_section2_p3')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Subtitles & Accessibility */}
           <div>
@@ -175,8 +156,7 @@ export default function ProductionPower() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('production_section3_p1')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Custom Presets */}
           <div>
@@ -189,10 +169,8 @@ export default function ProductionPower() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('production_section4_p2')}
             </p>
-                <Footer />
-    </div>
-              <Footer />
-    </div>
+          </div>
+        </div>
       </section>
 
       {/* CTA Section */}
@@ -209,10 +187,8 @@ export default function ProductionPower() {
               {t('cta_button')}
             </Button>
           </Link>
-              <Footer />
-    </div>
+        </div>
       </section>
-          <Footer />
     </div>
   );
 }

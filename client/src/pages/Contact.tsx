@@ -1,4 +1,3 @@
-import Footer from '@/components/Footer';
 import Navigation from '@/components/Navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useState } from 'react';
@@ -64,8 +63,7 @@ export default function Contact() {
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
             {t('contact_hero_description')}
           </p>
-              <Footer />
-    </div>
+        </div>
       </section>
 
       <div className="container mx-auto max-w-6xl px-4 pb-20">
@@ -79,8 +77,7 @@ export default function Contact() {
             {submitted ? (
               <div className="bg-green-500/20 border border-green-500/50 rounded-lg p-6 text-center">
                 <p className="text-xl text-green-400 font-semibold">{t('contact_success')}</p>
-                    <Footer />
-    </div>
+              </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
@@ -96,8 +93,7 @@ export default function Contact() {
                     required
                     className="w-full px-4 py-3 bg-blue-950/50 border border-blue-800/50 rounded-lg text-white focus:outline-none focus:border-yellow-400 transition-colors"
                   />
-                      <Footer />
-    </div>
+                </div>
 
                 <div>
                   <label htmlFor="email" className="block text-sm font-medium text-gray-300 mb-2">
@@ -112,8 +108,7 @@ export default function Contact() {
                     required
                     className="w-full px-4 py-3 bg-blue-950/50 border border-blue-800/50 rounded-lg text-white focus:outline-none focus:border-yellow-400 transition-colors"
                   />
-                      <Footer />
-    </div>
+                </div>
 
                 <div>
                   <label htmlFor="organization" className="block text-sm font-medium text-gray-300 mb-2">
@@ -127,8 +122,7 @@ export default function Contact() {
                     onChange={handleChange}
                     className="w-full px-4 py-3 bg-blue-950/50 border border-blue-800/50 rounded-lg text-white focus:outline-none focus:border-yellow-400 transition-colors"
                   />
-                      <Footer />
-    </div>
+                </div>
 
                 <div>
                   <label htmlFor="message" className="block text-sm font-medium text-gray-300 mb-2">
@@ -143,8 +137,7 @@ export default function Contact() {
                     rows={6}
                     className="w-full px-4 py-3 bg-blue-950/50 border border-blue-800/50 rounded-lg text-white focus:outline-none focus:border-yellow-400 transition-colors resize-none"
                   />
-                      <Footer />
-    </div>
+                </div>
 
                 {/* CAPTCHA */}
                 <div className="bg-blue-950/30 border border-blue-800/50 rounded-lg p-4">
@@ -159,8 +152,7 @@ export default function Contact() {
                     required
                     className="w-full px-4 py-3 bg-blue-950/50 border border-blue-800/50 rounded-lg text-white focus:outline-none focus:border-yellow-400 transition-colors"
                   />
-                      <Footer />
-    </div>
+                </div>
 
                 <button
                   type="submit"
@@ -170,8 +162,7 @@ export default function Contact() {
                 </button>
               </form>
             )}
-                <Footer />
-    </div>
+          </div>
 
           {/* Contact Information */}
           <div className="space-y-8">
@@ -187,21 +178,16 @@ export default function Contact() {
                     <svg className="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
-                        <Footer />
-    </div>
+                  </div>
                   <div>
                     <p className="text-sm text-gray-400 mb-1">{t('contact_email_label')}</p>
                     <a href="mailto:info@lilamaya.org" className="text-xl text-yellow-400 hover:text-yellow-300 transition-colors">
                       info@lilamaya.org
                     </a>
-                        <Footer />
-    </div>
-                      <Footer />
-    </div>
-                    <Footer />
-    </div>
-                  <Footer />
-    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
 
             {/* Additional Info */}
             <div className="bg-blue-900/20 border border-blue-800/30 rounded-lg p-8">
@@ -211,15 +197,10 @@ export default function Contact() {
               <p className="text-gray-300 leading-relaxed">
                 {t('contact_response_description')}
               </p>
-                  <Footer />
-    </div>
-                <Footer />
-    </div>
-              <Footer />
-    </div>
-            <Footer />
-    </div>
-          <Footer />
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

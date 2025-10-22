@@ -1,4 +1,3 @@
-import Footer from '@/components/Footer';
 import Navigation from '@/components/Navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from '@/components/ui/button';
@@ -27,8 +26,7 @@ export default function HowItWorks() {
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent">      <Footer />
-    </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent"></div>
         <div className="container mx-auto relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 bg-gradient-to-r from-blue-400 via-slate-400 to-purple-600 bg-clip-text text-transparent">
             {t('how_hero_title')}
@@ -39,8 +37,7 @@ export default function HowItWorks() {
           <p className="text-lg text-white/80 max-w-4xl leading-relaxed">
             {t('how_hero_description')}
           </p>
-              <Footer />
-    </div>
+        </div>
       </section>
 
       {/* Steps Overview */}
@@ -55,14 +52,11 @@ export default function HowItWorks() {
                     <div className="flex-shrink-0">
                       <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
                         <Icon className="text-white" size={24} />
-                            <Footer />
-    </div>
+                      </div>
                       <div className="mt-2 text-center">
                         <span className="text-2xl font-bold text-[#f4af1b]">{step.number}</span>
-                            <Footer />
-    </div>
-                          <Footer />
-    </div>
+                      </div>
+                    </div>
                     <div className="flex-1">
                       <h3 className="text-xl font-bold text-white mb-3">
                         {t(step.titleKey)}
@@ -70,18 +64,13 @@ export default function HowItWorks() {
                       <p className="text-white/70 leading-relaxed">
                         {t(step.descKey)}
                       </p>
-                          <Footer />
-    </div>
-                        <Footer />
-    </div>
-                      <Footer />
-    </div>
+                    </div>
+                  </div>
+                </div>
               );
             })}
-                <Footer />
-    </div>
-              <Footer />
-    </div>
+          </div>
+        </div>
       </section>
 
       {/* Detailed Process Sections */}
@@ -106,10 +95,8 @@ export default function HowItWorks() {
                 <li>• {t('how_detail1_bullet3')}</li>
                 <li>• {t('how_detail1_bullet4')}</li>
               </ul>
-                  <Footer />
-    </div>
-                <Footer />
-    </div>
+            </div>
+          </div>
 
           {/* Step 2 Details */}
           <div>
@@ -129,10 +116,8 @@ export default function HowItWorks() {
                 <li>• {t('how_detail2_bullet2')}</li>
                 <li>• {t('how_detail2_bullet3')}</li>
               </ul>
-                  <Footer />
-    </div>
-                <Footer />
-    </div>
+            </div>
+          </div>
 
           {/* Step 3 Details */}
           <div>
@@ -156,10 +141,8 @@ export default function HowItWorks() {
                 <li>• {t('how_detail3_bullet3')}</li>
                 <li>• {t('how_detail3_bullet4')}</li>
               </ul>
-                  <Footer />
-    </div>
-                <Footer />
-    </div>
+            </div>
+          </div>
 
           {/* Ongoing Support Summary */}
           <div className="bg-gradient-to-r from-purple-900/30 to-blue-900/30 border border-white/20 rounded-lg p-8">
@@ -172,10 +155,8 @@ export default function HowItWorks() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('how_ongoing_p2')}
             </p>
-                <Footer />
-    </div>
-              <Footer />
-    </div>
+          </div>
+        </div>
       </section>
 
       {/* CTA Section */}
@@ -192,10 +173,8 @@ export default function HowItWorks() {
               {t('cta_button')}
             </Button>
           </Link>
-              <Footer />
-    </div>
+        </div>
       </section>
-          <Footer />
     </div>
   );
 }

@@ -1,4 +1,3 @@
-import Footer from '@/components/Footer';
 import Navigation from '@/components/Navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from '@/components/ui/button';
@@ -14,8 +13,7 @@ export default function Revenue() {
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent">      <Footer />
-    </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent"></div>
         <div className="container mx-auto relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 bg-gradient-to-r from-blue-400 via-slate-400 to-purple-600 bg-clip-text text-transparent">
             {t('revenue_hero_title')}
@@ -29,8 +27,7 @@ export default function Revenue() {
           <p className="text-lg text-white/80 max-w-4xl leading-relaxed">
             {t('revenue_hero_mission')}
           </p>
-              <Footer />
-    </div>
+        </div>
       </section>
 
       {/* Capabilities Grid */}
@@ -45,95 +42,81 @@ export default function Revenue() {
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center mb-4">
                 <DollarSign className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('revenue_cap1_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('revenue_cap1_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 2: Sponsorships */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center mb-4">
                 <Users className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('revenue_cap2_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('revenue_cap2_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 3: Ticketed Events */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-teal-500 rounded-lg flex items-center justify-center mb-4">
                 <Ticket className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('revenue_cap3_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('revenue_cap3_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 4: Co-Productions */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-green-500 rounded-lg flex items-center justify-center mb-4">
                 <Handshake className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('revenue_cap4_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('revenue_cap4_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 5: Grants & Funding */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-yellow-500 rounded-lg flex items-center justify-center mb-4">
                 <Award className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('revenue_cap5_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('revenue_cap5_desc')}
               </p>
-                  <Footer />
-    </div>
+            </div>
 
             {/* Capability 6: Merchandising */}
             <div className="bg-white/5 border border-white/10 rounded-lg p-8 hover:bg-white/10 transition-all duration-200">
               <div className="w-12 h-12 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-lg flex items-center justify-center mb-4">
                 <ShoppingCart className="text-white" size={24} />
-                    <Footer />
-    </div>
+              </div>
               <h3 className="text-xl font-bold text-white mb-3">
                 {t('revenue_cap6_title')}
               </h3>
               <p className="text-white/70 leading-relaxed">
                 {t('revenue_cap6_desc')}
               </p>
-                  <Footer />
-    </div>
-                <Footer />
-    </div>
-              <Footer />
-    </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Detailed Sections */}
@@ -150,8 +133,7 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section1_p2')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* AVOD Details */}
           <div>
@@ -170,8 +152,7 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section2_p4')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Sponsorships Details */}
           <div>
@@ -183,39 +164,29 @@ export default function Revenue() {
             </p>
             <div className="space-y-3 mb-6">
               <div className="flex items-start gap-3">
-                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0">      <Footer />
-    </div>
+                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0"></div>
                 <p className="text-white/80">{t('revenue_section3_bullet1')}</p>
-                    <Footer />
-    </div>
+              </div>
               <div className="flex items-start gap-3">
-                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0">      <Footer />
-    </div>
+                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0"></div>
                 <p className="text-white/80">{t('revenue_section3_bullet2')}</p>
-                    <Footer />
-    </div>
+              </div>
               <div className="flex items-start gap-3">
-                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0">      <Footer />
-    </div>
+                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0"></div>
                 <p className="text-white/80">{t('revenue_section3_bullet3')}</p>
-                    <Footer />
-    </div>
+              </div>
               <div className="flex items-start gap-3">
-                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0">      <Footer />
-    </div>
+                <div className="w-2 h-2 bg-[#f4af1b] rounded-full mt-2 flex-shrink-0"></div>
                 <p className="text-white/80">{t('revenue_section3_bullet4')}</p>
-                    <Footer />
-    </div>
-                  <Footer />
-    </div>
+              </div>
+            </div>
             <p className="text-lg text-white/80 leading-relaxed mb-6">
               {t('revenue_section3_p2')}
             </p>
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section3_p3')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Ticketed Events Details */}
           <div>
@@ -231,8 +202,7 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section4_p3')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Co-Productions Details */}
           <div>
@@ -248,8 +218,7 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section5_p3')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Grants & Funding Details */}
           <div>
@@ -265,8 +234,7 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section6_p3')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Merchandising Details */}
           <div>
@@ -282,8 +250,7 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed">
               {t('revenue_section7_p3')}
             </p>
-                <Footer />
-    </div>
+          </div>
 
           {/* Simplifying Revenue Chain */}
           <div>
@@ -302,10 +269,8 @@ export default function Revenue() {
             <p className="text-lg text-white/80 leading-relaxed italic">
               {t('revenue_section8_conclusion')}
             </p>
-                <Footer />
-    </div>
-              <Footer />
-    </div>
+          </div>
+        </div>
       </section>
 
       {/* CTA Section */}
@@ -322,10 +287,8 @@ export default function Revenue() {
               {t('cta_button')}
             </Button>
           </Link>
-              <Footer />
-    </div>
+        </div>
       </section>
-          <Footer />
     </div>
   );
 }
