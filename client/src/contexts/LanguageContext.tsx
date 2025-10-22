@@ -49,9 +49,9 @@ const translations: Record<Language, Translations> = {
     capability5_description: 'Notre tableau de bord unifié suit le comportement du public, les modèles d engagement, les performances publicitaires et la croissance des abonnements. Nous traduisons ces données en informations exploitables : quels formats fonctionnent, quels artistes attirent les spectateurs et quand le public s engage le plus.',
     
     // Production page
-    production_hero_title: 'De n importe quelle scène au monde — en quelques clics',
+    production_hero_title: 'De n\'importe quelle scène au monde — en quelques clics',
     production_hero_subtitle: 'LilaMaya équipe les salles, associations culturelles et théâtres avec le même impact visuel autrefois réservé aux diffuseurs nationaux — mais conçu pour fonctionner avec le plus petit budget possible et un personnel minimal.',
-    production_hero_description: 'Notre approche commence par ce que vous avez déjà. Nous optimisons les projecteurs, systèmes d éclairage, systèmes audio et ordinateurs existants, en les intégrant dans une architecture multicaméra flexible qui évolue d une seule caméra à une configuration de studio entièrement automatisée.',
+    production_hero_description: 'Notre approche commence par ce que vous avez déjà. Nous optimisons les projecteurs, systèmes d\'\u00e9clairage, systèmes audio et ordinateurs existants, en les intégrant dans une architecture multicaméra flexible qui évolue d\'une seule caméra à une configuration de studio entièrement automatisée.',
     
     production_capabilities_title: 'Puissance Technique et de Production',
     production_cap1_title: 'Systèmes de Caméras Intelligents',
@@ -69,19 +69,19 @@ const translations: Record<Language, Translations> = {
     
     production_section1_title: 'Systèmes de Caméras Intelligents et Modulaires',
     production_section1_p1: 'Nous utilisons des caméras compactes et montables — y compris des unités PTZ (pan-tilt-zoom) et 4K à distance — qui offrent une profondeur cinématographique sans perturber la salle. Ces caméras peuvent être fixées aux plafonds, murs ou structures, permettant des mouvements fluides, des angles dynamiques et une commutation automatique des caméras. Tout est contrôlé via une interface logicielle intuitive unique, offrant même aux petites équipes des visuels de qualité professionnelle.',
-    production_section1_p2: 'Chaque installation est adaptée à l acoustique, l éclairage et l architecture de votre espace — garantissant que chaque performance soit exceptionnelle visuellement et auditivement, qu il s agisse d un concert de chambre, d une pièce communautaire ou d un atelier interactif.',
+    production_section1_p2: 'Chaque installation est adaptée à l\'acoustique, l\'\u00e9clairage et l\'architecture de votre espace — garantissant que chaque performance soit exceptionnelle visuellement et auditivement, qu\'il s\'agisse d\'un concert de chambre, d\'une pièce communautaire ou d\'un atelier interactif.',
     
     production_section2_title: 'Production à Distance et Assistée',
-    production_section2_p1: 'Toutes les organisations n ont pas une équipe technique — et c est exactement pourquoi LilaMaya a été conçu pour le fonctionnement à distance. Notre réseau de producteurs peut se connecter à votre système, surveiller vos flux, changer de caméra, équilibrer l audio et gérer les superpositions depuis n importe où dans le monde. Votre personnel peut se concentrer sur l art, tandis que nous gérons la diffusion.',
+    production_section2_p1: 'Toutes les organisations n\'ont pas une équipe technique — et c\'est exactement pourquoi LilaMaya a été conçu pour le fonctionnement à distance. Notre réseau de producteurs peut se connecter à votre système, surveiller vos flux, changer de caméra, équilibrer l\'audio et gérer les superpositions depuis n\'importe où dans le monde. Votre personnel peut se concentrer sur l\'art, tandis que nous gérons la diffusion.',
     production_section2_p2: 'Pour les productions autogérées, les préréglages automatisés gèrent les transitions et les signaux de caméra — votre spectacle peut pratiquement se dérouler tout seul.',
     production_section2_p3: 'Le résultat : une sortie de qualité diffusion avec pratiquement zéro technicien sur site.',
     
     production_section3_title: 'Sous-titres, Doublage et Accessibilité',
-    production_section3_p1: 'L écosystème de LilaMaya comprend des outils optionnels de sous-titrage et de doublage multilingues. Nous pouvons générer automatiquement des sous-titres ou enregistrer des traductions en voix off, permettant à vos performances et contenus éducatifs d atteindre de nouveaux publics et institutions partenaires à travers les régions et les langues. Cela élargit non seulement votre portée mais renforce l éligibilité aux financements d échange culturel et d inclusion.',
+    production_section3_p1: 'L\'\u00e9cosystème de LilaMaya comprend des outils optionnels de sous-titrage et de doublage multilingues. Nous pouvons générer automatiquement des sous-titres ou enregistrer des traductions en voix off, permettant à vos performances et contenus éducatifs d\'atteindre de nouveaux publics et institutions partenaires à travers les régions et les langues. Cela élargit non seulement votre portée mais renforce l\'\u00e9ligibilité aux financements d\'\u00e9change culturel et d\'inclusion.',
     
     production_section4_title: 'Préréglages Personnalisés et Accès Cloud Sécurisé',
-    production_section4_p1: 'Chaque salle partenaire reçoit un identifiant dédié et un panneau de contrôle personnalisé, conçu pour la simplicité et la sécurité. Chaque spectacle est préchargé avec des superpositions de marque, des mises en page de caméra et des préréglages d éclairage — tous stockés dans le cloud. Pour diffuser en direct, votre équipe se connecte simplement, sélectionne le préréglage et clique sur diffuser.',
-    production_section4_p2: 'En moins d une minute, votre salle transmet du contenu de qualité TV vers votre site web, vos canaux sociaux ou vos réseaux OTT — de manière transparente, fiable et sans barrières techniques.',
+    production_section4_p1: 'Chaque salle partenaire reçoit un identifiant dédié et un panneau de contrôle personnalisé, conçu pour la simplicité et la sécurité. Chaque spectacle est préchargé avec des superpositions de marque, des mises en page de caméra et des préréglages d\'\u00e9clairage — tous stockés dans le cloud. Pour diffuser en direct, votre équipe se connecte simplement, sélectionne le préréglage et clique sur diffuser.',
+    production_section4_p2: 'En moins d\'une minute, votre salle transmet du contenu de qualité TV vers votre site web, vos canaux sociaux ou vos réseaux OTT — de manière transparente, fiable et sans barrières techniques.',
     
     production_cta_title: 'Prêt à transformer votre salle en studio de diffusion ?',
     production_cta_description: 'Découvrez comment LilaMaya peut équiper votre espace avec une puissance de production professionnelle — sans la complexité ni le coût.',
@@ -92,8 +92,8 @@ const translations: Record<Language, Translations> = {
     cta_button: 'Contactez-Nous',
     
     // Programming page
-    programming_hero_title: 'Nous gérons la diffusion pour que les artistes puissent se concentrer sur l art',
-    programming_hero_subtitle: 'Chaque grande performance commence par une intention créative — pas par des câbles, de l encodage ou des horaires.',
+    programming_hero_title: 'Nous gérons la diffusion pour que les artistes puissent se concentrer sur l\'art',
+    programming_hero_subtitle: 'Chaque grande performance commence par une intention créative — pas par des câbles, de l\'encodage ou des horaires.',
     programming_hero_description: 'LilaMaya existe pour que les salles, artistes, curateurs et associations culturelles puissent se concentrer sur leur métier et leurs publics, tandis que nous gérons le monde complexe de la narration numérique qui donne vie à ces performances. Nous agissons comme une extension numérique de votre salle : une équipe créative et technique qui soutient votre mission de connecter, inspirer et inviter les gens à revenir dans votre communauté réelle grâce à une présence en ligne engageante.',
     
     programming_capabilities_title: 'Développement Créatif et Programmation',
@@ -133,18 +133,18 @@ const translations: Record<Language, Translations> = {
     programming_flow_step4_desc: 'Nous concevons des graphiques, bandeaux et transitions pour créer un look signature qui reflète le caractère de votre organisation.',
     programming_flow_step5_title: 'Exécution de la Diffusion',
     programming_flow_step5_desc: 'LilaMaya gère ou assiste votre production en direct, garantissant que chaque signal, transition et moment atterrit parfaitement.',
-    programming_section3_conclusion: 'Nous appelons cela la curation par la collaboration — un partenariat qui garde l esprit créatif au centre de chaque diffusion.',
+    programming_section3_conclusion: 'Nous appelons cela la curation par la collaboration — un partenariat qui garde l\'esprit créatif au centre de chaque diffusion.',
     
     programming_section4_title: 'Autonomiser les Communautés à Raconter Leurs Propres Histoires',
-    programming_section4_p1: 'Notre Incubateur de Programmation amène les créateurs locaux, les jeunes et les membres de la communauté dans le processus de production. Nous co-développons de nouvelles idées d émissions, fournissons une formation et mentorons les voix émergentes — garantissant que le réseau grandit organiquement à partir des communautés qu il représente. Cela crée un modèle circulaire de créativité : les histoires locales alimentent la visibilité nationale, qui à son tour ramène ressources et reconnaissance à la communauté.',
+    programming_section4_p1: 'Notre Incubateur de Programmation amène les créateurs locaux, les jeunes et les membres de la communauté dans le processus de production. Nous co-développons de nouvelles idées d\'\u00e9missions, fournissons une formation et mentorons les voix émergentes — garantissant que le réseau grandit organiquement à partir des communautés qu\'il représente. Cela crée un modèle circulaire de créativité : les histoires locales alimentent la visibilité nationale, qui à son tour ramène ressources et reconnaissance à la communauté.',
     
     programming_cta_title: 'Prêt à transformer vos événements en programmes récurrents ?',
     programming_cta_description: 'Découvrez comment LilaMaya peut donner vie à votre vision créative avec un soutien professionnel de bout en bout.',
     
     // Engagement page
-    engagement_hero_title: 'D une seule scène à un monde connecté',
-    engagement_hero_subtitle: 'Chaque performance, exposition ou événement communautaire mérite un public qui va au-delà des murs d une salle.',
-    engagement_hero_description: 'LilaMaya transforme la culture locale en expérience mondiale — aidant les communautés à partager leur créativité à travers les écrans, les continents et les générations. Notre mission est d aider les petites salles et associations à étendre leur portée, renforcer leur identité et attirer plus de personnes — en ligne et en personne — dans leur orbite.',
+    engagement_hero_title: 'D\'une seule scène à un monde connecté',
+    engagement_hero_subtitle: 'Chaque performance, exposition ou événement communautaire mérite un public qui va au-delà des murs d\'une salle.',
+    engagement_hero_description: 'LilaMaya transforme la culture locale en expérience mondiale — aidant les communautés à partager leur créativité à travers les écrans, les continents et les générations. Notre mission est d\'aider les petites salles et associations à étendre leur portée, renforcer leur identité et attirer plus de personnes — en ligne et en personne — dans leur orbite.',
     
     engagement_capabilities_title: 'Engagement Communautaire et Croissance',
     engagement_cap1_title: 'Portée Mondiale',
