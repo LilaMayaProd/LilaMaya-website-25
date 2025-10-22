@@ -258,6 +258,68 @@ const translations: Record<Language, Translations> = {
     
     revenue_cta_title: 'Prêt à transformer votre contenu culturel en revenus durables ?',
     revenue_cta_description: 'Découvrez comment LilaMaya peut débloquer de nouvelles sources de revenus pour votre organisation.',
+    
+    // Growth page
+    growth_hero_title: 'D une scène à un réseau culturel partagé',
+    growth_hero_subtitle: 'Lorsqu une salle locale, une association culturelle ou une organisation rejoint LilaMaya, elle ne commence pas seulement à diffuser — elle devient partie d une communauté connectée et collaborative.',
+    growth_hero_description: 'Chaque diffusion renforce la visibilité de l artiste, de l organisation et de la ville qu elle représente. Ensemble, ils forment un nouveau réseau culturel : un circuit vivant de créativité qui traverse les frontières, les langues et les générations.',
+    growth_hero_mission: 'Notre objectif est simple : faire de chaque événement culturel une partie de quelque chose de plus grand — quelque chose de vu, partagé et valorisé bien au-delà de ses murs.',
+    
+    growth_capabilities_title: 'Croissance et Visibilité du Réseau',
+    growth_cap1_title: 'Promotion Croisée',
+    growth_cap1_desc: 'Partagez la visibilité avec d autres organisations partenaires à travers le réseau',
+    growth_cap2_title: 'Ambassadeurs Artistiques',
+    growth_cap2_desc: 'Les artistes invités deviennent des ambassadeurs de votre salle',
+    growth_cap3_title: 'Contenu Éducatif',
+    growth_cap3_desc: 'Créez des bibliothèques de replay de masterclasses et ateliers',
+    growth_cap4_title: 'Analyses et Données',
+    growth_cap4_desc: 'Rapports visuels clairs pour sponsors et organismes de financement',
+    growth_cap5_title: 'Développement des Compétences',
+    growth_cap5_desc: 'Formation pratique en streaming et production pour votre équipe',
+    growth_cap6_title: 'Échange Transfrontalier',
+    growth_cap6_desc: 'Co-diffusions internationales et programmation bilingue',
+    
+    growth_section1_title: 'Visibilité Partagée Grâce à la Promotion Croisée',
+    growth_section1_p1: 'La culture devient plus forte lorsqu elle est partagée. Grâce au système de programmation partagée de LilaMaya, les organisations partenaires peuvent promouvoir mutuellement leurs événements.',
+    growth_section1_p2: 'Un concert à Porto apparaît aux côtés d une représentation théâtrale à Lyon ; une lecture de poésie à Bruxelles peut présenter un film de danse de Lisbonne.',
+    growth_section1_p3: 'Cette rotation d événements en vedette augmente la visibilité et l audience pour tous, transformant ce qui était autrefois des organisations isolées en un réseau mutuellement renforçant — et multipliant le bassin d audience pour les parrainages et les revenus publicitaires.',
+    
+    growth_section2_title: 'Chaque Artiste Invité Devient un Ambassadeur',
+    growth_section2_p1: 'Lorsque des artistes invités se produisent dans votre salle, ils repartent non seulement avec des applaudissements mais avec des enregistrements de haute qualité de leur performance.',
+    growth_section2_p2: 'Ils les partagent sur leurs propres plateformes — en identifiant votre salle, votre ville, votre festival — créant une boucle de marketing gratuit et organique. Chaque artiste devient un ambassadeur de votre organisation, attirant l attention, les visiteurs et les collaborateurs potentiels du monde entier.',
+    
+    growth_section3_title: 'Valeur Éducative Qui Dure Au-Delà de l Événement',
+    growth_section3_p1: 'Les performances s estompent — la connaissance perdure. LilaMaya aide les partenaires à créer des bibliothèques de replay d ateliers, de masterclasses et de discussions en coulisses.',
+    growth_section3_p2: 'Ces packages éducatifs peuvent être monétisés via un accès par abonnement ou concédés sous licence aux écoles locales, conservatoires et universités. C est un moyen de prolonger la durée de vie de votre programmation culturelle — et d établir votre organisation comme un centre d apprentissage continu et de développement professionnel.',
+    
+    growth_section4_title: 'Couverture de Festivals et Événements : Diffuser la Culture à Grande Échelle',
+    growth_section4_p1: 'Lorsque des festivals régionaux et des organisations culturelles rejoignent le réseau, LilaMaya fournit une couverture multi-caméras, du streaming et de la distribution — les positionnant comme mini-diffuseurs au sein de leurs communautés.',
+    growth_section4_p2: 'Chaque festival gagne sa propre scène numérique tout en contribuant du contenu au réseau plus large — ouvrant des possibilités de droits de distribution, de ventes de replay et de visibilité internationale.',
+    
+    growth_section5_title: 'Analyses Qui Racontent Votre Histoire',
+    growth_section5_p1: 'Dans le paysage moderne du financement, les données équivalent à la crédibilité. LilaMaya fournit à chaque partenaire des rapports clairs et visuels détaillant la portée de l audience, les niveaux d engagement, le temps de visionnage, les revenus publicitaires et les répartitions géographiques.',
+    growth_section5_p2: 'Ces informations sont inestimables pour les sponsors, les municipalités et les conseils des arts qui veulent voir un impact mesurable. Vous saurez qui regarde, d où, et comment votre contenu performe — en chiffres réels qui renforcent votre prochaine proposition de financement.',
+    
+    growth_section6_title: 'Construire l Indépendance Culturelle Grâce aux Compétences',
+    growth_section6_p1: 'Chaque partenaire LilaMaya acquiert des compétences pratiques en médias numériques. Nous formons le personnel et les bénévoles aux bases du streaming, aux techniques de production et à la planification de contenu — créant une autosuffisance à long terme et une confiance créative.',
+    growth_section6_p2: 'Avec le temps, votre équipe devient non seulement une salle, mais un producteur culturel compétent en médias, capable de maintenir des opérations numériques de manière indépendante.',
+    
+    growth_section7_title: 'Distribution Partagée et Chaînes FAST Culturelles',
+    growth_section7_p1: 'Le meilleur de la programmation de votre réseau ne disparaît pas après sa diffusion — il est organisé en chaînes FAST thématiques (TV gratuite financée par la publicité) et en vitrines en ligne.',
+    growth_section7_p2: 'Ces chaînes attirent l attention régionale et nationale sur les talents locaux et agrègent des chiffres d audience suffisamment importants pour attirer des sponsors nationaux et des partenaires culturels. Pour le public, cela ressemble à une chaîne culturelle 24/7 ; pour les partenaires, c est un projecteur qui continue de briller.',
+    
+    growth_section8_title: 'Échange Culturel Transfrontalier',
+    growth_section8_p1: 'La culture ne connaît pas de frontières — et notre réseau non plus. LilaMaya facilite les co-diffusions entre salles partenaires dans différents pays, encourageant la programmation bilingue et la collaboration interculturelle.',
+    growth_section8_p2: 'Ces initiatives sont éligibles pour Europe Créative et le financement transnational, tout en élargissant les audiences linguistiquement et géographiquement.',
+    growth_section8_p3: 'Imaginez une soirée jazz franco-portugaise, ou un festival de courts métrages belge diffusé depuis Paris — ces connexions transforment la créativité régionale en échange continental.',
+    
+    growth_section9_title: 'Durabilité et Impact Communautaire',
+    growth_section9_p1: 'Les événements hybrides — en partie en personne, en partie numériques — réduisent considérablement les émissions de voyage tout en augmentant l accessibilité. LilaMaya aide les partenaires à mesurer et signaler leur empreinte environnementale, facilitant l alignement avec les mandats de durabilité et les objectifs RSE municipaux.',
+    growth_section9_p2: 'Le résultat est un modèle culturel moderne : inclusif, durable et tourné vers l avenir.',
+    growth_section9_p3: 'En même temps, une visibilité croissante apporte des avantages concrets — plus de visiteurs, plus de reconnaissance et des économies locales plus fortes. Le streaming culturel stimule le tourisme, l hôtellerie et les marchés artisanaux, renvoyant de la valeur à la communauté qui vous soutient.',
+    
+    growth_cta_title: 'Prêt à rejoindre un réseau culturel en croissance ?',
+    growth_cta_description: 'Découvrez comment LilaMaya peut amplifier votre visibilité et connecter votre organisation à une communauté mondiale.',
   },
   en: {
     // Navigation
@@ -510,6 +572,68 @@ const translations: Record<Language, Translations> = {
     
     revenue_cta_title: 'Ready to transform your cultural content into sustainable revenue?',
     revenue_cta_description: 'Discover how LilaMaya can unlock new revenue streams for your organisation.',
+    
+    // Growth page
+    growth_hero_title: 'From one stage to a shared cultural network',
+    growth_hero_subtitle: 'When a local venue, cultural association, or organisation joins LilaMaya, it doesn\'t just start streaming — it becomes part of a connected, collaborative community.',
+    growth_hero_description: 'Every broadcast strengthens the visibility of the artist, the organisation, and the city it represents. Together, they form a new cultural network: a living circuit of creativity that spans borders, languages, and generations.',
+    growth_hero_mission: 'Our goal is simple: to make every cultural event part of something larger — something seen, shared, and valued far beyond its walls.',
+    
+    growth_capabilities_title: 'Network Growth & Visibility',
+    growth_cap1_title: 'Cross-Promotion',
+    growth_cap1_desc: 'Share visibility with other partner organisations across the network',
+    growth_cap2_title: 'Artist Ambassadors',
+    growth_cap2_desc: 'Visiting artists become ambassadors for your venue',
+    growth_cap3_title: 'Educational Content',
+    growth_cap3_desc: 'Create replay libraries of masterclasses and workshops',
+    growth_cap4_title: 'Analytics & Data',
+    growth_cap4_desc: 'Clear visual reports for sponsors and funding bodies',
+    growth_cap5_title: 'Skills Development',
+    growth_cap5_desc: 'Practical training in streaming and production for your team',
+    growth_cap6_title: 'Cross-Border Exchange',
+    growth_cap6_desc: 'International co-streams and bilingual programming',
+    
+    growth_section1_title: 'Shared Visibility Through Cross-Promotion',
+    growth_section1_p1: 'Culture grows stronger when it\'s shared. Through LilaMaya\'s shared scheduling system, partner organisations can cross-promote each other\'s events.',
+    growth_section1_p2: 'A concert in Porto appears alongside a theatre performance in Lyon; a poetry reading in Brussels may introduce a dance film from Lisbon.',
+    growth_section1_p3: 'This featured event rotation increases visibility and viewership for everyone, turning what were once isolated organisations into a mutually reinforcing network — and multiplying the audience pool for sponsorships and ad revenue.',
+    
+    growth_section2_title: 'Every Visiting Artist Becomes an Ambassador',
+    growth_section2_p1: 'When visiting artists perform at your venue, they leave not only with applause but with high-quality recorded footage of their performance.',
+    growth_section2_p2: 'They share it across their own platforms — tagging your venue, your city, your festival — creating a loop of free, organic marketing. Each artist becomes an ambassador for your organisation, drawing attention, visitors, and potential collaborators from across the world.',
+    
+    growth_section3_title: 'Educational Value That Lasts Beyond the Event',
+    growth_section3_p1: 'Performances fade — knowledge endures. LilaMaya helps partners create replay libraries of workshops, masterclasses, and behind-the-scenes talks.',
+    growth_section3_p2: 'These educational packages can be monetised through subscription access or licensed to local schools, conservatories, and universities. It\'s a way to extend the lifespan of your cultural programming — and to establish your organisation as a hub of ongoing learning and professional development.',
+    
+    growth_section4_title: 'Festival & Event Coverage: Broadcasting Culture at Scale',
+    growth_section4_p1: 'When regional festivals and cultural organisations join the network, LilaMaya provides multi-camera coverage, streaming, and distribution — positioning them as mini broadcasters within their communities.',
+    growth_section4_p2: 'Each festival gains its own digital stage while contributing content to the larger network — opening up possibilities for distribution rights, replay sales, and international visibility.',
+    
+    growth_section5_title: 'Analytics That Tell Your Story',
+    growth_section5_p1: 'In the modern funding landscape, data equals credibility. LilaMaya provides every partner with clear, visual reports detailing audience reach, engagement levels, viewing time, ad revenue, and geographic breakdowns.',
+    growth_section5_p2: 'These insights are invaluable for sponsors, municipalities, and arts councils who want to see measurable impact. You\'ll know who\'s watching, from where, and how your content performs — in real numbers that strengthen your next funding proposal.',
+    
+    growth_section6_title: 'Building Cultural Independence Through Skills',
+    growth_section6_p1: 'Every LilaMaya partner gains practical digital media skills. We train staff and volunteers in streaming basics, production techniques, and content planning — creating long-term self-sufficiency and creative confidence.',
+    growth_section6_p2: 'Over time, your team becomes not just a venue, but a media-savvy cultural producer, capable of sustaining digital operations independently.',
+    
+    growth_section7_title: 'Shared Distribution & Cultural FAST Channels',
+    growth_section7_p1: 'The best of your network\'s programming doesn\'t disappear after it airs — it\'s curated into thematic FAST channels (Free Ad-Supported TV) and online showcases.',
+    growth_section7_p2: 'These channels bring regional and national attention to local talent and aggregate audience numbers large enough to attract national sponsors and cultural partners. For the public, it feels like a 24/7 cultural channel; for partners, it\'s a spotlight that keeps shining.',
+    
+    growth_section8_title: 'Cross-Border Cultural Exchange',
+    growth_section8_p1: 'Culture knows no borders — and neither does our network. LilaMaya facilitates co-streams between partner venues in different countries, encouraging bilingual programming and cross-cultural collaboration.',
+    growth_section8_p2: 'These initiatives qualify for Creative Europe and transnational funding, while expanding audiences linguistically and geographically.',
+    growth_section8_p3: 'Imagine a Franco-Portuguese jazz night, or a Belgian short-film festival streaming from Paris — these connections turn regional creativity into continental exchange.',
+    
+    growth_section9_title: 'Sustainability & Community Impact',
+    growth_section9_p1: 'Hybrid events — part in-person, part digital — dramatically reduce travel emissions while increasing accessibility. LilaMaya helps partners measure and report their environmental footprint, making it easier to align with sustainability mandates and municipal CSR goals.',
+    growth_section9_p2: 'The result is a modern cultural model: inclusive, sustainable, and future-facing.',
+    growth_section9_p3: 'At the same time, growing visibility brings real-world benefits — more visitors, more recognition, and stronger local economies. Cultural streaming boosts tourism, hospitality, and artisan markets, feeding value back into the community that supports you.',
+    
+    growth_cta_title: 'Ready to join a growing cultural network?',
+    growth_cta_description: 'Discover how LilaMaya can amplify your visibility and connect your organisation to a global community.',
   },
 };
 
