@@ -10,6 +10,11 @@ import WhatWeDo from "./pages/WhatWeDo";
 import HowItWorks from "./pages/HowItWorks";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import ProductionPower from "./pages/ProductionPower";
+import Programming from "./pages/Programming";
+import Engagement from "./pages/Engagement";
+import Revenue from "./pages/Revenue";
+import Growth from "./pages/Growth";
 
 function Router() {
   return (
@@ -19,6 +24,11 @@ function Router() {
       <Route path={"/how-it-works"} component={HowItWorks} />
       <Route path={"/about"} component={About} />
       <Route path={"/contact"} component={Contact} />
+      <Route path={"/production"} component={ProductionPower} />
+      <Route path={"/programming"} component={Programming} />
+      <Route path={"/engagement"} component={Engagement} />
+      <Route path={"/revenue"} component={Revenue} />
+      <Route path={"/growth"} component={Growth} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
