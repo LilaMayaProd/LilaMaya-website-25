@@ -419,6 +419,27 @@ const translations: Record<Language, Translations> = {
     about_careers_p2: 'Nous recherchons toujours des personnes qui partagent nos valeurs — des personnes qui croient que la technologie doit servir la créativité, que la culture appartient à tous et que la connexion compte toujours.',
     about_careers_p3: 'Si vous êtes passionné par l\'art, la diffusion, le design ou l\'innovation culturelle, contactez-nous — il y a toujours de la place sur notre scène.',
     about_careers_button: 'Travaillez Avec Nous',
+    
+    // Contact page
+    contact_hero_title: 'Contactez-Nous',
+    contact_hero_subtitle: 'Parlons-En',
+    contact_hero_description: 'Que vous soyez une salle, une association culturelle ou une organisation intéressée par la diffusion en direct, nous sommes là pour vous aider. Contactez-nous pour découvrir comment LilaMaya peut transformer votre espace en un studio de diffusion.',
+    
+    contact_form_title: 'Envoyez-Nous Un Message',
+    contact_name_label: 'Nom',
+    contact_email_label: 'Email',
+    contact_organization_label: 'Organisation (Optionnel)',
+    contact_message_label: 'Message',
+    contact_captcha_label: 'Vérification',
+    contact_captcha_error: 'Réponse CAPTCHA incorrecte. Veuillez réessayer.',
+    contact_submit_button: 'Envoyer Le Message',
+    contact_success: 'Merci ! Votre message a été envoyé avec succès. Nous vous répondrons bientôt.',
+    
+    contact_info_title: 'Où Vous Pouvez Nous Trouver',
+    contact_info_subtitle: 'Parlons-en',
+    
+    contact_response_title: 'Temps De Réponse',
+    contact_response_description: 'Nous nous efforçons de répondre à toutes les demandes dans les 48 heures. Pour les demandes urgentes, veuillez l\'indiquer dans votre message.',
   },
   en: {
     // Navigation
@@ -832,6 +853,27 @@ const translations: Record<Language, Translations> = {
     about_careers_p2: 'We\'re always looking for people who share our values — people who believe technology should serve creativity, that culture belongs to everyone, and that connection still matters.',
     about_careers_p3: 'If you\'re passionate about art, streaming, design, or cultural innovation, reach out — there\'s always room on our stage.',
     about_careers_button: 'Work With Us',
+    
+    // Contact page
+    contact_hero_title: 'Contact Us',
+    contact_hero_subtitle: 'Let\'s Talk',
+    contact_hero_description: 'Whether you\'re a venue, cultural association, or organisation interested in live streaming, we\'re here to help. Contact us to discover how LilaMaya can transform your space into a broadcast studio.',
+    
+    contact_form_title: 'Send Us A Message',
+    contact_name_label: 'Name',
+    contact_email_label: 'Email',
+    contact_organization_label: 'Organization (Optional)',
+    contact_message_label: 'Message',
+    contact_captcha_label: 'Verification',
+    contact_captcha_error: 'Incorrect CAPTCHA answer. Please try again.',
+    contact_submit_button: 'Send Message',
+    contact_success: 'Thank you! Your message has been sent successfully. We\'ll respond soon.',
+    
+    contact_info_title: 'Where You Can Find Us',
+    contact_info_subtitle: 'Let\'s talk',
+    
+    contact_response_title: 'Response Time',
+    contact_response_description: 'We strive to respond to all inquiries within 48 hours. For urgent requests, please indicate this in your message.',
   },
 };
 
