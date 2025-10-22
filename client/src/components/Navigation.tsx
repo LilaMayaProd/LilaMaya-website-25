@@ -1,62 +1,130 @@
-import { Button } from "@/components/ui/button";
-import { useLanguage } from "@/contexts/LanguageContext";
-import { Link, useLocation } from "wouter";
+import { useState } from 'react';
+import { Link } from 'wouter';
+import { useLanguage } from '@/contexts/LanguageContext';
+import { Menu, X } from 'lucide-react';
 
 export default function Navigation() {
   const { language, setLanguage, t } = useLanguage();
-  const [location] = useLocation();
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const toggleLanguage = () => {
     setLanguage(language === 'fr' ? 'en' : 'fr');
   };
 
-  const navLinks = [
-    { path: '/', label: t('nav_home') },
-    { path: '/what-we-do', label: t('nav_what_we_do') },
-    { path: '/how-it-works', label: t('nav_how_it_works') },
-    { path: '/about', label: t('nav_about') },
-    { path: '/contact', label: t('nav_contact') },
-  ];
+  const closeMenu = () => {
+    setIsMenuOpen(false);
+  };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#2563eb]/95 backdrop-blur-md border-b border-primary/10">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#2563eb] border-b border-white/10">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          {/* Logo */}
-          <Link href="/">
-            <a className="text-2xl font-bold text-foreground hover:text-primary transition-colors">
-              LilaMaya
-            </a>
+          {/* Left: Logo/Brand */}
+          <Link href="/" className="text-white font-bold text-xl hover:text-primary transition-colors">
+            LilaMaya
           </Link>
 
-          {/* Navigation Links */}
-          <div className="hidden md:flex items-center space-x-1">
-            {navLinks.map((link) => (
-              <Link key={link.path} href={link.path}>
-                <a
-                  className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                    location === link.path
-                      ? 'bg-primary/20 text-primary'
-                      : 'text-foreground/80 hover:text-primary hover:bg-primary/10'
-                  }`}
-                >
-                  {link.label}
-                </a>
-              </Link>
-            ))}
+          {/* Center: Main Navigation with redundant links */}
+          <div className="hidden md:flex items-center gap-6">
+            <Link href="/" className="text-white hover:text-primary transition-colors font-medium text-sm">
+              {t('nav_home')}
+            </Link>
+            <Link href="/production" className="text-white hover:text-primary transition-colors font-medium text-sm">
+              {language === 'fr' ? 'Tech Setups' : 'Tech Setups'}
+            </Link>
+            <Link href="/programming" className="text-white hover:text-primary transition-colors font-medium text-sm">
+              {language === 'fr' ? 'Créatif' : 'Creative'}
+            </Link>
+            <Link href="/revenue" className="text-white hover:text-primary transition-colors font-medium text-sm">
+              {language === 'fr' ? 'Monétisation' : 'Monetisation'}
+            </Link>
+            <Link href="/how-it-works" className="text-white hover:text-primary transition-colors font-medium text-sm">
+              {t('nav_how_it_works')}
+            </Link>
+            <Link href="/contact" className="text-white hover:text-primary transition-colors font-medium text-sm">
+              {t('nav_contact')}
+            </Link>
           </div>
 
-          {/* Language Toggle */}
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={toggleLanguage}
-            className="text-sm"
-          >
-            {t('switch_language')}
-          </Button>
+          {/* Right: Language Toggle and Hamburger Menu */}
+          <div className="flex items-center gap-4">
+            <button
+              onClick={toggleLanguage}
+              className="px-3 py-1.5 rounded text-xs text-white hover:bg-white/10 transition-colors font-medium"
+            >
+              {language === 'fr' ? 'EN' : 'FR'}
+            </button>
+            
+            <button
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              className="text-white hover:text-primary transition-all duration-200 p-2 hover:bg-white/10 rounded-md group"
+              aria-label="Toggle menu"
+            >
+              {isMenuOpen ? (
+                <X size={24} className="transition-transform duration-200 group-hover:rotate-90" />
+              ) : (
+                <Menu size={24} className="transition-transform duration-200 group-hover:scale-110" />
+              )}
+            </button>
+          </div>
         </div>
       </div>
+
+      {/* Hamburger Dropdown Menu - Right-aligned */}
+      {isMenuOpen && (
+        <div className="absolute top-16 right-0 w-80 bg-[#00154f] border-l border-white/10 shadow-xl">
+          <div className="py-4">
+            <div className="px-6 py-2 text-xs uppercase tracking-wide text-white/60 font-semibold">
+              {t('nav_what_we_do')}
+            </div>
+            <Link
+              href="/production"
+              onClick={closeMenu}
+              className="block px-6 py-3 text-white hover:bg-white/10 hover:text-primary transition-all duration-200"
+            >
+              {t('nav_production')}
+            </Link>
+            <Link
+              href="/programming"
+              onClick={closeMenu}
+              className="block px-6 py-3 text-white hover:bg-white/10 hover:text-primary transition-all duration-200"
+            >
+              {t('nav_programming')}
+            </Link>
+            <Link
+              href="/engagement"
+              onClick={closeMenu}
+              className="block px-6 py-3 text-white hover:bg-white/10 hover:text-primary transition-all duration-200"
+            >
+              {t('nav_engagement')}
+            </Link>
+            <Link
+              href="/revenue"
+              onClick={closeMenu}
+              className="block px-6 py-3 text-white hover:bg-white/10 hover:text-primary transition-all duration-200"
+            >
+              {t('nav_revenue')}
+            </Link>
+            <Link
+              href="/growth"
+              onClick={closeMenu}
+              className="block px-6 py-3 text-white hover:bg-white/10 hover:text-primary transition-all duration-200"
+            >
+              {t('nav_growth')}
+            </Link>
+            
+            <div className="my-4 border-t border-white/10"></div>
+            
+            <Link
+              href="/about"
+              onClick={closeMenu}
+              className="block px-6 py-3 text-white hover:bg-white/10 hover:text-primary transition-all duration-200"
+            >
+              {t('nav_about')}
+            </Link>
+          </div>
+        </div>
+      )}
     </nav>
   );
 }
