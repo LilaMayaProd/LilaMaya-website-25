@@ -1,84 +1,114 @@
-import { useLanguage } from "@/contexts/LanguageContext";
-import Navigation from "@/components/Navigation";
+import Navigation from '@/components/Navigation';
+import { useLanguage } from '@/contexts/LanguageContext';
+import { Link } from 'wouter';
 
 export default function About() {
   const { t } = useLanguage();
 
   return (
-    <div className="min-h-screen relative overflow-hidden">
+    <div className="min-h-screen bg-background text-foreground">
       <Navigation />
-
-      {/* Hero graphic - fixed position */}
-      <div className="fixed top-0 right-0 w-[700px] h-[700px] opacity-60 pointer-events-none z-0">
-        <img 
-          src="/hero-graphic.svg" 
-          alt="LilaMaya broadcast network" 
-          className="w-full h-full object-contain drop-shadow-[0_0_30px_rgba(100,150,255,0.5)]"
-        />
-      </div>
-
-      {/* Main content */}
-      <main className="container relative z-10 pt-24 pb-20">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-6xl font-bold text-center mb-12 text-foreground">
-            {t('about_title')}
+      
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 px-4">
+        <div className="container mx-auto max-w-4xl text-center">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+            {t('about_hero_title')}
           </h1>
+          <p className="text-2xl md:text-3xl text-yellow-400 mb-8 font-semibold">
+            {t('about_hero_subtitle')}
+          </p>
+          <p className="text-lg md:text-xl text-gray-300 leading-relaxed mb-6">
+            {t('about_hero_p1')}
+          </p>
+          <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
+            {t('about_hero_p2')}
+          </p>
+        </div>
+      </section>
 
-          <div className="space-y-8">
-            {/* Mission */}
-            <div className="bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-8">
-              <h2 className="text-3xl font-bold text-primary mb-4">{t('about_mission_title')}</h2>
-              <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                {t('about_mission_description')}
-              </p>
-            </div>
-
-            {/* Vision */}
-            <div className="bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-8">
-              <h2 className="text-3xl font-bold text-primary mb-4">{t('about_vision_title')}</h2>
-              <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                {t('about_vision_description')}
-              </p>
-            </div>
-
-            {/* Story */}
-            <div className="bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-8">
-              <h2 className="text-3xl font-bold text-primary mb-4">{t('about_story_title')}</h2>
-              <p className="text-base md:text-lg text-foreground/90 leading-relaxed mb-4">
-                {t('about_story_description')}
-              </p>
-            </div>
-
-            {/* Values */}
-            <div className="bg-card/30 backdrop-blur-sm border border-primary/10 rounded-lg p-8">
-              <h2 className="text-3xl font-bold text-primary mb-6">{t('about_values_title')}</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <h3 className="text-xl font-semibold text-secondary-foreground mb-2">{t('value1_title')}</h3>
-                  <p className="text-foreground/80">{t('value1_description')}</p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-secondary-foreground mb-2">{t('value2_title')}</h3>
-                  <p className="text-foreground/80">{t('value2_description')}</p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-secondary-foreground mb-2">{t('value3_title')}</h3>
-                  <p className="text-foreground/80">{t('value3_description')}</p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-secondary-foreground mb-2">{t('value4_title')}</h3>
-                  <p className="text-foreground/80">{t('value4_description')}</p>
-                </div>
-              </div>
-            </div>
+      {/* What We Do Section */}
+      <section className="py-16 px-4 bg-gradient-to-b from-transparent to-blue-950/20">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+            {t('about_what_title')}
+          </h2>
+          <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
+            <p>{t('about_what_p1')}</p>
+            <p>{t('about_what_p2')}</p>
+            <p>{t('about_what_p3')}</p>
           </div>
         </div>
-      </main>
+      </section>
 
-      {/* Light blue gradient overlay */}
-      <div className="fixed inset-0 bg-gradient-to-br from-blue-700/60 via-blue-600/40 to-blue-500/30 -z-10"></div>
-      <div className="fixed inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-purple-500/30 via-transparent to-transparent -z-10"></div>
+      {/* Why We Exist Section */}
+      <section className="py-16 px-4">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+            {t('about_why_title')}
+          </h2>
+          <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
+            <p>{t('about_why_p1')}</p>
+            <p>{t('about_why_p2')}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Philosophy Section */}
+      <section className="py-16 px-4 bg-gradient-to-b from-transparent to-blue-950/20">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+            {t('about_philosophy_title')}
+          </h2>
+          <div className="grid gap-6">
+            {[1, 2, 3, 4, 5].map((num) => (
+              <div key={num} className="bg-blue-900/20 border border-blue-800/30 rounded-lg p-6 hover:border-yellow-400/50 transition-all">
+                <p className="text-xl font-semibold text-yellow-400 mb-2">
+                  {t(`about_philosophy_${num}_title`)}
+                </p>
+                <p className="text-gray-300">
+                  {t(`about_philosophy_${num}_desc`)}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Vision Section */}
+      <section className="py-16 px-4">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+            {t('about_vision_title')}
+          </h2>
+          <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
+            <p className="text-xl italic">{t('about_vision_p1')}</p>
+            <p>{t('about_vision_p2')}</p>
+            <p>{t('about_vision_p3')}</p>
+            <p className="text-xl font-semibold text-yellow-400">{t('about_vision_p4')}</p>
+            <p>{t('about_vision_p5')}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Careers Section */}
+      <section className="py-20 px-4 bg-gradient-to-b from-blue-950/20 to-transparent">
+        <div className="container mx-auto max-w-4xl text-center">
+          <h2 className="text-4xl font-bold mb-8 bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+            {t('about_careers_title')}
+          </h2>
+          <div className="space-y-6 text-lg text-gray-300 leading-relaxed mb-10">
+            <p>{t('about_careers_p1')}</p>
+            <p>{t('about_careers_p2')}</p>
+            <p>{t('about_careers_p3')}</p>
+          </div>
+          <Link href="/contact">
+            <a className="inline-block bg-yellow-400 hover:bg-yellow-500 text-blue-950 font-bold py-4 px-8 rounded-lg text-lg transition-all transform hover:scale-105">
+              {t('about_careers_button')}
+            </a>
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }
-

@@ -379,6 +379,46 @@ const translations: Record<Language, Translations> = {
     
     how_cta_title: 'Prêt à commencer votre parcours de diffusion ?',
     how_cta_description: 'Contactez-nous pour découvrir comment votre organisation peut obtenir une consultation et un plan d installation personnalisés.',
+    
+    // About page
+    about_hero_title: 'À Propos De LilaMaya',
+    about_hero_subtitle: 'Raviver un internet de plus en plus mort. Récupérer la technologie pour la culture, la créativité et la connexion humaine.',
+    about_hero_p1: 'LilaMaya est né d\'une conviction simple : qu\'internet était destiné à rapprocher les gens, pas à les éloigner.',
+    about_hero_p2: 'Nous venons du monde du spectacle vivant et des arts communautaires, et nous avons vu ce qui manquait — un moyen pour la culture locale de voyager au-delà des frontières, des langues et des fuseaux horaires sans perdre son humanité. Notre objectif est de ramener la technologie à son but originel : connecter les gens, partager des histoires et susciter des rencontres dans la vie réelle.',
+    
+    about_what_title: 'Ce Que Nous Faisons',
+    about_what_p1: 'LilaMaya aide les salles, associations culturelles et organisations à utiliser les outils numériques pour amplifier ce qu\'elles font déjà de mieux — créer des expériences partagées.',
+    about_what_p2: 'Nous concevons des systèmes de diffusion en direct et des formats créatifs qui rendent les performances, ateliers et événements communautaires visibles à travers le monde tout en ramenant les publics dans les espaces physiques.',
+    about_what_p3: 'Chaque diffusion devient à la fois un rassemblement en ligne et une invitation — une porte ouverte pour découvrir les artistes, festivals et vie culturelle d\'une ville. En même temps, nous aidons les organisations à générer des revenus durables à partir de leurs diffusions, garantissant que la culture puisse prospérer non seulement artistiquement, mais aussi économiquement.',
+    
+    about_why_title: 'Pourquoi Nous Existons',
+    about_why_p1: 'Internet était autrefois un lieu de découverte — plein d\'expérimentation, d\'art et d\'émerveillement partagé. Avec le temps, il est devenu fragmenté, hyper-commercialisé et de plus en plus déconnecté des personnes qui créent la vraie culture.',
+    about_why_p2: 'LilaMaya existe pour raviver cet esprit de connexion — pour nous rappeler que les outils numériques peuvent unir plutôt que diviser, que la diffusion en direct peut être intime plutôt qu\'impersonnelle, et que la technologie peut servir l\'art au lieu de l\'inverse.',
+    
+    about_philosophy_title: 'Notre Philosophie',
+    about_philosophy_1_title: 'La culture d\'abord.',
+    about_philosophy_1_desc: 'La technologie doit amplifier la créativité humaine, pas la remplacer.',
+    about_philosophy_2_title: 'L\'interactivité compte.',
+    about_philosophy_2_desc: 'Même à distance, les publics peuvent participer, pas seulement regarder.',
+    about_philosophy_3_title: 'Racines locales, portée mondiale.',
+    about_philosophy_3_desc: 'Chaque diffusion doit célébrer d\'où elle vient — tout en ouvrant des portes vers le monde.',
+    about_philosophy_4_title: 'Juste valeur pour la créativité.',
+    about_philosophy_4_desc: 'Les artistes, salles et travailleurs culturels méritent de gagner leur vie de leur travail.',
+    about_philosophy_5_title: 'Numérique avec un but.',
+    about_philosophy_5_desc: 'Chaque diffusion doit donner envie aux gens de se rencontrer, de partager et de vivre l\'art ensemble à nouveau — dans la vie réelle.',
+    
+    about_vision_title: 'Notre Vision',
+    about_vision_p1: 'Nous imaginons un paysage numérique qui se sent à nouveau vivant —',
+    about_vision_p2: 'où un concert à Lisbonne peut inspirer un spectateur à Tokyo, où un musée à Marseille peut accueillir une conversation avec des artistes à São Paulo, et où les publics se sentent connectés, curieux et partie de quelque chose de plus grand.',
+    about_vision_p3: 'LilaMaya n\'essaie pas de rendre internet plus grand — nous essayons de le rendre plus humain.',
+    about_vision_p4: 'Nous croyons que la culture nous connecte.',
+    about_vision_p5: 'Notre mission est de s\'assurer que cette connexion ne s\'estompe jamais — en ligne ou hors ligne.',
+    
+    about_careers_title: 'Carrières et Collaboration',
+    about_careers_p1: 'LilaMaya est un réseau croissant de producteurs, technologues, artistes et bâtisseurs de communautés travaillant ensemble pour réimaginer ce que le spectacle vivant et la culture numérique peuvent être.',
+    about_careers_p2: 'Nous recherchons toujours des personnes qui partagent nos valeurs — des personnes qui croient que la technologie doit servir la créativité, que la culture appartient à tous et que la connexion compte toujours.',
+    about_careers_p3: 'Si vous êtes passionné par l\'art, la diffusion, le design ou l\'innovation culturelle, contactez-nous — il y a toujours de la place sur notre scène.',
+    about_careers_button: 'Travaillez Avec Nous',
   },
   en: {
     // Navigation
@@ -752,6 +792,46 @@ const translations: Record<Language, Translations> = {
     
     how_cta_title: 'Ready to start your broadcasting journey?',
     how_cta_description: 'Contact us to discover how your organisation can get a personalised consultation and setup plan.',
+    
+    // About page
+    about_hero_title: 'About LilaMaya',
+    about_hero_subtitle: 'Reviving an increasingly dead internet. Reclaiming technology for culture, creativity, and human connection.',
+    about_hero_p1: 'LilaMaya was born from a simple belief: that the internet was meant to bring people closer, not push them apart.',
+    about_hero_p2: 'We come from the world of live performance and community arts, and we saw what was missing — a way for local culture to travel across borders, languages, and time zones without losing its humanity. Our goal is to bring technology back to its original purpose: to connect people, share stories, and spark encounters in real life.',
+    
+    about_what_title: 'What We Do',
+    about_what_p1: 'LilaMaya helps venues, cultural associations, and organisations use digital tools to amplify what they already do best — creating shared experiences.',
+    about_what_p2: 'We design live-stream systems and creative formats that make performances, workshops, and community events visible across the world while still bringing audiences back into physical spaces.',
+    about_what_p3: 'Each stream becomes both an online gathering and an invitation — an open door to discover a city\'s artists, festivals, and cultural life. At the same time, we help organisations generate sustainable revenue from their broadcasts, ensuring that culture can thrive not just artistically, but economically.',
+    
+    about_why_title: 'Why We Exist',
+    about_why_p1: 'The internet used to be a place of discovery — full of experimentation, art, and shared wonder. Over time, it became fragmented, hyper-commercialised, and increasingly disconnected from the people who make real culture happen.',
+    about_why_p2: 'LilaMaya exists to revive that spirit of connection — to remind us that digital tools can unite rather than divide, that livestreaming can be intimate rather than impersonal, and that technology can serve art instead of the other way around.',
+    
+    about_philosophy_title: 'Our Philosophy',
+    about_philosophy_1_title: 'Culture first.',
+    about_philosophy_1_desc: 'Technology should amplify human creativity, not replace it.',
+    about_philosophy_2_title: 'Interactivity matters.',
+    about_philosophy_2_desc: 'Even at a distance, audiences can participate, not just watch.',
+    about_philosophy_3_title: 'Local roots, global reach.',
+    about_philosophy_3_desc: 'Every broadcast should celebrate where it comes from — while opening doors to the world.',
+    about_philosophy_4_title: 'Fair value for creativity.',
+    about_philosophy_4_desc: 'Artists, venues, and cultural workers deserve to earn from their work.',
+    about_philosophy_5_title: 'Digital with purpose.',
+    about_philosophy_5_desc: 'Every stream should make people want to meet, share, and experience art together again — in real life.',
+    
+    about_vision_title: 'Our Vision',
+    about_vision_p1: 'We imagine a digital landscape that feels alive again —',
+    about_vision_p2: 'where a concert in Lisbon can inspire a viewer in Tokyo, where a museum in Marseille can host a conversation with artists in São Paulo, and where audiences feel connected, curious, and part of something larger.',
+    about_vision_p3: 'LilaMaya isn\'t trying to make the internet bigger — we\'re trying to make it more human.',
+    about_vision_p4: 'We believe culture connects us.',
+    about_vision_p5: 'Our mission is to make sure that connection never fades — online or off.',
+    
+    about_careers_title: 'Careers & Collaboration',
+    about_careers_p1: 'LilaMaya is a growing network of producers, technologists, artists, and community builders working together to reimagine what live performance and digital culture can be.',
+    about_careers_p2: 'We\'re always looking for people who share our values — people who believe technology should serve creativity, that culture belongs to everyone, and that connection still matters.',
+    about_careers_p3: 'If you\'re passionate about art, streaming, design, or cultural innovation, reach out — there\'s always room on our stage.',
+    about_careers_button: 'Work With Us',
   },
 };
 
