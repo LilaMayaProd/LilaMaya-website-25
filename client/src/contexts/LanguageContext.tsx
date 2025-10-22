@@ -46,7 +46,7 @@ const translations: Record<Language, Translations> = {
     capability4_description: 'Nous intégrons des outils interactifs — chat, sondages, Q&R, dédicaces numériques — et aidons les clients à fidéliser grâce aux newsletters, niveaux d adhésion et vitrines communautaires. Les audiences évoluent de spectateurs passifs en supporters actifs, contributeurs et donateurs.',
     
     capability5_title: 'Sachez ce qui fonctionne, développez ce qui se vend',
-    capability5_description: 'Notre tableau de bord unifié suit le comportement du public, les modèles d engagement, les performances publicitaires et la croissance des abonnements. Nous traduisons ces données en informations exploitables : quels formats fonctionnent, quels artistes attirent les spectateurs et quand le public s engage le plus.',
+    capability5_description: 'Notre tableau de bord unifié fournit des informations sur le comportement du public, les modèles d\'engagement, les performances publicitaires et la croissance des abonnements. Nous traduisons ces données en informations exploitables : quels formats fonctionnent, quels artistes attirent les spectateurs et quand le public s\'engage le plus.',
     
     // Production page
     production_hero_title: 'De n\'importe quelle scène au monde — en quelques clics',
@@ -501,7 +501,7 @@ const translations: Record<Language, Translations> = {
     capability4_description: 'We integrate interactive tools — chat, polls, Q&A, digital shoutouts — and help clients build loyalty through newsletters, membership tiers, and community showcases. Audiences evolve from passive viewers into active supporters, contributors, and donors.',
     
     capability5_title: 'Know what works, scale what sells',
-    capability5_description: 'Our unified dashboard tracks audience behaviour, engagement patterns, ad performance, and subscription growth. We translate this data into actionable insight: what formats work, which artists attract viewers, and when audiences engage most.',
+    capability5_description: 'Our unified dashboard provides insights into audience behaviour, engagement patterns, ad performance, and subscription growth. We translate this data into actionable insight: what formats work, which artists attract viewers, and when audiences engage most.',
     
     // Production page
     production_hero_title: 'From any stage to the world — in just a few clicks',
