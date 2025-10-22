@@ -140,6 +140,124 @@ const translations: Record<Language, Translations> = {
     
     programming_cta_title: 'Prêt à transformer vos événements en programmes récurrents ?',
     programming_cta_description: 'Découvrez comment LilaMaya peut donner vie à votre vision créative avec un soutien professionnel de bout en bout.',
+    
+    // Engagement page
+    engagement_hero_title: 'D une seule scène à un monde connecté',
+    engagement_hero_subtitle: 'Chaque performance, exposition ou événement communautaire mérite un public qui va au-delà des murs d une salle.',
+    engagement_hero_description: 'LilaMaya transforme la culture locale en expérience mondiale — aidant les communautés à partager leur créativité à travers les écrans, les continents et les générations. Notre mission est d aider les petites salles et associations à étendre leur portée, renforcer leur identité et attirer plus de personnes — en ligne et en personne — dans leur orbite.',
+    
+    engagement_capabilities_title: 'Engagement Communautaire et Croissance',
+    engagement_cap1_title: 'Portée Mondiale',
+    engagement_cap1_desc: 'Diffusez vers le web, mobile, TV connectée et plateformes sociales simultanément',
+    engagement_cap2_title: 'Audiences Interactives',
+    engagement_cap2_desc: 'Chat en direct, sondages et Q&A transforment les spectateurs en participants',
+    engagement_cap3_title: 'Communauté Vivante',
+    engagement_cap3_desc: 'Construisez un réseau de supporters, fans et mécènes qui se soucient de votre histoire',
+    engagement_cap4_title: 'Focus Artistes',
+    engagement_cap4_desc: 'Célébrez les créateurs locaux avec une exposition de qualité professionnelle',
+    engagement_cap5_title: 'Archive Culturelle',
+    engagement_cap5_desc: 'Construisez une bibliothèque numérique consultable de performances et expositions',
+    engagement_cap6_title: 'Impact Communautaire',
+    engagement_cap6_desc: 'Diffusez des initiatives locales pour renforcer les relations avec sponsors et financeurs',
+    
+    engagement_section1_title: 'Histoires Locales avec Portée Mondiale',
+    engagement_section1_p1: 'Votre prochaine performance pourrait être vue non seulement par les gens de votre ville, mais aussi par des familles à l étranger, des touristes planifiant leur prochain voyage, ou d anciens résidents se reconnectant de loin.',
+    engagement_section1_p2: 'L écosystème de diffusion de LilaMaya amène les scènes locales aux publics mondiaux — sans avoir besoin de réseaux de télévision nationaux ou d infrastructure complexe. Votre contenu peut être :',
+    engagement_section1_bullet1: 'Diffusé en direct sur votre site web et canaux sociaux',
+    engagement_section1_bullet2: 'Distribué sur les plateformes CTV (TV Connectée) — le même espace où les publics regardent déjà Netflix, Amazon ou YouTube',
+    engagement_section1_bullet3: 'Publié sous forme de clips courts pour Instagram, TikTok ou Facebook',
+    engagement_section1_bullet4: 'Multi-diffusé vers plusieurs destinations à la fois',
+    engagement_section1_bullet5: 'Ou intégré directement dans votre propre site en tant que lecteur personnalisé marqué pour votre salle',
+    engagement_section1_conclusion: 'Chaque performance devient une carte de visite numérique — une passerelle pour la découverte et la connexion.',
+    
+    engagement_section2_title: 'Audiences Interactives, Communautés Vivantes',
+    engagement_section2_p1: 'Avec LilaMaya, les spectateurs ne regardent pas seulement — ils participent. Les outils intégrés de chat en direct, sondages et Q&A du public transforment vos diffusions en expériences interactives et communautaires.',
+    engagement_section2_p2: 'Les spectateurs peuvent réagir en temps réel, voter pour des rappels, ou envoyer des applaudissements virtuels — et ces interactions construisent un sentiment d appartenance qui transcende la distance physique.',
+    engagement_section2_p3: 'Au fil du temps, votre public numérique devient une extension de votre communauté locale : un réseau de supporters, fans et mécènes qui se soucient de votre histoire.',
+    
+    engagement_section3_title: 'Mettre en Lumière les Artistes et Artisans en Coulisses',
+    engagement_section3_p1: 'Chaque ville, région ou association culturelle a ses propres héros créatifs — les peintres, danseurs, musiciens et artisans qui maintiennent la culture locale vivante. À travers des segments réguliers "Artiste de la Semaine" et "Focus Communautaire", LilaMaya aide les partenaires à célébrer ces voix, en leur offrant une exposition de qualité professionnelle et en donnant aux publics de nouvelles façons de se connecter avec les personnes derrière l art.',
+    engagement_section3_p2: 'Ces caractéristiques récurrentes enrichissent votre programmation et démontrent l inclusion culturelle, rendant votre organisation plus visible aux sponsors et financeurs.',
+    
+    engagement_section4_title: 'Mettre en Valeur les Projets et Initiatives Communautaires',
+    engagement_section4_p1: 'La culture n existe pas en isolation — elle reflète la vie d une communauté. C est pourquoi nous soutenons les partenaires dans la diffusion d initiatives locales : projets de durabilité, programmes éducatifs, efforts de préservation du patrimoine et campagnes d inclusion sociale.',
+    engagement_section4_p2: 'Chaque diffusion renforce votre image publique et construit des relations plus fortes avec les municipalités, conseils régionaux et sponsors qui veulent soutenir l impact culturel.',
+    engagement_section4_p3: 'Quand une communauté se voit à l écran, la fierté et la participation grandissent.',
+    
+    engagement_section5_title: 'Préserver le Présent pour l Avenir',
+    engagement_section5_p1: 'Chaque partenaire LilaMaya construit automatiquement une archive culturelle numérique — une bibliothèque organisée et consultable de performances, conférences et expositions. Ces archives deviennent des outils inestimables pour les chercheurs, éducateurs et organismes de financement, tout en préservant l histoire de votre organisation pour les générations futures.',
+    engagement_section5_p2: 'Elles transforment les moments en direct d aujourd hui en patrimoine de demain.',
+    
+    engagement_cta_title: 'Prêt à transformer votre communauté locale en réseau mondial ?',
+    engagement_cta_description: 'Découvrez comment LilaMaya peut amplifier votre portée et approfondir l engagement du public.',
+    
+    // Revenue page
+    revenue_hero_title: 'Transformer la passion culturelle en revenus durables',
+    revenue_hero_subtitle: 'Pour la plupart des organisations culturelles, l économie numérique ressemble à un labyrinthe.',
+    revenue_hero_description: 'Réseaux publicitaires, abonnements, tableaux de bord de données, niveaux de parrainage, acronymes comme CPM et SSP. LilaMaya dégage ce chemin. Nous gérons la complexité de la monétisation pour que vous puissiez vous concentrer sur la création, la performance et la connexion.',
+    revenue_hero_mission: 'Notre mission est simple : garantir que chaque diffusion, chaque clip et chaque performance fonctionne pour vous — pas seulement artistiquement, mais économiquement.',
+    
+    revenue_capabilities_title: 'Flux de Revenus Multiples',
+    revenue_cap1_title: 'Streaming Financé par la Publicité',
+    revenue_cap1_desc: 'Revenus passifs automatiques via des placements publicitaires intégrés',
+    revenue_cap2_title: 'Parrainages Locaux',
+    revenue_cap2_desc: 'Partenariats personnalisés qui renforcent les liens communautaires',
+    revenue_cap3_title: 'Événements Payants',
+    revenue_cap3_desc: 'Pay-per-view et abonnements mensuels pour contenus exclusifs',
+    revenue_cap4_title: 'Co-Productions',
+    revenue_cap4_desc: 'Partagez les droits de streaming et les profits avec les partenaires',
+    revenue_cap5_title: 'Subventions et Financement',
+    revenue_cap5_desc: 'Données et rapports pour renforcer les demandes de financement',
+    revenue_cap6_title: 'Merchandising',
+    revenue_cap6_desc: 'Ventes directes aux fans intégrées dans les streams en direct',
+    
+    revenue_section1_title: 'Faire Gagner Votre Contenu Pour Vous',
+    revenue_section1_p1: 'LilaMaya transforme la programmation culturelle en flux de revenus vivant. Grâce à notre plateforme intégrée et nos partenariats stratégiques, votre contenu peut générer des revenus automatiquement chaque fois qu il est visionné, partagé ou rejoué — sur les réseaux sociaux, votre site web ou la TV connectée.',
+    revenue_section1_p2: 'Notre système est conçu pour gérer toute l activité "en coulisses" — gestion publicitaire, paiements et suivi d audience — tout en vous fournissant des rapports clairs et des résultats prévisibles.',
+    
+    revenue_section2_title: 'Streaming Financé par la Publicité (AVOD)',
+    revenue_section2_p1: 'Tout comme les grands réseaux en ligne, vos diffusions peuvent comporter de courts placements publicitaires avant, pendant ou après l émission. Ceux-ci sont appelés pre-rolls, mid-rolls et post-rolls, et ils sont insérés automatiquement — vous n avez rien à faire.',
+    revenue_section2_p2: 'Chaque fois qu un spectateur regarde une publicité, vous gagnez des frais modestes. Sur des centaines ou des milliers de vues, cela devient un revenu passif — des revenus stables qui continuent de couler longtemps après l événement en direct.',
+    revenue_section2_p3: 'LilaMaya connecte vos streams à des réseaux publicitaires de confiance, garantissant que tout le contenu reste pertinent et approprié pour les publics culturels.',
+    revenue_section2_p4: 'Vous recevrez des rapports de performance transparents montrant les vues, le taux de remplissage publicitaire et les gains totaux — pas de jargon, juste des chiffres clairs.',
+    
+    revenue_section3_title: 'Parrainages et Partenariats Locaux',
+    revenue_section3_p1: 'Les organisations communautaires prospèrent grâce aux relations — et les sponsors veulent de la visibilité dans des espaces significatifs. Nous vous aidons à concevoir des opportunités de parrainage personnalisées qui semblent naturelles dans votre programmation :',
+    revenue_section3_bullet1: 'Mentions en milieu d émission',
+    revenue_section3_bullet2: 'Logos à l écran',
+    revenue_section3_bullet3: 'Génériques d ouverture "Présenté par..."',
+    revenue_section3_bullet4: 'Segments de marque liés aux missions culturelles ou éducatives',
+    revenue_section3_p2: 'Les entreprises locales obtiennent une exposition authentique, tandis que votre organisation construit un soutien stable et récurrent.',
+    revenue_section3_p3: 'Chaque partenariat renforce les liens entre votre mission culturelle et votre économie régionale.',
+    
+    revenue_section4_title: 'Événements Payants et Abonnements',
+    revenue_section4_p1: 'Tous les streams n ont pas besoin d être gratuits. Avec LilaMaya, vous pouvez facilement configurer un accès pay-per-view pour des concerts spéciaux, des ateliers ou des premières — ou offrir des abonnements mensuels incluant un visionnage sans publicité et du contenu exclusif.',
+    revenue_section4_p2: 'Ces modèles créent des revenus récurrents prévisibles qui complètent les subventions et les ventes de billets, fournissant une base fiable pour la programmation et le personnel.',
+    revenue_section4_p3: 'Les spectateurs sont heureux de contribuer lorsqu ils voient leur argent soutenir la créativité et la communauté.',
+    
+    revenue_section5_title: 'Co-Productions et Droits Partagés',
+    revenue_section5_p1: 'Les partenariats sont puissants — surtout lorsque tout le monde en bénéficie. Nous vous aidons à négocier des arrangements de co-production avec des festivals, des institutions culturelles et des artistes invités.',
+    revenue_section5_p2: 'En partageant les droits de streaming et VOD, vous pouvez prolonger la durée de vie de vos événements tout en partageant les profits équitablement.',
+    revenue_section5_p3: 'Ces collaborations élargissent votre catalogue, attirent des sponsors et créent plus d opportunités pour que vos artistes locaux soient vus au-delà de leurs frontières.',
+    
+    revenue_section6_title: 'Subventions, Inclusion et Financement RSE',
+    revenue_section6_p1: 'L accès numérique, l inclusion et la formation créative sont désormais des critères de financement clés en Europe. Avec le modèle de LilaMaya, votre salle peut démontrer un impact mesurable : accès accru, participation communautaire et données d audience.',
+    revenue_section6_p2: 'Cela vous rend plus compétitif pour le financement public et privé — des conseils des arts nationaux aux programmes de l UE comme Europe Créative ou FEDER.',
+    revenue_section6_p3: 'Nous fournissons des conseils, des rapports de données et des modèles pour aider à intégrer la programmation numérique dans vos propositions de subventions et RSE, augmentant vos chances de succès.',
+    
+    revenue_section7_title: 'Merchandising et Ventes Directes aux Fans',
+    revenue_section7_p1: 'Nous facilitons la vente directe via votre stream. Les spectateurs peuvent acheter de l artisanat local, des livres, de la musique ou des marchandises de marque en un seul clic pendant vos événements en direct.',
+    revenue_section7_p2: 'Ces intégrations transforment les spectateurs en mécènes et fournissent des retours immédiats et traçables pour les artistes et artisans.',
+    revenue_section7_p3: 'Vous pouvez même diffuser des mentions dans le stream ou des moments produits annoncés par l hôte — simple, engageant et authentique à votre contenu.',
+    
+    revenue_section8_title: 'Simplifier la Chaîne de Revenus Numériques',
+    revenue_section8_p1: 'Le monde de la publicité et de la distribution en ligne fonctionne sur un réseau de plateformes — DSP (Demand-Side Platforms), SSP (Supply-Side Platforms) et modèles de tarification basés sur le CPM. Vous n avez pas besoin de comprendre tout cela.',
+    revenue_section8_p2: 'LilaMaya gère ces relations pour vous, en optimisant le placement publicitaire, la visibilité et le retour sur investissement.',
+    revenue_section8_p3: 'Nous suivons tout — du nombre de personnes ayant regardé votre émission aux revenus générés — et fournissons un résumé propre et facile à lire à la fin de chaque cycle.',
+    revenue_section8_conclusion: 'Pas de tableaux de bord déroutants. Pas de frais cachés. Juste de la clarté et des progrès.',
+    
+    revenue_cta_title: 'Prêt à transformer votre contenu culturel en revenus durables ?',
+    revenue_cta_description: 'Découvrez comment LilaMaya peut débloquer de nouvelles sources de revenus pour votre organisation.',
   },
   en: {
     // Navigation
@@ -274,6 +392,124 @@ const translations: Record<Language, Translations> = {
     
     programming_cta_title: 'Ready to transform your events into recurring programs?',
     programming_cta_description: 'Discover how LilaMaya can bring your creative vision to life with end-to-end professional support.',
+    
+    // Engagement page
+    engagement_hero_title: 'From a single stage to a connected world',
+    engagement_hero_subtitle: 'Every performance, exhibition, or community event deserves an audience that goes beyond the walls of a venue.',
+    engagement_hero_description: 'LilaMaya transforms local culture into a global experience — helping communities share their creativity across screens, continents, and generations. Our mission is to help small venues and associations extend their reach, strengthen their identity, and bring more people — both online and in person — into their orbit.',
+    
+    engagement_capabilities_title: 'Community Engagement & Growth',
+    engagement_cap1_title: 'Global Reach',
+    engagement_cap1_desc: 'Broadcast to web, mobile, connected TV, and social platforms simultaneously',
+    engagement_cap2_title: 'Interactive Audiences',
+    engagement_cap2_desc: 'Live chat, polls, and Q&A transform viewers into participants',
+    engagement_cap3_title: 'Living Community',
+    engagement_cap3_desc: 'Build a network of supporters, fans, and patrons who care about your story',
+    engagement_cap4_title: 'Artist Spotlights',
+    engagement_cap4_desc: 'Celebrate local creators with professional-quality exposure',
+    engagement_cap5_title: 'Cultural Archive',
+    engagement_cap5_desc: 'Build a searchable digital library of performances and exhibitions',
+    engagement_cap6_title: 'Community Impact',
+    engagement_cap6_desc: 'Broadcast local initiatives to strengthen relationships with sponsors and funders',
+    
+    engagement_section1_title: 'Local Stories with Global Reach',
+    engagement_section1_p1: 'Your next performance could be seen not only by the people in your town, but also by families abroad, tourists planning their next trip, or former residents reconnecting from afar.',
+    engagement_section1_p2: 'LilaMaya\'s broadcast ecosystem brings local stages to global audiences — without needing national TV networks or complex infrastructure. Your content can be:',
+    engagement_section1_bullet1: 'Streamed live to your website and social channels',
+    engagement_section1_bullet2: 'Distributed across CTV (Connected TV) platforms — the same space where audiences already watch Netflix, Amazon, or YouTube',
+    engagement_section1_bullet3: 'Published as short-form clips for Instagram, TikTok, or Facebook',
+    engagement_section1_bullet4: 'Multi-streamed to several destinations at once',
+    engagement_section1_bullet5: 'Or embedded directly into your own site as a custom player branded for your venue',
+    engagement_section1_conclusion: 'Each performance becomes a digital calling card — a gateway for discovery and connection.',
+    
+    engagement_section2_title: 'Interactive Audiences, Living Communities',
+    engagement_section2_p1: 'With LilaMaya, viewers don\'t just watch — they participate. Integrated live chat, polls, and audience Q&A tools transform your broadcasts into interactive, communal experiences.',
+    engagement_section2_p2: 'Viewers can react in real time, vote for encores, or send virtual applause — and these interactions build a sense of belonging that transcends physical distance.',
+    engagement_section2_p3: 'Over time, your digital audience becomes an extension of your local community: a network of supporters, fans, and patrons who care about your story.',
+    
+    engagement_section3_title: 'Spotlighting the Artists & Artisans Behind the Scenes',
+    engagement_section3_p1: 'Every town, region, or cultural association has its own creative heroes — the painters, dancers, musicians, and craftspeople who keep local culture alive. Through regular "Artist of the Week" and "Community Spotlight" segments, LilaMaya helps partners celebrate those voices, offering them professional-quality exposure and giving audiences new ways to connect with the people behind the art.',
+    engagement_section3_p2: 'These recurring features enrich your programming and demonstrate cultural inclusion, making your organisation more visible to sponsors and funders.',
+    
+    engagement_section4_title: 'Showcasing Community Projects & Initiatives',
+    engagement_section4_p1: 'Culture doesn\'t exist in isolation — it reflects the life of a community. That\'s why we support partners in broadcasting local initiatives: sustainability projects, educational programs, heritage preservation efforts, and social inclusion campaigns.',
+    engagement_section4_p2: 'Each broadcast strengthens your public image and builds stronger relationships with municipalities, regional councils, and sponsors who want to support cultural impact.',
+    engagement_section4_p3: 'When a community sees itself on screen, pride and participation grow.',
+    
+    engagement_section5_title: 'Preserving the Present for the Future',
+    engagement_section5_p1: 'Every LilaMaya partner automatically builds a digital cultural archive — a searchable, organised library of performances, talks, and exhibitions. These archives become invaluable tools for researchers, educators, and funding bodies, while preserving your organisation\'s history for future generations.',
+    engagement_section5_p2: 'They turn today\'s live moments into tomorrow\'s heritage.',
+    
+    engagement_cta_title: 'Ready to transform your local community into a global network?',
+    engagement_cta_description: 'Discover how LilaMaya can amplify your reach and deepen audience engagement.',
+    
+    // Revenue page
+    revenue_hero_title: 'Turning cultural passion into sustainable income',
+    revenue_hero_subtitle: 'For most cultural organisations, the digital economy feels like a maze.',
+    revenue_hero_description: 'Ad networks, subscriptions, data dashboards, sponsorship tiers, acronyms like CPMs and SSPs. LilaMaya clears that path. We handle the complexity of monetisation so you can focus on creating, performing, and connecting.',
+    revenue_hero_mission: 'Our mission is simple: to make sure every broadcast, every clip, and every performance works for you — not just artistically, but economically.',
+    
+    revenue_capabilities_title: 'Multiple Revenue Streams',
+    revenue_cap1_title: 'Ad-Supported Streaming',
+    revenue_cap1_desc: 'Automatic passive income through integrated ad placements',
+    revenue_cap2_title: 'Local Sponsorships',
+    revenue_cap2_desc: 'Custom partnerships that strengthen community ties',
+    revenue_cap3_title: 'Ticketed Events',
+    revenue_cap3_desc: 'Pay-per-view and monthly subscriptions for exclusive content',
+    revenue_cap4_title: 'Co-Productions',
+    revenue_cap4_desc: 'Share streaming rights and profits with partners',
+    revenue_cap5_title: 'Grants & Funding',
+    revenue_cap5_desc: 'Data and reports to strengthen funding applications',
+    revenue_cap6_title: 'Merchandising',
+    revenue_cap6_desc: 'Direct-to-fan sales integrated into live streams',
+    
+    revenue_section1_title: 'Making Your Content Earn for You',
+    revenue_section1_p1: 'LilaMaya transforms cultural programming into a living revenue stream. Through our integrated platform and strategic partnerships, your content can generate income automatically each time it\'s viewed, shared, or replayed — across social media, your website, or connected TV.',
+    revenue_section1_p2: 'Our system is designed to handle all the "behind-the-scenes" business — ad management, payments, and audience tracking — while providing you with clear reports and predictable results.',
+    
+    revenue_section2_title: 'Ad-Supported Streaming (AVOD)',
+    revenue_section2_p1: 'Just like major online networks, your broadcasts can carry short ad placements before, during, or after the show. These are called pre-rolls, mid-rolls, and post-rolls, and they\'re inserted automatically — you don\'t have to do a thing.',
+    revenue_section2_p2: 'Each time a viewer watches an ad, you earn a small fee. Over hundreds or thousands of views, this becomes passive income — steady revenue that keeps flowing long after the live event.',
+    revenue_section2_p3: 'LilaMaya connects your streams to trusted advertising networks, ensuring all content remains relevant and appropriate for cultural audiences.',
+    revenue_section2_p4: 'You\'ll receive transparent performance reports showing views, ad fill rate, and total earnings — no jargon, just clear numbers.',
+    
+    revenue_section3_title: 'Sponsorships & Local Partnerships',
+    revenue_section3_p1: 'Community-based organisations thrive on relationships — and sponsors want visibility in meaningful spaces. We help you design custom sponsorship opportunities that feel natural within your programming:',
+    revenue_section3_bullet1: 'Mid-show mentions',
+    revenue_section3_bullet2: 'On-screen logos',
+    revenue_section3_bullet3: '"Presented by..." opening credits',
+    revenue_section3_bullet4: 'Branded segments linked to cultural or educational missions',
+    revenue_section3_p2: 'Local businesses get authentic exposure, while your organisation builds stable, recurring support.',
+    revenue_section3_p3: 'Every partnership strengthens ties between your cultural mission and your regional economy.',
+    
+    revenue_section4_title: 'Ticketed Events & Memberships',
+    revenue_section4_p1: 'Not every stream needs to be free. With LilaMaya, you can easily set up pay-per-view access for special concerts, workshops, or premieres — or offer monthly subscriptions that include ad-free viewing and exclusive content.',
+    revenue_section4_p2: 'These models create predictable recurring income that complements grants and ticket sales, providing a dependable base for programming and staff.',
+    revenue_section4_p3: 'Viewers are happy to contribute when they see their money supporting creativity and community.',
+    
+    revenue_section5_title: 'Co-Productions & Shared Rights',
+    revenue_section5_p1: 'Partnerships are powerful — especially when everyone benefits. We help you negotiate co-production arrangements with festivals, cultural institutions, and visiting artists.',
+    revenue_section5_p2: 'By sharing streaming and VOD rights, you can extend the lifespan of your events while splitting profits fairly.',
+    revenue_section5_p3: 'These collaborations grow your catalogue, attract sponsors, and create more opportunities for your local artists to be seen beyond their borders.',
+    
+    revenue_section6_title: 'Grants, Inclusion & CSR Funding',
+    revenue_section6_p1: 'Digital access, inclusion, and creative training are now key funding criteria across Europe. With LilaMaya\'s model, your venue can demonstrate measurable impact: increased access, community participation, and audience data.',
+    revenue_section6_p2: 'That makes you more competitive for public and private funding — from national arts councils to EU programs like Creative Europe or ERDF.',
+    revenue_section6_p3: 'We provide guidance, data reports, and templates to help integrate digital programming into your grant and CSR proposals, increasing your chances of success.',
+    
+    revenue_section7_title: 'Merchandising & Direct-to-Fan Sales',
+    revenue_section7_p1: 'We make it easy to sell directly through your stream. Viewers can purchase local crafts, books, music, or branded merchandise with a single click during your live events.',
+    revenue_section7_p2: 'These integrations turn viewers into patrons and provide immediate, trackable returns for artists and artisans alike.',
+    revenue_section7_p3: 'You can even run in-stream mentions or host-announced product moments — simple, engaging, and authentic to your content.',
+    
+    revenue_section8_title: 'Simplifying the Digital Revenue Chain',
+    revenue_section8_p1: 'The online advertising and distribution world runs on a web of platforms — DSPs (Demand-Side Platforms), SSPs (Supply-Side Platforms), and CPM-based pricing models. You don\'t need to understand any of that.',
+    revenue_section8_p2: 'LilaMaya manages those relationships for you, optimising ad placement, viewability, and return on investment.',
+    revenue_section8_p3: 'We track everything — from how many people watched your show to how much revenue it generated — and provide a clean, easy-to-read summary at the end of each cycle.',
+    revenue_section8_conclusion: 'No confusing dashboards. No hidden fees. Just clarity and progress.',
+    
+    revenue_cta_title: 'Ready to transform your cultural content into sustainable revenue?',
+    revenue_cta_description: 'Discover how LilaMaya can unlock new revenue streams for your organisation.',
   },
 };
 
