@@ -28,9 +28,15 @@ export default function Footer() {
             </Link>
           </div>
 
-          {/* Right: Copyright */}
+          {/* Right: Copyright & Legal */}
           <div className="text-center md:text-right text-gray-500 text-xs">
-            <p>{t('footer_copyright')}</p>
+            <p>
+              {t('footer_copyright')}
+              {' | '}
+              <Link href="/legal" className="hover:text-yellow-400 transition-colors">
+                {t('footer_legal_notice')}
+              </Link>
+            </p>
           </div>
         </div>
       </div>
