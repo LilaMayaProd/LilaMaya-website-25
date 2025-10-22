@@ -439,11 +439,28 @@ const translations: Record<Language, Translations> = {
     contact_info_subtitle: 'Parlons-en',
     
     contact_response_title: 'Temps De Réponse',
-    contact_response_description: 'Nous nous efforçons de répondre à toutes les demandes dans les 48 heures. Pour les demandes urgentes, veuillez l\'indiquer dans votre message.',
+    contact_response_description: 'Nous nous efforçons de répondre à toutes les demandes dans les 48 heures. Pour les demandes urgentes, veuillez l indiquer dans votre message.',
+    
+    // Legal page
+    legal_title: 'Mentions Légales',
+    legal_publisher_title: 'Propriétaire et Directeur de la Publication',
+    legal_owner_name: 'Daniel Garlington',
+    legal_owner_description: 'Créateur du projet LilaMaya (en phase de pré-immatriculation)',
+    legal_email: 'Email : info@lilamaya.org',
+    legal_address: 'Adresse postale disponible sur demande auprès de l’hébergeur.',
+    legal_hosting_title: 'Hébergeur',
+    legal_hosting_name: 'Vercel Inc.',
+    legal_hosting_address: '440 N Barranca Ave #4133, Covina, CA 91723, USA',
+    legal_initiative_note: 'LilaMaya est une initiative culturelle et médiatique numérique indépendante basée en France, actuellement en phase de pré-immatriculation.',
+    legal_intellectual_title: 'Propriété Intellectuelle',
+    legal_intellectual_content: 'L\'ensemble du contenu de ce site (textes, images, vidéos, logos) est la propriété exclusive de LilaMaya. Toute reproduction, distribution ou utilisation sans autorisation préalable est strictement interdite.',
+    legal_data_title: 'Données Personnelles',
+    legal_data_content: 'Les informations collectées via le formulaire de contact sont utilisées uniquement pour répondre à vos demandes. Conformément au RGPD, vous disposez d\'un droit d\'accès, de rectification et de suppression de vos données. Pour exercer ces droits, contactez-nous à info@lilamaya.org.',
     
     // Footer
     footer_tagline: 'Paris',
     footer_copyright: '© 2025 LilaMaya Productions',
+    footer_legal_notice: 'Mentions Légales',
   },
   en: {
     // Navigation
@@ -879,9 +896,26 @@ const translations: Record<Language, Translations> = {
     contact_response_title: 'Response Time',
     contact_response_description: 'We strive to respond to all inquiries within 48 hours. For urgent requests, please indicate this in your message.',
     
+    // Legal page
+    legal_title: 'Legal Notice',
+    legal_publisher_title: 'Owner and Publication Director',
+    legal_owner_name: 'Daniel Garlington',
+    legal_owner_description: 'Creator of the LilaMaya project (in pre-registration phase)',
+    legal_email: 'Email: info@lilamaya.org',
+    legal_address: 'Postal address available upon request from the hosting provider.',
+    legal_hosting_title: 'Hosting Provider',
+    legal_hosting_name: 'Vercel Inc.',
+    legal_hosting_address: '440 N Barranca Ave #4133, Covina, CA 91723, USA',
+    legal_initiative_note: 'LilaMaya is an independent cultural and digital media initiative based in France, currently in pre-registration.',
+    legal_intellectual_title: 'Intellectual Property',
+    legal_intellectual_content: 'All content on this website (text, images, graphics, logos) is the exclusive property of LilaMaya. Any reproduction, distribution, or use without prior written authorization is strictly prohibited.',
+    legal_data_title: 'Personal Data',
+    legal_data_content: 'Information collected through the contact form is used solely to respond to your inquiries. In accordance with GDPR, you have the right to access, rectify, and delete your personal data. To exercise these rights, contact us at info@lilamaya.org.',
+    
     // Footer
     footer_tagline: 'Paris',
     footer_copyright: '© 2025 LilaMaya Productions',
+    footer_legal_notice: 'Legal Notice',
   },
 };
 
