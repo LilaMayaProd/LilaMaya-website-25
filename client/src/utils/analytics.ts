@@ -15,4 +15,4 @@ export function initAnalytics() {
     console.warn('Umami analytics not configured - missing environment variables');
   }
 }
-// Trigger deployment - Mon Oct 27 08:59:55 EDT 2025
+
