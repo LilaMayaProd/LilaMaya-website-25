@@ -1,4 +1,5 @@
 import { useLanguage } from "@/contexts/LanguageContext";
+import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import Navigation from "@/components/Navigation";
 
 export default function WhatWeDo() {
@@ -6,7 +7,9 @@ export default function WhatWeDo() {
 
   return (
     <div className="min-h-screen relative overflow-hidden">
-      <Navigation />
+      <AnimatedHeroBackground />
+      <div className="relative z-10">
+        <Navigation />
 
       {/* Hero graphic - fixed position */}
       <div className="fixed top-0 right-0 w-[700px] h-[700px] opacity-60 pointer-events-none z-0">
@@ -96,6 +99,7 @@ export default function WhatWeDo() {
       {/* Light blue gradient overlay */}
       <div className="fixed inset-0 bg-gradient-to-br from-blue-700/60 via-blue-600/40 to-blue-500/30 -z-10"></div>
       <div className="fixed inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-purple-500/30 via-transparent to-transparent -z-10"></div>
+      </div>
     </div>
   );
 }

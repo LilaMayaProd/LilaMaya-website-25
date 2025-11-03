@@ -1,5 +1,9 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "@fontsource/monaspace-neon";
+@import "@fontsource/monaspace-neon/400.css";
+@import "@fontsource/monaspace-neon/700.css";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
 
 @custom-variant dark (&:is(.dark *));
 
@@ -120,7 +124,28 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'Garamond', 'EB Garamond', 'Cormorant Garamond', serif;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Monaspace Neon', 'Courier New', monospace;
+  }
+  
+  nav, nav * {
+    font-family: 'Monaspace Neon', 'Courier New', monospace;
+  }
+  
+  button, [role="button"], [type="button"], [type="submit"], [type="reset"] {
+    font-family: 'Monaspace Neon', 'Courier New', monospace;
+  }
+  
+  select, option {
+    font-family: 'Monaspace Neon', 'Courier New', monospace;
+  }
+  
+  /* Call-to-action elements */
+  a[class*="bg-yellow"], a[class*="bg-blue"], .cta, [class*="cta-"] {
+    font-family: 'Monaspace Neon', 'Courier New', monospace;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),

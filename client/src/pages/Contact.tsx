@@ -1,4 +1,5 @@
 import Navigation from '@/components/Navigation';
+import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import Footer from '@/components/Footer';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Link } from 'wouter';
@@ -50,8 +51,10 @@ export default function Contact() {
   };
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
-      <Navigation />
+    <div className="min-h-screen bg-background relative text-foreground">
+      <AnimatedHeroBackground />
+      <div className="relative z-10">
+        <Navigation />
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
@@ -238,6 +241,7 @@ export default function Contact() {
           </div>
         </div>
       </footer>
+      </div>
     </div>
   );
 }

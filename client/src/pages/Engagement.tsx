@@ -1,4 +1,5 @@
 import Navigation from '@/components/Navigation';
+import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import Footer from '@/components/Footer';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from '@/components/ui/button';
@@ -9,8 +10,10 @@ export default function Engagement() {
   const { t } = useLanguage();
 
   return (
-    <div className="min-h-screen bg-[#00154f]">
-      <Navigation />
+    <div className="min-h-screen bg-[#00154f] relative">
+      <AnimatedHeroBackground />
+      <div className="relative z-10">
+        <Navigation />
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
@@ -235,6 +238,7 @@ export default function Engagement() {
         </div>
       </section>
       <Footer />
+      </div>
     </div>
   );
 }
