@@ -1,6 +1,7 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import { useEffect } from 'react';
 
 export default function Home() {
@@ -18,17 +19,11 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-[#0a0f28] text-foreground">
       <Navigation />
 
-      {/* Hero graphic - fixed position */}
-      <div className="fixed top-0 right-0 w-[700px] h-[700px] opacity-80 pointer-events-none z-0">
-        <img 
-          src="/hero-graphic.svg" 
-          alt="LilaMaya broadcast network" 
-          className="w-full h-full object-contain drop-shadow-[0_0_30px_rgba(100,150,255,0.5)]"
-        />
-      </div>
+      {/* Animated Hero Background */}
+      <AnimatedHeroBackground />
 
       {/* Hero section */}
       <main className="relative z-10">
