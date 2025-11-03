@@ -27,24 +27,24 @@ export default function Home() {
 
       {/* Hero section */}
       <main className="relative z-10">
-        <div className="min-h-screen flex flex-col justify-center container max-w-4xl py-20 transition-opacity duration-500" style={{opacity: 'var(--hero-opacity, 1)'}}>
-          <div className="space-y-8">
+        <div className="min-h-screen flex flex-col justify-center container max-w-4xl py-12 sm:py-16 md:py-20 transition-opacity duration-500" style={{opacity: 'var(--hero-opacity, 1)'}}>
+          <div className="space-y-4 sm:space-y-6 md:space-y-8">
             {/* Main title */}
-            <h1 className="text-8xl md:text-9xl font-bold tracking-tight bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold tracking-tight bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent leading-tight">
               {t('hero_title')}
             </h1>
 
             {/* Subtitle */}
-            <h2 className="text-3xl md:text-4xl font-light text-primary tracking-wide">
+            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-light text-primary tracking-wide">
               {t('hero_subtitle')}
             </h2>
 
             {/* Description lines */}
-            <p className="text-xl md:text-2xl text-foreground/90 leading-relaxed max-w-3xl">
+            <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-foreground/90 leading-relaxed max-w-3xl">
               {t('hero_description')}
             </p>
 
-            <p className="text-lg md:text-xl text-foreground/80 leading-relaxed max-w-3xl">
+            <p className="text-base sm:text-lg md:text-xl text-foreground/80 leading-relaxed max-w-3xl">
               {t('hero_tagline')}
             </p>
           </div>

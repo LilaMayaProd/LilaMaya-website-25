@@ -229,3 +229,31 @@
   animation: fadeInLeft 0.8s ease-out;
 }
 
+
+/* Mobile-specific fixes for hero section */
+@media (max-width: 1023px) {
+  /* Ensure text doesn't overflow on mobile */
+  h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
+  }
+  
+  /* Prevent horizontal scrolling */
+  body {
+    overflow-x: hidden;
+  }
+  
+  /* Ensure container doesn't cause overflow */
+  .container {
+    max-width: 100%;
+  }
+}
+
+/* Fix for gradient text on mobile Safari */
+@supports (-webkit-background-clip: text) {
+  .bg-clip-text {
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+}
