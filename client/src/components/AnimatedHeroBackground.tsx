@@ -63,7 +63,7 @@ export default function AnimatedHeroBackground() {
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-0" style={{ perspective: '1000px' }}>
+    <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden" style={{ perspective: '1000px' }}>
       {/* Swirling background waves */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-pink-900/20 to-blue-900/20 animate-pulse"></div>
@@ -82,7 +82,7 @@ export default function AnimatedHeroBackground() {
 
       {/* Globe - responsive sizing for mobile and desktop */}
       <div 
-        className="absolute right-0 top-0 w-[40%] sm:w-[42%] md:w-[45%] lg:w-[50%] h-full opacity-60 lg:opacity-100 globe-container"
+        className="absolute right-0 top-0 w-[45%] sm:w-[48%] md:w-[50%] lg:w-[50%] h-full opacity-60 lg:opacity-100 globe-container overflow-hidden"
       >
         <Globe
           ref={globeEl}
@@ -148,8 +148,8 @@ export default function AnimatedHeroBackground() {
         
         @media (max-width: 1023px) {
           .globe-container {
-            transform: scale(0.65) translateX(10%);
-            transform-origin: center right;
+            transform: scale(0.75);
+            transform-origin: right center;
           }
         }
         
