@@ -80,8 +80,8 @@ export default function AnimatedHeroBackground() {
         ></div>
       </div>
 
-      {/* Globe - hidden on mobile, visible on larger screens */}
-      <div className="hidden lg:block absolute right-0 top-0 w-[50%] h-full">
+      {/* Globe - responsive sizing for mobile and desktop */}
+      <div className="absolute right-0 top-0 w-[35%] sm:w-[40%] md:w-[45%] lg:w-[50%] h-full opacity-70 lg:opacity-100">
         <Globe
           ref={globeEl}
           backgroundColor="rgba(0,0,0,0)"
