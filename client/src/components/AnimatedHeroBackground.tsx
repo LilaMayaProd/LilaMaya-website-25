@@ -63,7 +63,7 @@ export default function AnimatedHeroBackground() {
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-0">
+    <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-0" style={{ perspective: '1000px' }}>
       {/* Swirling background waves */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-pink-900/20 to-blue-900/20 animate-pulse"></div>
@@ -81,7 +81,9 @@ export default function AnimatedHeroBackground() {
       </div>
 
       {/* Globe - responsive sizing for mobile and desktop */}
-      <div className="absolute right-0 top-0 w-[30%] sm:w-[38%] md:w-[45%] lg:w-[50%] h-full opacity-70 lg:opacity-100">
+      <div 
+        className="absolute right-0 top-0 w-[40%] sm:w-[42%] md:w-[45%] lg:w-[50%] h-full opacity-60 lg:opacity-100 globe-container"
+      >
         <Globe
           ref={globeEl}
           backgroundColor="rgba(0,0,0,0)"
@@ -122,7 +124,7 @@ export default function AnimatedHeroBackground() {
         />
       </div>
 
-      {/* CSS for swirl animation */}
+      {/* CSS for swirl animation and globe depth */}
       <style>{`
         @keyframes swirl {
           0%, 100% {
@@ -136,6 +138,24 @@ export default function AnimatedHeroBackground() {
           }
           75% {
             transform: rotate(-5deg) scale(1.05);
+          }
+        }
+        
+        /* Push globe deeper in background on mobile */
+        .globe-container {
+          transform-style: preserve-3d;
+        }
+        
+        @media (max-width: 1023px) {
+          .globe-container {
+            transform: scale(0.65) translateX(10%);
+            transform-origin: center right;
+          }
+        }
+        
+        @media (min-width: 1024px) {
+          .globe-container {
+            transform: scale(1);
           }
         }
       `}</style>
