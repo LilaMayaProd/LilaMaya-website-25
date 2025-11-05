@@ -82,8 +82,7 @@ export default function AnimatedHeroBackground() {
 
       {/* Globe - responsive sizing for mobile and desktop */}
       <div 
-        className="absolute top-0 w-[50%] sm:w-[52%] md:w-[50%] lg:w-[50%] h-full opacity-60 lg:opacity-100 globe-container overflow-visible"
-        style={{ right: '-8%' }}
+        className="absolute right-0 top-0 w-[60%] sm:w-[58%] md:w-[50%] lg:w-[50%] h-full opacity-60 lg:opacity-100 globe-container overflow-visible"
       >
         <Globe
           ref={globeEl}
