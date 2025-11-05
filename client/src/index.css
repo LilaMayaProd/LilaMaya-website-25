@@ -250,6 +250,43 @@
   }
 }
 
+/* Enhanced mobile typography - prevent word breaking on small screens */
+@media (max-width: 639px) {
+  /* Reduce large heading sizes on mobile to prevent word breaks */
+  h2.text-5xl,
+  h2[class*="text-5xl"] {
+    font-size: 2.25rem !important; /* 36px instead of 48px */
+    line-height: 2.5rem !important;
+  }
+  
+  h2.text-6xl,
+  h2[class*="text-6xl"] {
+    font-size: 2.5rem !important; /* 40px instead of 60px */
+    line-height: 2.75rem !important;
+  }
+  
+  h3.text-3xl,
+  h3[class*="text-3xl"] {
+    font-size: 1.5rem !important; /* 24px instead of 30px */
+    line-height: 2rem !important;
+  }
+  
+  h3.text-4xl,
+  h3[class*="text-4xl"] {
+    font-size: 1.75rem !important; /* 28px instead of 36px */
+    line-height: 2.25rem !important;
+  }
+  
+  /* Better word breaking for all headings on mobile */
+  h1, h2, h3, h4, h5, h6 {
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: manual;
+    -webkit-hyphens: manual;
+    -moz-hyphens: manual;
+  }
+}
+
 /* Fix for gradient text on mobile Safari */
 @supports (-webkit-background-clip: text) {
   .bg-clip-text {
