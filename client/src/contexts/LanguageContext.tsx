@@ -23,12 +23,12 @@ const translations: Record<Language, Translations> = {
     // Hero section
     hero_title: 'LilaMaya',
     hero_subtitle: 'Votre Espace Vers Le Monde',
-    hero_description: 'De la caméra à la communauté : création, connexion et monétisation — le tout dans un seul écosystème.',
-    hero_tagline: 'Un studio communautaire, un espace d apprentissage, un canal de diffusion et un aimant à financement.',
+    hero_description: 'Des lieux sans limites, des communautés mondiales : création, connexion et monétisation — le tout dans un seul écosystème.',
+    hero_tagline: 'Étendez votre organisation au-delà de ses murs grâce à des événements en direct interactifs qui attirent plus de visiteurs à votre porte.',
     
     // Transformation section
-    transformation_headline: 'Passez en direct en quelques jours, pas en mois',
-    transformation_description: 'Les systèmes de production multi-caméras ont traditionnellement nécessité des mois de planification et d\'investissements massifs. LilaMaya simplifie les choses — en aidant les organisations culturelles et les salles à mettre en place des systèmes de diffusion complets ou un support de production à la demande en quelques semaines seulement.',
+    transformation_headline: 'Touchez des publics mondiaux. Développez votre impact local.',
+    transformation_description: 'Avec une production multi-caméras clé en main et des outils intuitifs, nous vous aidons à toucher de nouveaux publics. Grâce à des événements en direct interactifs, nous attirons de nouveaux visiteurs dans votre lieu et aidons votre espace culturel à prospérer en ligne et en personne.',
     
     // Capabilities section
     capabilities_headline: 'Conçu Pour Transformer Les Espaces En Studios',
@@ -49,9 +49,9 @@ const translations: Record<Language, Translations> = {
     capability5_description: 'Notre tableau de bord unifié fournit des informations sur le comportement du public, les modèles d\'engagement, les performances publicitaires et la croissance des abonnements. Nous traduisons ces données en informations exploitables : quels formats fonctionnent, quels artistes attirent les spectateurs et quand le public s\'engage le plus.',
     
     // Production page
-    production_hero_title: 'De n\'importe quelle scène au monde — en quelques clics',
+    production_hero_title: 'Un clic pour amener votre scène au monde',
     production_hero_subtitle: 'LilaMaya équipe les salles, associations culturelles et théâtres avec le même impact visuel autrefois réservé aux diffuseurs nationaux — mais conçu pour fonctionner avec le plus petit budget possible et un personnel minimal.',
-    production_hero_description: 'Notre approche commence par ce que vous avez déjà. Nous optimisons les projecteurs, systèmes d\'\u00e9clairage, systèmes audio et ordinateurs existants, en les intégrant dans une architecture multicaméra flexible qui évolue d\'une seule caméra à une configuration de studio entièrement automatisée.',
+        production_hero_description: 'Améliorez, ne reconstruisez pas. Nous évaluons votre technologie actuelle et la transformons en un système multi-caméras évolutif qui peut passer d\'une seule caméra à un studio automatisé complet.',
     
     production_capabilities_title: 'Puissance Technique et de Production',
     production_cap1_title: 'Systèmes de Caméras Intelligents',
@@ -71,10 +71,10 @@ const translations: Record<Language, Translations> = {
     production_section1_p1: 'Nous utilisons des caméras compactes et montables — y compris des unités PTZ (pan-tilt-zoom) et 4K à distance — qui offrent une profondeur cinématographique sans perturber la salle. Ces caméras peuvent être fixées aux plafonds, murs ou structures, permettant des mouvements fluides, des angles dynamiques et une commutation automatique des caméras. Tout est contrôlé via une interface logicielle intuitive unique, offrant même aux petites équipes des visuels de qualité professionnelle.',
     production_section1_p2: 'Chaque installation est adaptée à l\'acoustique, l\'\u00e9clairage et l\'architecture de votre espace — garantissant que chaque performance soit exceptionnelle visuellement et auditivement, qu\'il s\'agisse d\'un concert de chambre, d\'une pièce communautaire ou d\'un atelier interactif.',
     
-    production_section2_title: 'Production à Distance et Assistée',
-    production_section2_p1: 'Toutes les organisations n\'ont pas une équipe technique — et c\'est exactement pourquoi LilaMaya a été conçu pour le fonctionnement à distance. Notre réseau de producteurs peut se connecter à votre système, surveiller vos flux, changer de caméra, équilibrer l\'audio et gérer les superpositions depuis n\'importe où dans le monde. Votre personnel peut se concentrer sur l\'art, tandis que nous gérons la diffusion.',
-    production_section2_p2: 'Pour les productions autogérées, les préréglages automatisés gèrent les transitions et les signaux de caméra — votre spectacle peut pratiquement se dérouler tout seul.',
-    production_section2_p3: 'Le résultat : une sortie de qualité diffusion avec pratiquement zéro technicien sur site.',
+    production_section2_title: 'Production à distance et assistée',
+    production_section2_p1: 'Toutes les organisations n\'ont pas une équipe technique, c\'est exactement pourquoi LilaMaya est conçu pour le fonctionnement à distance. Notre réseau de producteurs peut se connecter à votre système depuis n\'importe où, surveiller vos flux, changer de caméra, équilibrer l\'audio et gérer les superpositions. Votre équipe peut se concentrer sur la performance pendant que nous nous occupons de la diffusion.',
+    production_section2_p2: 'Si vous préférez gérer les choses vous-même, les préréglages automatisés gèrent les signaux de caméra et les transitions. Votre spectacle peut presque se dérouler tout seul.',
+    production_section2_p3: 'Le résultat est une production de qualité diffusion avec peu ou pas de personnel technique sur site requis.',
     
     production_section3_title: 'Sous-titres, Doublage et Accessibilité',
     production_section3_p1: 'L\'\u00e9cosystème de LilaMaya comprend des outils optionnels de sous-titrage et de doublage multilingues. Nous pouvons générer automatiquement des sous-titres ou enregistrer des traductions en voix off, permettant à vos performances et contenus éducatifs d\'atteindre de nouveaux publics et institutions partenaires à travers les régions et les langues. Cela élargit non seulement votre portée mais renforce l\'\u00e9ligibilité aux financements d\'\u00e9change culturel et d\'inclusion.',
@@ -87,7 +87,7 @@ const translations: Record<Language, Translations> = {
     production_cta_description: 'Découvrez comment LilaMaya peut équiper votre espace avec une puissance de production professionnelle — sans la complexité ni le coût.',
     
     // CTA section
-    cta_headline: 'Prêt à transformer votre espace en studio de diffusion ?',
+    cta_headline: 'Prêt à ouvrir votre espace au monde ?',
     cta_description: 'Contactez-nous pour découvrir comment votre organisation peut obtenir un contrôle et une flexibilité inégalés grâce à votre propre système de production dédié.',
     cta_button: 'Contactez-Nous',
     
@@ -194,7 +194,7 @@ const translations: Record<Language, Translations> = {
     // Revenue page
     revenue_hero_title: 'Transformer la passion culturelle en revenus durables',
     revenue_hero_subtitle: 'Pour la plupart des organisations culturelles, l économie numérique ressemble à un labyrinthe.',
-    revenue_hero_description: 'Réseaux publicitaires, abonnements, tableaux de bord de données, niveaux de parrainage, acronymes comme CPM et SSP. LilaMaya dégage ce chemin. Nous gérons la complexité de la monétisation pour que vous puissiez vous concentrer sur la création, la performance et la connexion.',
+    revenue_hero_description: 'Réseaux publicitaires, abonnements, tableaux de bord, niveaux de parrainage, CPM, SSP, il y a beaucoup à naviguer. LilaMaya dégage ce chemin. Nous gérons la complexité de la monétisation pour que vous puissiez vous concentrer sur votre activité, votre public et votre communauté.',
     revenue_hero_mission: 'Notre mission est simple : garantir que chaque diffusion, chaque clip et chaque performance fonctionne pour vous — pas seulement artistiquement, mais économiquement.',
     
     revenue_capabilities_title: 'Flux de Revenus Multiples',
@@ -212,8 +212,8 @@ const translations: Record<Language, Translations> = {
     revenue_cap6_desc: 'Ventes directes aux fans intégrées dans les streams en direct',
     
     revenue_section1_title: 'Faire Gagner Votre Contenu Pour Vous',
-    revenue_section1_p1: 'LilaMaya transforme la programmation culturelle en flux de revenus vivant. Grâce à notre plateforme intégrée et nos partenariats stratégiques, votre contenu peut générer des revenus automatiquement chaque fois qu il est visionné, partagé ou rejoué — sur les réseaux sociaux, votre site web ou la TV connectée.',
-    revenue_section1_p2: 'Notre système est conçu pour gérer toute l activité "en coulisses" — gestion publicitaire, paiements et suivi d audience — tout en vous fournissant des rapports clairs et des résultats prévisibles.',
+    revenue_section1_p1: 'LilaMaya transforme la programmation culturelle en flux de revenus vivant. Grâce à notre plateforme et nos partenariats, votre contenu peut générer des revenus chaque fois qu\'il est visionné, partagé ou rejoué sur les réseaux sociaux, votre site web ou la TV connectée.',
+    revenue_section1_p2: 'Nous nous occupons de l\'aspect commercial en arrière-plan : gestion publicitaire, paiements et informations sur le public. Vous recevez des rapports clairs, des résultats prévisibles et une compréhension plus approfondie de qui est votre public, afin de pouvoir établir des liens plus solides avec lui.',
     
     revenue_section2_title: 'Streaming Financé par la Publicité (AVOD)',
     revenue_section2_p1: 'Tout comme les grands réseaux en ligne, vos diffusions peuvent comporter de courts placements publicitaires avant, pendant ou après l émission. Ceux-ci sont appelés pre-rolls, mid-rolls et post-rolls, et ils sont insérés automatiquement — vous n avez rien à faire.',
@@ -251,10 +251,10 @@ const translations: Record<Language, Translations> = {
     revenue_section7_p3: 'Vous pouvez même diffuser des mentions dans le stream ou des moments produits annoncés par l hôte — simple, engageant et authentique à votre contenu.',
     
     revenue_section8_title: 'Simplifier la Chaîne de Revenus Numériques',
-    revenue_section8_p1: 'Le monde de la publicité et de la distribution en ligne fonctionne sur un réseau de plateformes — DSP (Demand-Side Platforms), SSP (Supply-Side Platforms) et modèles de tarification basés sur le CPM. Vous n avez pas besoin de comprendre tout cela.',
-    revenue_section8_p2: 'LilaMaya gère ces relations pour vous, en optimisant le placement publicitaire, la visibilité et le retour sur investissement.',
-    revenue_section8_p3: 'Nous suivons tout — du nombre de personnes ayant regardé votre émission aux revenus générés — et fournissons un résumé propre et facile à lire à la fin de chaque cycle.',
-    revenue_section8_conclusion: 'Pas de tableaux de bord déroutants. Pas de frais cachés. Juste de la clarté et des progrès.',
+    revenue_section8_p1: 'Le monde de la publicité et de la distribution en ligne fonctionne sur un réseau de plateformes, DSP (Demand-Side Platforms), SSP (Supply-Side Platforms) et modèles de tarification basés sur le CPM. Vous n\'avez pas à vous en soucier.',
+    revenue_section8_p2: 'LilaMaya gère ces relations pour vous et s\'assure que votre contenu est placé dans les bons environnements pour la visibilité et les revenus.',
+    revenue_section8_p3: 'Nous mesurons les performances en termes simples et significatifs : combien de personnes ont regardé, comment votre contenu a performé et combien de revenus il a générés. Chaque cycle se termine par un résumé clair et facile à lire.',
+    revenue_section8_conclusion: 'Pas de tableaux de bord déroutants. Pas de frais cachés. Juste de la transparence et de la croissance.',
     
     revenue_cta_title: 'Prêt à transformer votre contenu culturel en revenus durables ?',
     revenue_cta_description: 'Découvrez comment LilaMaya peut débloquer de nouvelles sources de revenus pour votre organisation.',
@@ -263,7 +263,7 @@ const translations: Record<Language, Translations> = {
     growth_hero_title: 'D\'une scène à un réseau culturel partagé',
     growth_hero_subtitle: 'Lorsqu\'une salle locale, une association culturelle ou une organisation rejoint LilaMaya, elle ne commence pas seulement à diffuser — elle devient partie d\'une communauté connectée et collaborative.',
     growth_hero_description: 'Chaque diffusion renforce la visibilité de l\'artiste, de l\'organisation et de la ville qu\'elle représente. Ensemble, ils forment un nouveau réseau culturel : un circuit vivant de créativité qui traverse les frontières, les langues et les générations.',
-    growth_hero_mission: 'Notre objectif est simple : faire de chaque événement culturel une partie de quelque chose de plus grand — quelque chose de vu, partagé et valorisé bien au-delà de ses murs.',
+    growth_hero_mission: 'Nous existons pour faire de chaque événement culturel une partie de quelque chose de plus grand, quelque chose qui peut être vu, partagé et valorisé bien au-delà de la salle où il se déroule.',
     
     growth_capabilities_title: 'Croissance et Visibilité du Réseau',
     growth_cap1_title: 'Promotion Croisée',
@@ -324,7 +324,7 @@ const translations: Record<Language, Translations> = {
     // How It Works page
     how_hero_title: 'Du Premier Contact à la Première Diffusion',
     how_hero_subtitle: 'LilaMaya a été conçu pour rendre le chemin de la première conversation à votre premier live stream simple, guidé et sans stress.',
-    how_hero_description: 'Chaque étape est soutenue par notre équipe — donc même sans formation technique, vous vous sentirez en confiance pour passer en direct.',
+    how_hero_description: 'Chaque étape est soutenue par notre équipe afin que tout le monde puisse se sentir en confiance pour passer en direct.',
     
     how_step1_title: 'Découverte et Consultation',
     how_step1_desc: 'Nous commençons par comprendre vos objectifs, votre espace et votre public lors d un appel de consultation amical.',
@@ -478,12 +478,12 @@ const translations: Record<Language, Translations> = {
     // Hero section
     hero_title: 'LilaMaya',
     hero_subtitle: 'Your Space To The World',
-    hero_description: 'From camera to community: creation, connection, and monetisation — all in one ecosystem.',
-    hero_tagline: 'A community studio, a learning space, a broadcast outlet, and a funding magnet.',
+    hero_description: 'Boundless venues, global communities: creation, connection, and monetisation — all in one ecosystem.',
+    hero_tagline: 'Extend your organisation beyond its walls with interactive live events that bring more people through your front door.',
     
     // Transformation section
-    transformation_headline: 'Go live in days, not months',
-    transformation_description: 'Multi-camera production systems have traditionally taken months of planning and massive investment. LilaMaya makes it simple — helping cultural organisations and venues set up complete broadcast systems or on-demand production support in just a few weeks.',
+    transformation_headline: 'Reach global audiences. Grow your local impact.',
+    transformation_description: 'With turnkey multi-camera production and intuitive tools, we help you connect to new audiences. Through interactive live events, we bring fresh visitors to your venue and help your cultural space thrive online and in person.',
     
     // Capabilities section
     capabilities_headline: 'Designed To Transform Spaces Into Studios',
@@ -504,9 +504,9 @@ const translations: Record<Language, Translations> = {
     capability5_description: 'Our unified dashboard provides insights into audience behaviour, engagement patterns, ad performance, and subscription growth. We translate this data into actionable insight: what formats work, which artists attract viewers, and when audiences engage most.',
     
     // Production page
-    production_hero_title: 'From any stage to the world — in just a few clicks',
+    production_hero_title: 'One click to take your stage to the world',
     production_hero_subtitle: 'LilaMaya equips venues, cultural associations, and theatres with the same visual impact once reserved for national broadcasters — but designed to work with the smallest possible budget and minimal staff.',
-    production_hero_description: 'Our approach begins with what you already have. We optimise existing projectors, lighting, sound systems, and computers, integrating them into a flexible multicam architecture that scales from a single camera to a fully automated studio setup.',
+    production_hero_description: 'Upgrade, don\'t rebuild. We assess your current tech and turn it into a scalable multi-camera system that can evolve from a single camera to a complete automated studio.',
     
     production_capabilities_title: 'Core Technical & Production Power',
     production_cap1_title: 'Smart Camera Systems',
@@ -526,10 +526,9 @@ const translations: Record<Language, Translations> = {
     production_section1_p1: 'We use compact, mountable cameras — including PTZ (pan–tilt–zoom) and 4K remote units — that deliver cinematic depth without disrupting the venue. These cameras can be fixed to ceilings, walls, or trusses, allowing for smooth motion, dynamic angles, and automated camera switching. Everything is controlled through a single intuitive software interface, giving even small teams professional-grade visuals.',
     production_section1_p2: 'Each installation is tailored to the acoustics, lighting, and architecture of your space — ensuring every performance looks and sounds exceptional, whether it’s a chamber concert, community play, or interactive workshop.',
     
-    production_section2_title: 'Remote & Assisted Production',
-    production_section2_p1: 'Not every organisation has a technical team — and that’s exactly why LilaMaya was designed for remote operation. Our network of producers can log into your system, monitor your feeds, switch cameras, balance audio, and manage overlays from anywhere in the world. Your staff can focus on the art, while we handle the broadcast.',
-    production_section2_p2: 'For self-managed productions, automated presets manage transitions and camera cues — your show can practically run itself.',
-    production_section2_p3: 'The result: broadcast-quality output with close to zero on-site technicians.',
+    production_section2_title: 'Remote and Assisted Production',    production_section2_p1: 'Not every organisation has a technical team, which is exactly why LilaMaya is built for remote operation. Our network of producers can log into your system from anywhere, monitor your feeds, switch cameras, balance audio, and manage overlays. Your team can focus on the performance while we take care of the broadcast.',
+    production_section2_p2: 'If you prefer to run things yourself, automated presets handle camera cues and transitions. Your show can almost run on its own.',
+    production_section2_p3: 'The result is broadcast-quality production with little to no on-site technical staff required.',
     
     production_section3_title: 'Subtitles, Dubbing & Accessibility',
     production_section3_p1: 'LilaMaya’s ecosystem includes optional multi-language subtitling and dubbing tools. We can automatically generate subtitles or record voice-over translations, allowing your performances and educational content to reach new audiences and partner institutions across regions and languages. This not only widens your reach but strengthens eligibility for cultural exchange and inclusion funding.',
@@ -542,7 +541,7 @@ const translations: Record<Language, Translations> = {
     production_cta_description: 'Discover how LilaMaya can equip your space with professional production power — without the complexity or cost.',
     
     // CTA section
-    cta_headline: 'Ready to transform your space into a broadcast studio?',
+    cta_headline: 'Ready to open your space to the world?',
     cta_description: 'Reach out to learn how your organization can gain unparalleled control and flexibility through your own dedicated production system.',
     cta_button: 'Contact Us',
     
@@ -649,7 +648,7 @@ const translations: Record<Language, Translations> = {
     // Revenue page
     revenue_hero_title: 'Turning cultural passion into sustainable income',
     revenue_hero_subtitle: 'For most cultural organisations, the digital economy feels like a maze.',
-    revenue_hero_description: 'Ad networks, subscriptions, data dashboards, sponsorship tiers, acronyms like CPMs and SSPs. LilaMaya clears that path. We handle the complexity of monetisation so you can focus on creating, performing, and connecting.',
+    revenue_hero_description: 'Ad networks, subscriptions, dashboards, sponsorship tiers, CPMs, SSPs, it\'s a lot to navigate. LilaMaya clears that path. We handle the complexity of monetisation so you can focus on your business, your audience and your community.',
     revenue_hero_mission: 'Our mission is simple: to make sure every broadcast, every clip, and every performance works for you — not just artistically, but economically.',
     
     revenue_capabilities_title: 'Multiple Revenue Streams',
@@ -667,8 +666,8 @@ const translations: Record<Language, Translations> = {
     revenue_cap6_desc: 'Direct-to-fan sales integrated into live streams',
     
     revenue_section1_title: 'Making Your Content Earn for You',
-    revenue_section1_p1: 'LilaMaya transforms cultural programming into a living revenue stream. Through our integrated platform and strategic partnerships, your content can generate income automatically each time it\'s viewed, shared, or replayed — across social media, your website, or connected TV.',
-    revenue_section1_p2: 'Our system is designed to handle all the "behind-the-scenes" business — ad management, payments, and audience tracking — while providing you with clear reports and predictable results.',
+    revenue_section1_p1: 'LilaMaya turns cultural programming into a living revenue stream. Through our platform and partnerships, your content can generate income each time it is viewed, shared or replayed on social media, your website or connected TV.',
+    revenue_section1_p2: 'We take care of the business side in the background: ad management, payments and audience insights. You receive clear reports, predictable results and a deeper understanding of who your audience is, so you can build stronger connections with them.',
     
     revenue_section2_title: 'Ad-Supported Streaming (AVOD)',
     revenue_section2_p1: 'Just like major online networks, your broadcasts can carry short ad placements before, during, or after the show. These are called pre-rolls, mid-rolls, and post-rolls, and they\'re inserted automatically — you don\'t have to do a thing.',
@@ -706,10 +705,10 @@ const translations: Record<Language, Translations> = {
     revenue_section7_p3: 'You can even run in-stream mentions or host-announced product moments — simple, engaging, and authentic to your content.',
     
     revenue_section8_title: 'Simplifying the Digital Revenue Chain',
-    revenue_section8_p1: 'The online advertising and distribution world runs on a web of platforms — DSPs (Demand-Side Platforms), SSPs (Supply-Side Platforms), and CPM-based pricing models. You don\'t need to understand any of that.',
-    revenue_section8_p2: 'LilaMaya manages those relationships for you, optimising ad placement, viewability, and return on investment.',
-    revenue_section8_p3: 'We track everything — from how many people watched your show to how much revenue it generated — and provide a clean, easy-to-read summary at the end of each cycle.',
-    revenue_section8_conclusion: 'No confusing dashboards. No hidden fees. Just clarity and progress.',
+    revenue_section8_p1: 'The online advertising and distribution world runs on a web of platforms, DSPs (Demand-Side Platforms), SSPs (Supply-Side Platforms), and CPM-based pricing models. You don\'t need to worry about any of that.',
+    revenue_section8_p2: 'LilaMaya handles these relationships for you and makes sure your content is placed in the right environments for visibility and revenue.',
+    revenue_section8_p3: 'We measure performance in simple, meaningful terms: how many people watched, how your content performed and how much income it generated. Each cycle ends with a clear, easy-to-read summary.',
+    revenue_section8_conclusion: 'No confusing dashboards. No hidden fees. Just transparency and growth.',
     
     revenue_cta_title: 'Ready to transform your cultural content into sustainable revenue?',
     revenue_cta_description: 'Discover how LilaMaya can unlock new revenue streams for your organisation.',
@@ -718,7 +717,7 @@ const translations: Record<Language, Translations> = {
     growth_hero_title: 'From one stage to a shared cultural network',
     growth_hero_subtitle: 'When a local venue, cultural association, or organisation joins LilaMaya, it doesn\'t just start streaming — it becomes part of a connected, collaborative community.',
     growth_hero_description: 'Every broadcast strengthens the visibility of the artist, the organisation, and the city it represents. Together, they form a new cultural network: a living circuit of creativity that spans borders, languages, and generations.',
-    growth_hero_mission: 'Our goal is simple: to make every cultural event part of something larger — something seen, shared, and valued far beyond its walls.',
+    growth_hero_mission: 'We exist to make every cultural event part of something bigger, something that can be seen, shared and valued far beyond the room it happens in.',
     
     growth_capabilities_title: 'Network Growth & Visibility',
     growth_cap1_title: 'Cross-Promotion',
@@ -779,7 +778,7 @@ const translations: Record<Language, Translations> = {
     // How It Works page
     how_hero_title: 'From First Contact to First Broadcast',
     how_hero_subtitle: 'LilaMaya was designed to make the path from first conversation to your first live stream simple, guided, and stress-free.',
-    how_hero_description: 'Every step is supported by our team — so even without a technical background, you\'ll feel confident going live.',
+    how_hero_description: 'Every step is supported by our team so anyone can feel confident going live.',
     
     how_step1_title: 'Discovery & Consultation',
     how_step1_desc: 'We begin by understanding your goals, your space, and your audience through a friendly consultation call.',
