@@ -82,8 +82,8 @@ export default function AnimatedHeroBackground() {
 
       {/* Globe - responsive sizing for mobile and desktop */}
       <div 
-        className="absolute -right-[15%] top-0 w-[85%] sm:w-[80%] md:w-[65%] lg:w-[65%] h-full opacity-60 lg:opacity-100 globe-container overflow-visible"
-        style={{ transform: 'translate3d(15%, 0, -30%)' }}
+        className="absolute -right-[15%] top-0 w-[60%] sm:w-[65%] md:w-[65%] lg:w-[65%] h-full opacity-60 lg:opacity-100 globe-container overflow-visible"
+        style={{ transform: 'translate3d(0%, 0, -30%)' }}
       >
         <Globe
           ref={globeEl}
@@ -149,14 +149,14 @@ export default function AnimatedHeroBackground() {
         
         @media (max-width: 1023px) {
           .globe-container {
-            transform: scale(0.75) translate3d(15%, 0, -30%);
+            transform: scale(0.65) translate3d(0%, 0, -30%);
             transform-origin: right center;
           }
         }
         
         @media (min-width: 1024px) {
           .globe-container {
-            transform: scale(1) translate3d(15%, 0, -30%);
+            transform: scale(1) translate3d(0%, 0, -30%);
           }
         }
       `}</style>
