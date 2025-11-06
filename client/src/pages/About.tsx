@@ -16,7 +16,7 @@ export default function About() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
         <div className="container mx-auto max-w-4xl text-center">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white">
             {t('about_hero_title')}
           </h1>
           <p className="text-2xl md:text-3xl text-yellow-400 mb-8 font-semibold">
@@ -34,7 +34,7 @@ export default function About() {
       {/* What We Do Section */}
       <section className="py-16 px-4 bg-gradient-to-b from-transparent to-blue-950/20">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+          <h2 className="text-4xl font-bold mb-8 text-center text-white">
             {t('about_what_title')}
           </h2>
           <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
@@ -48,7 +48,7 @@ export default function About() {
       {/* Why We Exist Section */}
       <section className="py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+          <h2 className="text-4xl font-bold mb-8 text-center text-white">
             {t('about_why_title')}
           </h2>
           <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
@@ -61,7 +61,7 @@ export default function About() {
       {/* Philosophy Section */}
       <section className="py-16 px-4 bg-gradient-to-b from-transparent to-blue-950/20">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+          <h2 className="text-4xl font-bold mb-12 text-center text-white">
             {t('about_philosophy_title')}
           </h2>
           <div className="grid gap-6">
@@ -82,7 +82,7 @@ export default function About() {
       {/* Vision Section */}
       <section className="py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+          <h2 className="text-4xl font-bold mb-8 text-center text-white">
             {t('about_vision_title')}
           </h2>
           <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
@@ -98,7 +98,7 @@ export default function About() {
       {/* Careers Section */}
       <section className="py-20 px-4 bg-gradient-to-b from-blue-950/20 to-transparent">
         <div className="container mx-auto max-w-4xl text-center">
-          <h2 className="text-4xl font-bold mb-8 bg-gradient-to-r from-blue-600 via-slate-600 to-purple-700 bg-clip-text text-transparent">
+          <h2 className="text-4xl font-bold mb-8 text-white">
             {t('about_careers_title')}
           </h2>
           <div className="space-y-6 text-lg text-gray-300 leading-relaxed mb-10">

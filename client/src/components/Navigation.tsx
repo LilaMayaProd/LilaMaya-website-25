@@ -16,7 +16,22 @@ export default function Navigation() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#2563eb] border-b border-white/10">
+    <nav className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 relative overflow-hidden">
+      {/* Animated background effect */}
+      <div className="absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-gray-900/90 to-black/90 animate-pulse"></div>
+        <div 
+          className="absolute inset-0 opacity-30"
+          style={{
+            background: `
+              radial-gradient(ellipse at 20% 50%, rgba(71, 85, 105, 0.5) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 50%, rgba(55, 65, 81, 0.5) 0%, transparent 50%),
+              radial-gradient(ellipse at 50% 80%, rgba(31, 41, 55, 0.5) 0%, transparent 50%)
+            `,
+            animation: 'swirl 20s ease-in-out infinite',
+          }}
+        ></div>
+      </div>
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Left: Logo/Brand */}
@@ -72,7 +87,22 @@ export default function Navigation() {
 
       {/* Hamburger Dropdown Menu - Right-aligned */}
       {isMenuOpen && (
-        <div className="absolute top-16 right-0 w-80 bg-[#00154f] border-l border-white/10 shadow-xl">
+        <div className="absolute top-16 right-0 w-80 border-l border-white/10 shadow-xl relative overflow-hidden">
+          {/* Animated background effect for dropdown */}
+          <div className="absolute inset-0 -z-10">
+            <div className="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-gray-900/90 to-black/90 animate-pulse"></div>
+            <div 
+              className="absolute inset-0 opacity-30"
+              style={{
+                background: `
+                  radial-gradient(ellipse at 20% 50%, rgba(71, 85, 105, 0.5) 0%, transparent 50%),
+                  radial-gradient(ellipse at 80% 50%, rgba(55, 65, 81, 0.5) 0%, transparent 50%),
+                  radial-gradient(ellipse at 50% 80%, rgba(31, 41, 55, 0.5) 0%, transparent 50%)
+                `,
+                animation: 'swirl 20s ease-in-out infinite',
+              }}
+            ></div>
+          </div>
           <div className="py-4">
             <div className="px-6 py-2 text-xs uppercase tracking-wide text-white/60 font-semibold">
               {t('nav_what_we_do')}
