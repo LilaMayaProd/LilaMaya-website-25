@@ -63,7 +63,7 @@ export default function AnimatedHeroBackground() {
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden" style={{ perspective: '1000px' }}>
+    <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-0" style={{ perspective: '1000px' }}>
       {/* Swirling background waves */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-pink-900/20 to-blue-900/20 animate-pulse"></div>
