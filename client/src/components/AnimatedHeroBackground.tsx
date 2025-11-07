@@ -148,7 +148,7 @@ export default function AnimatedHeroBackground() {
         
         @media (max-width: 1023px) {
           .globe-container {
-            transform: scale(0.575);
+            transform: scale(0.575) translateX(20%);
             transform-origin: right center;
           }
         }
