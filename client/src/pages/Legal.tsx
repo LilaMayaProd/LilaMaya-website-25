@@ -12,7 +12,7 @@ export default function Legal() {
       {/* Hero Section */}
       <section className="py-20 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h1 className="text-5xl md:text-6xl font-bold text-white mb-8">
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-8" style={{ wordBreak: 'keep-all', overflowWrap: 'normal', hyphens: 'none' }}>
             {t('legal_title')}
           </h1>
           

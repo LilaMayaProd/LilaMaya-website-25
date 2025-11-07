@@ -19,7 +19,7 @@ export default function Programming() {
       <section className="relative pt-32 pb-20 px-4">
         <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/30 to-transparent"></div>
         <div className="container mx-auto relative z-10">
-          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 bg-gradient-to-r from-blue-400 via-slate-400 to-purple-600 bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 bg-gradient-to-r from-blue-400 via-slate-400 to-purple-600 bg-clip-text text-transparent" style={{ wordBreak: 'keep-all', overflowWrap: 'normal', hyphens: 'none' }}>
             {t('programming_hero_title')}
           </h1>
           <p className="text-xl md:text-2xl text-white/90 max-w-3xl mb-8">

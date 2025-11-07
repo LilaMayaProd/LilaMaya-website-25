@@ -16,7 +16,7 @@ export default function About() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4">
         <div className="container mx-auto max-w-4xl text-center">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white" style={{ wordBreak: 'keep-all', overflowWrap: 'normal', hyphens: 'none' }}>
             {t('about_hero_title')}
           </h1>
           <p className="text-2xl md:text-3xl text-yellow-400 mb-8 font-semibold">
