@@ -10,6 +10,10 @@ export default function AnimatedHeroBackground() {
     if (globeEl.current) {
       globeEl.current.controls().autoRotate = true;
       globeEl.current.controls().autoRotateSpeed = 0.5;
+      
+      // Make the globe visually smaller on phones so it never dominates the copy
+      const isMobile = window.matchMedia('(max-width: 1023px)').matches;
+      globeEl.current.pointOfView({ altitude: isMobile ? 3.0 : 1.6 }, 0);
     }
 
     // Define major cities as connection points
@@ -80,12 +84,20 @@ export default function AnimatedHeroBackground() {
         ></div>
       </div>
 
-      {/* Globe - responsive sizing for mobile and desktop */}
+      {/* Globe - Mobile: small with bleed, Desktop: original layout */}
       <div 
-        className="absolute -right-[10%] top-0 w-[80%] sm:w-[75%] md:w-[60%] lg:w-[60%] h-full opacity-60 lg:opacity-100 globe-container overflow-visible"
+        className="absolute top-0 z-0 pointer-events-none overflow-visible globe-container
+                   lg:-right-[10%] lg:w-[60%] lg:h-full lg:opacity-100
+                   [--gsize:clamp(220px,48vw,340px)] [--bleed:14vw] 
+                   h-[var(--gsize)] w-[calc(var(--gsize)+var(--bleed))]
+                   lg:w-[60%] lg:h-full"
+        style={{
+          right: 'calc(var(--bleed) * -1)',
+        }}
       >
         <Globe
           ref={globeEl}
+          enablePointerInteraction={false}
           backgroundColor="rgba(0,0,0,0)"
           globeImageUrl="//unpkg.com/three-globe/example/img/earth-blue-marble.jpg"
           
@@ -141,21 +153,19 @@ export default function AnimatedHeroBackground() {
           }
         }
         
-        /* Push globe deeper in background on mobile */
-        .globe-container {
-          transform-style: preserve-3d;
-        }
-        
-        @media (max-width: 1023px) {
-          .globe-container {
-            transform: scale(0.575) translateX(20%);
-            transform-origin: right center;
-          }
-        }
-        
+        /* Desktop: keep original transform */
         @media (min-width: 1024px) {
           .globe-container {
             transform: scale(1);
+            transform-style: preserve-3d;
+            right: -10% !important;
+          }
+        }
+        
+        /* Prevent horizontal scrolling from off-screen bleed on mobile */
+        @media (max-width: 1023px) {
+          html, body {
+            overflow-x: hidden;
           }
         }
       `}</style>
