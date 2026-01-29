@@ -1,43 +1,42 @@
-import { useLanguage } from '@/contexts/LanguageContext';
+import { useTranslation } from 'react-i18next';
 import { Link } from 'wouter';
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t } = useTranslation();
 
   return (
-    <footer className="bg-[#00154f]/50 border-t border-blue-800/20 py-8 px-4 mt-20">
-      <div className="container mx-auto max-w-6xl">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
-          {/* Left: Brand */}
-          <div className="text-center md:text-left">
-            <p className="text-gray-400">
-              <span className="font-semibold text-gray-300">LilaMaya</span> — {t('footer_tagline')}
-            </p>
+    <footer className="relative z-10 w-full py-12 bg-black/75 backdrop-blur-xl border-t border-cyan-400/20 mt-48">
+      <div className="container mx-auto px-4">
+        <div className="grid md:grid-cols-3 gap-8 text-center md:text-left">
+          {/* Left: Brand & Tagline */}
+          <div>
+            <h3 className="font-bold text-xl text-white mb-2">LilaMaya</h3>
+            <p className="text-neutral-400 text-sm">{t('hero_subtitle')}</p>
           </div>
 
           {/* Center: Quick Links */}
-          <div className="flex flex-wrap justify-center gap-4 text-gray-400">
-            <Link href="/" className="hover:text-yellow-400 transition-colors">
-              {t('nav_home')}
-            </Link>
-            <Link href="/about" className="hover:text-yellow-400 transition-colors">
-              {t('nav_about')}
-            </Link>
-            <Link href="/contact" className="hover:text-yellow-400 transition-colors">
-              {t('nav_contact')}
-            </Link>
+          <div>
+            <h4 className="font-bold uppercase tracking-widest text-cyan-300 mb-4">Menu</h4>
+            <div className="flex flex-col gap-2 text-neutral-300">
+              <Link href="/" className="hover:text-white transition-colors">{t('nav_home')}</Link>
+              <Link href="/about" className="hover:text-white transition-colors">{t('nav_about')}</Link>
+              <Link href="/contact" className="hover:text-white transition-colors">{t('nav_contact')}</Link>
+            </div>
           </div>
 
-          {/* Right: Copyright & Legal */}
-          <div className="text-center md:text-right text-gray-500 text-xs">
-            <p>
-              {t('footer_copyright')}
-              {' | '}
-              <Link href="/legal" className="hover:text-yellow-400 transition-colors">
-                {t('footer_legal_notice')}
-              </Link>
-            </p>
+          {/* Right: Call to Action */}
+          <div className="text-center md:text-right">
+            <h4 className="font-bold uppercase tracking-widest text-cyan-300 mb-4">Take the Next Step</h4>
+            <a 
+              href="/contact" 
+              className="inline-block bg-cyan-400 text-black px-8 py-3 text-base font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105"
+            >
+              {t('contact_cta_button')}
+            </a>
           </div>
+        </div>
+        <div className="border-t border-cyan-900/50 mt-8 pt-6 text-center text-xs text-neutral-500">
+          <p>&copy; {new Date().getFullYear()} LilaMaya. All Rights Reserved. | <Link href="/legal" className="hover:text-white">Legal Notice</Link></p>
         </div>
       </div>
     </footer>

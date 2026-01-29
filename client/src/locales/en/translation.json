@@ -1,0 +1,47 @@
+{
+  "nav_home": "Home",
+  "nav_tech_setups": "Technology",
+  "nav_creative": "Creative",
+  "nav_monetization": "Monetization",
+  "nav_how_it_works": "The Process",
+  "nav_about": "About Us",
+  "nav_contact": "Contact",
+
+  "hero_title": "The Sovereign Stage",
+  "hero_subtitle": "Beyond the Walls. A New Vocabulary for the Global Arts.",
+  "hero_cta": "Reclaim Your Stage",
+
+  "core_philosophy_text": "The performing arts are defined by presence, yet traditional models have left venues trapped within their own walls and reliant on algorithms for exposure. We provide the infrastructure to Extend your physical venue, engage your community and facilitate the transformation into a Sovereign Digital Estate.",
+
+  "process_step1_title": "Infrastructure Audit",
+  "process_step1_desc": "Evaluation of venue-to-global potential.",
+  "process_step2_title": "Ecosystem Integration",
+  "process_step2_desc": "Permanent and modular 4K camera installation.",
+  "process_step3_title": "Sovereign Broadcast",
+  "process_step3_desc": "Participatory and Cinematic output.",
+  "process_step4_title": "Asset Monetization",
+  "process_step4_desc": "AdTech & Distribution Syndicate.",
+
+  "advantage_artistic_title": "Your Stage, Amplified.",
+  "advantage_artistic_desc": "Extend your artistic vision beyond the physical stage. Reach a global audience without compromising the intimacy of your work. We handle the technology, so you can focus on the art.",
+  "advantage_technical_title": "Broadcast-Grade, Simplified.",
+  "advantage_technical_desc": "Our plug-and-play 4K infrastructure integrates seamlessly with your existing setup. With SRT protocol and GPU-accelerated transcoding, you get broadcast-quality reliability without the broadcast-level complexity.",
+  "advantage_admin_title": "From Sunk Costs to Persistent Assets.",
+  "advantage_admin_desc": "Every performance becomes a valuable digital asset. Our model transforms your operational costs into a recurring revenue stream through our AdTech and distribution syndicate, ensuring long-term financial sustainability.",
+
+  "comparison_table_title": "The Shift to Sovereignty",
+  "comparison_traditional_title": "Traditional Model (Sunk Costs)",
+  "comparison_lilamaya_title": "LilaMaya Model (Persistent Assets)",
+  "comparison_row1_traditional": "One-time ticket revenue",
+  "comparison_row1_lilamaya": "Recurring revenue from global audience",
+  "comparison_row2_traditional": "Limited to physical location",
+  "comparison_row2_lilamaya": "Global reach, local impact",
+  "comparison_row3_traditional": "High production costs for one-off streams",
+  "comparison_row3_lilamaya": "Integrated, cost-effective 24/7 broadcast",
+  "comparison_row4_traditional": "Complex, fragmented technology",
+  "comparison_row4_lilamaya": "Plug-and-play, unified ecosystem",
+  "comparison_row5_traditional": "Ephemeral performance",
+  "comparison_row5_lilamaya": "Enduring digital asset library",
+
+  "contact_cta_button": "Request a Sovereign Audit"
+}

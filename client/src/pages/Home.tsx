@@ -1,173 +1,159 @@
-import { useLanguage } from '@/contexts/LanguageContext';
-import Navigation from '@/components/Navigation';
-import Footer from '@/components/Footer';
-import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
-import { useEffect } from 'react';
+import { useTranslation } from "react-i18next";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { ElementRef, useRef } from "react";
 
-export default function Home() {
-  const { t } = useLanguage();
+// Reusable animated section component
+const AnimatedSection = ({ children, className = "" }) => {
+  const ref = useRef<ElementRef<"section">>(null);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start end", "end start"],
+  });
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const scrolled = window.scrollY;
-      const heroOpacity = Math.max(0, 1 - scrolled / 500);
-      document.documentElement.style.setProperty('--hero-opacity', heroOpacity.toString());
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
+  const y = useTransform(scrollYProgress, [0, 0.2], [50, 0]);
 
   return (
-    <div className="min-h-screen bg-[#0a0f28] text-foreground">
+    <motion.section
+      ref={ref}
+      style={{ opacity, y }}
+      className={`relative z-10 w-full py-24 bg-black/30 backdrop-blur-xl border-y border-cyan-400/20 ${className}`}
+    >
+      <div className="container mx-auto px-4">
+        {children}
+      </div>
+    </motion.section>
+  );
+};
+
+export default function Home() {
+  const { t } = useTranslation();
+  const heroRef = useRef<ElementRef<"div">>(null);
+
+  const { scrollYProgress: heroScrollProgress } = useScroll({
+    target: heroRef,
+    offset: ["start start", "end start"],
+  });
+  const heroContentOpacity = useTransform(
+    heroScrollProgress,
+    [0, 0.5, 0.8],
+    [1, 1, 0]
+  );
+
+  return (
+    <div className="min-h-screen bg-[#0a0a2e] text-white font-sans">
       <Navigation />
 
-      {/* Animated Hero Background */}
-      <AnimatedHeroBackground />
+      {/* Fixed background for the entire page */}
+      <div className="fixed inset-0 w-full h-full z-0">
+        <AnimatedHeroBackground />
+      </div>
 
-      {/* Hero section */}
-      <main className="relative z-10">
-        <div className="min-h-screen flex flex-col justify-center container max-w-4xl py-12 sm:py-16 md:py-20 transition-opacity duration-500" style={{opacity: 'var(--hero-opacity, 1)'}}>
-          <div className="space-y-4 sm:space-y-6 md:space-y-8">
-            {/* Main title */}
-            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold tracking-tight bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent leading-tight">
-              {t('hero_title')}
-            </h1>
+      {/* Hero Section */}
+      <div
+        ref={heroRef}
+        className="h-screen w-full relative flex flex-col justify-center items-center text-center p-4"
+      >
+        <motion.div
+          className="relative z-10 space-y-6"
+          style={{ opacity: heroContentOpacity }}
+        >
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter uppercase font-mono">
+            {t("hero_title")}
+          </h1>
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-light text-cyan-300 tracking-wide">
+            {t("hero_subtitle")}
+          </h2>
+          <a
+            href="/contact"
+            className="inline-block bg-cyan-400 text-black px-12 py-4 text-lg font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105"
+          >
+            {t("hero_cta")}
+          </a>
+        </motion.div>
+      </div>
 
-            {/* Subtitle */}
-            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-light text-primary tracking-wide">
-              {t('hero_subtitle')}
-            </h2>
+      {/* Main Content - Starts after the hero section */}
+      <main className="relative z-10 flex flex-col gap-48">
 
-            {/* Description lines */}
-            <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-foreground/90 leading-relaxed max-w-3xl">
-              {t('hero_description')}
-            </p>
+        <AnimatedSection>
+          <p className="text-2xl md:text-3xl lg:text-4xl font-light leading-relaxed text-center max-w-4xl mx-auto">
+            {t("core_philosophy_text")}
+          </p>
+        </AnimatedSection>
 
-            <p className="text-base sm:text-lg md:text-xl text-foreground/80 leading-relaxed max-w-3xl">
-              {t('hero_tagline')}
-            </p>
+        <AnimatedSection>
+          <div className="grid md:grid-cols-4 gap-8 text-center">
+            {[1, 2, 3, 4].map((item) => (
+              <motion.div
+                key={item}
+                className="border border-cyan-900/50 p-6 space-y-4"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: item * 0.1 }}
+                viewport={{ once: true }}
+              >
+                <div className="text-7xl font-thin text-cyan-400">{item}</div>
+                <h3 className="text-xl font-bold uppercase tracking-widest text-cyan-300 h-16 flex items-center justify-center">
+                  {t(`process_step${item}_title`)}
+                </h3>
+                <p className="text-base text-neutral-400">
+                  {t(`process_step${item}_desc`)}
+                </p>
+              </motion.div>
+            ))}
           </div>
-        </div>
+        </AnimatedSection>
 
-        {/* Transformation section */}
-        <section className="py-32 px-4 bg-gradient-to-b from-background to-background/50">
-          <div className="container max-w-6xl">
-            <h2 className="text-5xl md:text-6xl font-bold mb-8 text-foreground">
-              {t('transformation_headline')}
-            </h2>
-            <p className="text-xl md:text-2xl text-foreground/80 leading-relaxed max-w-4xl">
-              {t('transformation_description')}
-            </p>
-          </div>
-        </section>
-
-        {/* Capabilities grid */}
-        <section className="py-32 px-4">
-          <div className="container max-w-7xl">
-            <h2 className="text-5xl md:text-6xl font-bold text-center mb-20 text-foreground">
-              {t('capabilities_headline')}
-            </h2>
-
-            <div className="grid md:grid-cols-2 gap-16 lg:gap-24">
-              {/* Capability 1 */}
-              <div className="space-y-6">
-                <div className="w-20 h-20 border-4 border-primary rounded-lg flex items-center justify-center">
-                  <svg className="w-12 h-12 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent">
-                  {t('capability1_title')}
-                </h3>
-                <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  {t('capability1_description')}
-                </p>
-              </div>
-
-              {/* Capability 2 */}
-              <div className="space-y-6">
-                <div className="w-20 h-20 border-4 border-[#f4af1b] rounded-lg flex items-center justify-center">
-                  <svg className="w-12 h-12 text-[#f4af1b]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                </div>
-                <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent">
-                  {t('capability2_title')}
-                </h3>
-                <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  {t('capability2_description')}
-                </p>
-              </div>
-
-              {/* Capability 3 */}
-              <div className="space-y-6">
-                <div className="w-20 h-20 border-4 border-[#a855f7] rounded-lg flex items-center justify-center">
-                  <svg className="w-12 h-12 text-[#a855f7]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                </div>
-                <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent">
-                  {t('capability3_title')}
-                </h3>
-                <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  {t('capability3_description')}
-                </p>
-              </div>
-
-              {/* Capability 4 */}
-              <div className="space-y-6">
-                <div className="w-20 h-20 border-4 border-[#34d399] rounded-lg flex items-center justify-center">
-                  <svg className="w-12 h-12 text-[#34d399]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                  </svg>
-                </div>
-                <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent">
-                  {t('capability4_title')}
-                </h3>
-                <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  {t('capability4_description')}
-                </p>
-              </div>
-
-              {/* Capability 5 */}
-              <div className="space-y-6 md:col-span-2 md:w-1/2 md:mx-auto">
-                <div className="w-20 h-20 border-4 border-[#60a5fa] rounded-lg flex items-center justify-center">
-                  <svg className="w-12 h-12 text-[#60a5fa]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                  </svg>
-                </div>
-                <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#4169e1] via-[#6a5acd] to-[#8b00ff] bg-clip-text text-transparent">
-                  {t('capability5_title')}
-                </h3>
-                <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
-                  {t('capability5_description')}
-                </p>
-              </div>
+        <AnimatedSection>
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="p-8 border border-cyan-400/30 bg-black/30">
+              <h3 className="text-3xl font-bold mb-4 text-cyan-300">{t("advantage_artistic_title")}</h3>
+              <p className="text-lg text-neutral-300">{t("advantage_artistic_desc")}</p>
+            </div>
+            <div className="p-8 border border-cyan-400/30 bg-black/30">
+              <h3 className="text-3xl font-bold mb-4 text-cyan-300">{t("advantage_technical_title")}</h3>
+              <p className="text-lg text-neutral-300">{t("advantage_technical_desc")}</p>
+            </div>
+            <div className="p-8 border border-cyan-400/30 bg-black/30">
+              <h3 className="text-3xl font-bold mb-4 text-cyan-300">{t("advantage_admin_title")}</h3>
+              <p className="text-lg text-neutral-300">{t("advantage_admin_desc")}</p>
             </div>
           </div>
-        </section>
+        </AnimatedSection>
 
-        {/* CTA section */}
-        <section className="py-32 px-4 bg-gradient-to-b from-background/50 to-background">
-          <div className="container max-w-4xl text-center">
-            <h2 className="text-4xl md:text-5xl font-bold mb-8 text-foreground">
-              {t('cta_headline')}
-            </h2>
-            <p className="text-xl md:text-2xl text-foreground/80 mb-12 leading-relaxed">
-              {t('cta_description')}
-            </p>
-            <a 
-              href="/contact" 
-              className="inline-block bg-primary text-primary-foreground px-12 py-4 rounded-lg text-lg font-semibold hover:opacity-90 transition-opacity"
-            >
-              {t('cta_button')}
-            </a>
+        <AnimatedSection>
+          <h2 className="text-4xl font-bold text-center mb-12 uppercase tracking-widest">
+            {t("comparison_table_title")}
+          </h2>
+          <div className="grid grid-cols-2 gap-0 border-2 border-cyan-700/50 font-mono text-lg max-w-5xl mx-auto">
+            <div className="p-4 bg-black/30 text-center border-b-2 border-cyan-700/50">
+              <h3 className="font-bold text-neutral-400">{t("comparison_traditional_title")}</h3>
+            </div>
+            <div className="p-4 bg-black/30 text-center border-b-2 border-l-2 border-cyan-700/50">
+              <h3 className="font-bold text-cyan-300">{t("comparison_lilamaya_title")}</h3>
+            </div>
+            {[1, 2, 3, 4, 5].map((i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                transition={{ duration: 0.5, delay: i * 0.2 }}
+                viewport={{ once: true }}
+                className="contents"
+              >
+                <div className="p-4 border-t-2 border-cyan-700/50 text-neutral-400">{t(`comparison_row${i}_traditional`)}</div>
+                <div className="p-4 border-t-2 border-l-2 border-cyan-700/50 text-cyan-300">{t(`comparison_row${i}_lilamaya`)}</div>
+              </motion.div>
+            ))}
           </div>
-        </section>
+        </AnimatedSection>
+
+        <Footer />
       </main>
-      <Footer />
     </div>
   );
 }
-
