@@ -69,7 +69,21 @@
   "how_step10_desc": "Over time, your team develops the skills to manage complete productions independently.",
   "how_cta_title": "Ready to start your broadcast journey?",
   "how_cta_description": "Contact us to find out how your organization can get a custom consultation and installation plan.",
-  "cta_button": "Contact Us"
+  "cta_button": "Contact Us",
+  "legal_title": "Legal Notice",
+  "legal_publisher_title": "Owner and Publication Director",
+  "legal_owner_name": "Daniel Garlington",
+  "legal_owner_description": "Creator of the LilaMaya project (in pre-registration phase)",
+  "legal_email": "Email: info@lilamaya.org",
+  "legal_address": "Mailing address available upon request from the host.",
+  "legal_hosting_title": "Hosting Provider",
+  "legal_hosting_name": "Vercel Inc.",
+  "legal_hosting_address": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+  "legal_initiative_note": "LilaMaya is an independent digital media and cultural initiative based in France, currently in the pre-registration phase.",
+  "legal_intellectual_title": "Intellectual Property",
+  "legal_intellectual_content": "All content on this site (text, images, videos, logos) is the exclusive property of LilaMaya. Any reproduction, distribution, or use without prior authorization is strictly prohibited.",
+  "legal_data_title": "Personal Data",
+  "legal_data_content": "The information collected via the contact form is used solely to respond to your requests. In accordance with the GDPR, you have the right to access, rectify, and delete your data. To exercise these rights, contact us at info@lilamaya.org."
 
 
 
