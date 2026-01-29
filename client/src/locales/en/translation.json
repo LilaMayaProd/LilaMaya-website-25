@@ -44,7 +44,32 @@
   "comparison_row5_traditional": "Ephemeral performance",
   "comparison_row5_lilamaya": "Enduring digital asset library",
 
-  "contact_cta_button": "Request a Sovereign Audit"
+  "contact_cta_button": "Request a Sovereign Audit",
+  "how_hero_title": "From First Contact to First Stream",
+  "how_hero_subtitle": "LilaMaya is designed to make the journey from the first conversation to your first live stream simple, guided, and stress-free.",
+  "how_step1_title": "Discovery and Consultation",
+  "how_step1_desc": "We start by understanding your goals, your space, and your audience in a friendly consultation call.",
+  "how_step2_title": "Site Review and Installation Plan",
+  "how_step2_desc": "We conduct a simple on-site or remote review to understand acoustics, lighting, and internet connectivity.",
+  "how_step3_title": "System Installation and Integration",
+  "how_step3_desc": "Our technicians install and configure your system—including PTZ or 4K cameras, microphones, and control software.",
+  "how_step4_title": "Access and Training",
+  "how_step4_desc": "Every organization receives secure access to the LilaMaya Portal—a simple, intuitive platform to start broadcasts.",
+  "how_step5_title": "Going Live",
+  "how_step5_desc": "Your first broadcast is assisted by a LilaMaya producer to ensure everything runs perfectly.",
+  "how_step6_title": "Ongoing Technical Support",
+  "how_step6_desc": "We provide remote maintenance, updates, and troubleshooting—quickly and without disruption.",
+  "how_step7_title": "Creative and Programming Support (Optional)",
+  "how_step7_desc": "Our creative team can help with new show ideas, content planning, and host training.",
+  "how_step8_title": "Revenue and Performance Reviews",
+  "how_step8_desc": "We meet periodically to review your performance data and revenue results.",
+  "how_step9_title": "Community and Network Integration",
+  "how_step9_desc": "Your events can be featured on shared cultural channels and cross-promoted with partner organizations.",
+  "how_step10_title": "Continuous Growth and Long-Term Support",
+  "how_step10_desc": "Over time, your team develops the skills to manage complete productions independently.",
+  "how_cta_title": "Ready to start your broadcast journey?",
+  "how_cta_description": "Contact us to find out how your organization can get a custom consultation and installation plan.",
+  "cta_button": "Contact Us"
 
 
 
