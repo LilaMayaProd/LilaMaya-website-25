@@ -26,7 +26,7 @@ export default function Navigation() {
 
           <div className="hidden md:flex items-center gap-6">
             <Link href="/" className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t('nav_home')}</Link>
-            <Link href="/production" className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t('nav_tech_setups')}</Link>
+            <Link href="/infrastructure" className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t('nav_tech_setups')}</Link>
           <Link href={"/creative"} className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t('nav_creative')}</Link>
             <Link href={"/monetisation"} className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t("nav_monetization")}</Link>           <Link href="/process" className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t('nav_process')}</Link>
             <Link href="/contact" className="text-white hover:text-cyan-400 transition-colors font-medium text-sm">{t('nav_contact')}</Link>
@@ -59,10 +59,10 @@ export default function Navigation() {
         <div className="md:hidden absolute top-16 right-0 w-full bg-black/90 border-t border-white/10 shadow-xl">
           <div className="py-4">
             <Link href="/" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_home')}</Link>
-            <Link href="/production" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_tech_setups')}</Link>
+            <Link href="/infrastructure" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_tech_setups')}</Link>
           <Link href={"/creative"} onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_creative')}</Link>
           <Link href={"/monetisation"} onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t("nav_monetization")}</Link>
-            <Link href="/how-it-works" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_how_it_works')}</Link>
+            <Link href="/process" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_process')}</Link>
             <Link href="/contact" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_contact')}</Link>
             <div className="my-2 border-t border-white/10"></div>
             <Link href="/about" onClick={closeMenu} className="block px-6 py-3 text-white hover:bg-white/10 hover:text-cyan-400 transition-all duration-200">{t('nav_about')}</Link>

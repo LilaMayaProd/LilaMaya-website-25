@@ -8,10 +8,10 @@ import { useState } from "react";
 export default function Contact() {
   const { t } = useTranslation();
   const [formData, setFormData] = useState({
-    name: ",
-    email: ",
-    organization: ",
-    message: ",
+    name: "",
+    email: "",
+    organization: "",
+    message: "",
   });
   const [submitted, setSubmitted] = useState(false);
 
@@ -21,7 +21,7 @@ export default function Contact() {
     console.log("Form submitted:", formData);
     setSubmitted(true);
     setTimeout(() => {
-      setFormData({ name: ", email: ", organization: ", message: " });
+      setFormData({ name: "", email: "", organization: "", message: "" });
       setSubmitted(false);
     }, 4000);
   };
@@ -115,6 +115,9 @@ export default function Contact() {
                     rows={6}
                     className="w-full px-5 py-3 bg-cyan-950/50 border-2 border-cyan-400/30 rounded-lg text-white focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/50 transition-all duration-300 resize-none"
                   />
+                </div>
+                <div className="text-center pt-8">
+                  <p className="text-neutral-400 mb-6">Or, reach out to us directly at <a href="mailto:info@lilamaya.org" className="text-cyan-300 hover:text-white underline">info@lilamaya.org</a>.</p>
                 </div>
                 <div className="text-center pt-4">
                   <button
