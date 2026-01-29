@@ -4,11 +4,12 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import "./i18n";
+
 import ScrollToTop from "./components/ScrollToTop";
 import { useEffect } from "react";
 import { initAnalytics } from "./utils/analytics";
 import Home from "./pages/Home";
+import Navigation from "./components/Navigation";
 
 import TheProcess from "./pages/TheProcess";
 import About from "./pages/About";
@@ -59,6 +60,7 @@ function App() {
                   <TooltipProvider>
             <Toaster />
             <ScrollToTop />
+<Navigation />
             <Router />
                     </TooltipProvider>
       </ThemeProvider>

@@ -2,6 +2,13 @@ import { useState, useEffect } from 'react';
 import { Link } from 'wouter';
 import { useTranslation } from 'react-i18next';
 import { Menu, X } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
 
 const languages = [
   { code: 'en', name: 'English' },
@@ -19,11 +26,15 @@ const languages = [
 export default function Navigation() {
   const { t, i18n } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
+
+  useEffect(() => {
+    console.log(`Current language: ${i18n.language}`);
+  }, [i18n.language]);
 
   const changeLanguage = (lng: string) => {
+    console.log(`Changing language to ${lng}`);
     i18n.changeLanguage(lng);
-    setIsLangMenuOpen(false);
+    setIsMenuOpen(false);
   };
 
   const closeMenu = () => {
@@ -48,30 +59,20 @@ export default function Navigation() {
           </div>
 
           <div className="flex items-center gap-4">
-            <div className="relative">
-              <button
-                onClick={() => setIsLangMenuOpen(!isLangMenuOpen)}
-                className="px-3 py-1.5 rounded text-xs text-white hover:bg-white/10 transition-colors font-medium"
-              >
-                {languages.find(l => l.code === i18n.language)?.name || 'Language'}
-              </button>
-              {isLangMenuOpen && (
-                <div className="absolute top-full right-0 mt-2 w-48 bg-black/90 border border-white/10 rounded-md shadow-lg">
-                  <ul className="py-1">
-                    {languages.map(lang => (
-                      <li key={lang.code}>
-                        <button
-                          onClick={() => changeLanguage(lang.code)}
-                          className="w-full text-left px-4 py-2 text-sm text-white hover:bg-white/10 hover:text-cyan-400 transition-colors"
-                        >
-                          {lang.name}
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </div>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="outline" className="w-24">
+                  {languages.find((lang) => lang.code === i18n.language)?.name || 'Language'}
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                {languages.map((lang) => (
+                  <DropdownMenuItem key={lang.code} onClick={() => changeLanguage(lang.code)}>
+                    {lang.name}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
             
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
