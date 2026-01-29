@@ -27,8 +27,14 @@ export default function Navigation() {
   const { t, i18n } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  useEffect(() => {
+    console.log(`Current language: ${i18n.language}`);
+  }, [i18n.language]);
+
   const changeLanguage = (lng: string) => {
+    console.log(`Changing language to ${lng}`);
     i18n.changeLanguage(lng);
+    setIsMenuOpen(false);
   };
 
   const closeMenu = () => {

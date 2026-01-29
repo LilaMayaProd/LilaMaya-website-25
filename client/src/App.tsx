@@ -10,6 +10,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import { useEffect } from "react";
 import { initAnalytics } from "./utils/analytics";
 import Home from "./pages/Home";
+import Navigation from "./components/Navigation";
 
 import TheProcess from "./pages/TheProcess";
 import About from "./pages/About";
@@ -60,6 +61,7 @@ function App() {
                   <TooltipProvider>
             <Toaster />
             <ScrollToTop />
+<Navigation />
             <I18nextProvider i18n={i18n}><Router /></I18nextProvider>
                     </TooltipProvider>
       </ThemeProvider>
