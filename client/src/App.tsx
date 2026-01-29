@@ -4,8 +4,7 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import i18n from "./i18n";
-import { I18nextProvider } from "react-i18next";
+
 import ScrollToTop from "./components/ScrollToTop";
 import { useEffect } from "react";
 import { initAnalytics } from "./utils/analytics";
@@ -62,7 +61,7 @@ function App() {
             <Toaster />
             <ScrollToTop />
 <Navigation />
-            <I18nextProvider i18n={i18n}><Router /></I18nextProvider>
+            <Router />
                     </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
