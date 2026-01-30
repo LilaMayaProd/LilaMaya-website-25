@@ -1,12 +1,26 @@
-import { useTranslation } from "react-i18next";
+import { useTranslation, Trans } from "react-i18next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ElementRef, useRef } from "react";
+import { ElementRef, useRef, ReactNode } from "react";
+
+// Brutalist highlight component for key phrases
+const BrutalistHighlight = ({ children }: { children?: ReactNode }) => (
+  <span className="relative inline-block">
+    <span className="relative z-10 text-black font-bold px-2 py-0.5 bg-cyan-400 uppercase tracking-wide">
+      {children}
+    </span>
+  </span>
+);
 
 // Reusable animated section component
-const AnimatedSection = ({ children, className = "" }) => {
+interface AnimatedSectionProps {
+  children: ReactNode;
+  className?: string;
+}
+
+const AnimatedSection = ({ children, className = "" }: AnimatedSectionProps) => {
   const ref = useRef<ElementRef<"section">>(null);
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -80,8 +94,15 @@ export default function Home() {
       <main className="relative z-10 flex flex-col gap-48">
 
         <AnimatedSection>
-          <p className="text-2xl md:text-3xl lg:text-4xl font-light leading-relaxed text-center max-w-4xl mx-auto">
-            {t("core_philosophy_text")}
+          <p className="text-2xl md:text-3xl lg:text-4xl font-bold leading-relaxed text-center max-w-4xl mx-auto font-mono tracking-tight">
+            <Trans
+              i18nKey="core_philosophy_text"
+              components={{
+                highlight1: <BrutalistHighlight />,
+                highlight2: <BrutalistHighlight />,
+                highlight3: <BrutalistHighlight />,
+              }}
+            />
           </p>
         </AnimatedSection>
 
