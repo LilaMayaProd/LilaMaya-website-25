@@ -83,9 +83,16 @@
   "legal_intellectual_title": "Intellectual Property",
   "legal_intellectual_content": "All content on this site (text, images, videos, logos) is the exclusive property of LilaMaya. Any reproduction, distribution, or use without prior authorization is strictly prohibited.",
   "legal_data_title": "Personal Data",
-  "legal_data_content": "The information collected via the contact form is used solely to respond to your requests. In accordance with the GDPR, you have the right to access, rectify, and delete your data. To exercise these rights, contact us at info@lilamaya.org."
+  "legal_data_content": "The information collected via the contact form is used solely to respond to your requests. In accordance with the GDPR, you have the right to access, rectify, and delete your data. To exercise these rights, contact us at info@lilamaya.org.",
 
-
-
-
+  "contact_title": "Let's Connect",
+  "contact_subtitle": "Whether you have a question, a project idea, or just want to learn more, we're here to talk.",
+  "contact_thank_you": "Thank You!",
+  "contact_message_sent": "Your message has been sent. We'll be in touch soon.",
+  "contact_your_name": "Your Name",
+  "contact_your_email": "Your Email",
+  "contact_organization": "Organization (Optional)",
+  "contact_your_message": "Your Message",
+  "contact_email_note": "Or, reach out to us directly at",
+  "contact_send_button": "Send Message"
 }

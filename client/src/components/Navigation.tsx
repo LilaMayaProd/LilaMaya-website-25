@@ -94,7 +94,7 @@ export default function Navigation() {
               </Button>
               
               {isLangDropdownOpen && (
-                <div className="absolute right-0 mt-2 w-48 bg-black/95 border border-cyan-400/30 backdrop-blur-xl shadow-xl z-[100] max-h-80 overflow-y-auto">
+                <div className="absolute right-0 mt-2 w-48 bg-black/95 border border-cyan-400/30 backdrop-blur-xl shadow-xl z-[100] max-h-[500px] overflow-y-auto rounded-lg">
                   {languages.map((lang) => (
                     <button
                       key={lang.code}

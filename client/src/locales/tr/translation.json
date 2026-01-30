@@ -78,4 +78,15 @@
   "legal_intellectual_content": "Bu sitedeki tüm içerik (metinler, görseller, videolar, logolar) LilaMaya'nın münhasır mülkiyetindedir. Önceden izin alınmadan herhangi bir çoğaltma, dağıtım veya kullanım kesinlikle yasaktır.",
   "legal_data_title": "Kişisel Veriler",
   "legal_data_content": "İletişim formu aracılığıyla toplanan bilgiler yalnızca taleplerinize yanıt vermek için kullanılır. GDPR uyarınca verilerinize erişme, düzeltme ve silme hakkına sahipsiniz. Bu hakları kullanmak için info@lilamaya.org adresinden bizimle iletişime geçin."
+,
+  "contact_title": "İletişime Geçelim",
+  "contact_subtitle": "Bir sorunuz, proje fikriniz veya sadece daha fazla bilgi almak istiyorsanız, konuşmak için buradayız.",
+  "contact_thank_you": "Teşekkürler!",
+  "contact_message_sent": "Mesajınız gönderildi. En kısa sürede sizinle iletişime geçeceğiz.",
+  "contact_your_name": "Adınız",
+  "contact_your_email": "E-postanız",
+  "contact_organization": "Kuruluş (İsteğe Bağlı)",
+  "contact_your_message": "Mesajınız",
+  "contact_email_note": "Veya doğrudan bize ulaşın",
+  "contact_send_button": "Mesaj Gönder"
 }

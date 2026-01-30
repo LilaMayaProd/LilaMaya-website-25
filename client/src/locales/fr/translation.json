@@ -78,4 +78,15 @@
   "legal_intellectual_content": "Tout le contenu de ce site (textes, images, vidéos, logos) est la propriété exclusive de LilaMaya. Toute reproduction, distribution ou utilisation sans autorisation préalable est strictement interdite.",
   "legal_data_title": "Données Personnelles",
   "legal_data_content": "Les informations collectées via le formulaire de contact sont utilisées uniquement pour répondre à vos demandes. Conformément au RGPD, vous avez le droit d'accéder, de rectifier et de supprimer vos données. Pour exercer ces droits, contactez-nous à info@lilamaya.org."
+,
+  "contact_title": "Restons en Contact",
+  "contact_subtitle": "Que vous ayez une question, une idée de projet ou que vous souhaitiez simplement en savoir plus, nous sommes là pour en discuter.",
+  "contact_thank_you": "Merci !",
+  "contact_message_sent": "Votre message a été envoyé. Nous vous répondrons bientôt.",
+  "contact_your_name": "Votre Nom",
+  "contact_your_email": "Votre Email",
+  "contact_organization": "Organisation (Facultatif)",
+  "contact_your_message": "Votre Message",
+  "contact_email_note": "Ou contactez-nous directement à",
+  "contact_send_button": "Envoyer le Message"
 }

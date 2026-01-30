@@ -48,10 +48,10 @@ export default function Contact() {
             className="py-48 text-center"
           >
             <h1 className="text-5xl md:text-7xl font-bold tracking-tighter uppercase font-mono mb-4">
-              Let's Connect
+              {t('contact_title')}
             </h1>
             <p className="text-xl md:text-2xl font-light text-cyan-300 max-w-3xl mx-auto">
-              Whether you have a question, a project idea, or just want to learn more, we're here to talk.
+              {t('contact_subtitle')}
             </p>
           </motion.section>
 
@@ -64,13 +64,13 @@ export default function Contact() {
           >
             {submitted ? (
               <div className="text-center py-12">
-                <h2 className="text-3xl font-bold text-cyan-300 mb-4">Thank You!</h2>
-                <p className="text-lg text-neutral-300">Your message has been sent. We'll be in touch soon.</p>
+                <h2 className="text-3xl font-bold text-cyan-300 mb-4">{t('contact_thank_you')}</h2>
+                <p className="text-lg text-neutral-300">{t('contact_message_sent')}</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-8">
                 <div>
-                  <label htmlFor="name" className="block text-lg font-medium text-cyan-300 mb-2">Your Name</label>
+                  <label htmlFor="name" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_your_name')}</label>
                   <input
                     type="text"
                     id="name"
@@ -82,7 +82,7 @@ export default function Contact() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="block text-lg font-medium text-cyan-300 mb-2">Your Email</label>
+                  <label htmlFor="email" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_your_email')}</label>
                   <input
                     type="email"
                     id="email"
@@ -94,7 +94,7 @@ export default function Contact() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="organization" className="block text-lg font-medium text-cyan-300 mb-2">Organization (Optional)</label>
+                  <label htmlFor="organization" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_organization')}</label>
                   <input
                     type="text"
                     id="organization"
@@ -105,7 +105,7 @@ export default function Contact() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="message" className="block text-lg font-medium text-cyan-300 mb-2">Your Message</label>
+                  <label htmlFor="message" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_your_message')}</label>
                   <textarea
                     id="message"
                     name="message"
@@ -117,14 +117,14 @@ export default function Contact() {
                   />
                 </div>
                 <div className="text-center pt-8">
-                  <p className="text-neutral-400 mb-6">Or, reach out to us directly at <a href="mailto:info@lilamaya.org" className="text-cyan-300 hover:text-white underline">info@lilamaya.org</a>.</p>
+                  <p className="text-neutral-400 mb-6">{t('contact_email_note')} <a href="mailto:info@lilamaya.org" className="text-cyan-300 hover:text-white underline">info@lilamaya.org</a>.</p>
                 </div>
                 <div className="text-center pt-4">
                   <button
                     type="submit"
                     className="inline-block bg-cyan-400 text-black px-12 py-4 text-lg font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105 rounded-lg"
                   >
-                    Send Message
+                    {t('contact_send_button')}
                   </button>
                 </div>
               </form>
