@@ -5,12 +5,13 @@ import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ElementRef, useRef, ReactNode } from "react";
 
-// Brutalist highlight component for key phrases
+// Brutalist highlight component for key phrases - using Syne font (brutalist-inspired)
 const BrutalistHighlight = ({ children }: { children?: ReactNode }) => (
-  <span className="relative inline-block">
-    <span className="relative z-10 text-black font-bold px-2 py-0.5 bg-cyan-400 uppercase tracking-wide">
-      {children}
-    </span>
+  <span 
+    className="text-cyan-400 font-extrabold"
+    style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}
+  >
+    {children}
   </span>
 );
 
