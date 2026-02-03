@@ -440,6 +440,9 @@ const translations: Record<Language, Translations> = {
     
     contact_response_title: `Temps De Réponse`,
     contact_response_description: `Nous nous efforçons de répondre à toutes les demandes dans les 48 heures. Pour les demandes urgentes, veuillez l'indiquer dans votre message.`,
+    contact_schedule_title: `Planifiez Une Découverte`,
+    contact_schedule_description: `Réservez un créneau pour découvrir comment LilaMaya peut transformer votre espace en un studio de diffusion.`,
+    contact_or_message: `Ou Envoyez-Nous Un Message`,
     
     // Legal page
     legal_title: `Mentions Légales`,
@@ -894,6 +897,9 @@ const translations: Record<Language, Translations> = {
     
     contact_response_title: 'Response Time',
     contact_response_description: 'We strive to respond to all inquiries within 48 hours. For urgent requests, please indicate this in your message.',
+    contact_schedule_title: 'Schedule A Discovery Call',
+    contact_schedule_description: 'Book a time slot to discover how LilaMaya can transform your space into a broadcast studio.',
+    contact_or_message: 'Or Send Us A Message',
     
     // Legal page
     legal_title: 'Legal Notice',
