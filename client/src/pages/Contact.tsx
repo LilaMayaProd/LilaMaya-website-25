@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
+import CalEmbed from "@/components/CalEmbed";
 import { motion } from "framer-motion";
 import { useState } from "react";
 
@@ -54,6 +55,32 @@ export default function Contact() {
               {t('contact_subtitle')}
             </p>
           </motion.section>
+
+          {/* Cal.com Booking Section */}
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }} 
+            whileInView={{ opacity: 1, y: 0 }} 
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 1.0 }}
+            className="max-w-4xl mx-auto mb-16"
+          >
+            <h2 className="text-3xl font-bold text-cyan-300 mb-6 text-center">
+              {t('contact_schedule_title')}
+            </h2>
+            <p className="text-lg text-neutral-300 mb-8 text-center">
+              {t('contact_schedule_description')}
+            </p>
+            <div className="bg-[#0a0a2e]/80 border border-cyan-400/20 rounded-xl p-4 md:p-8 backdrop-blur-lg min-h-[600px]">
+              <CalEmbed />
+            </div>
+          </motion.div>
+
+          {/* Divider */}
+          <div className="max-w-3xl mx-auto my-16 flex items-center gap-4">
+            <div className="flex-1 h-px bg-cyan-400/30"></div>
+            <span className="text-cyan-300 text-lg font-medium">{t('contact_or_message')}</span>
+            <div className="flex-1 h-px bg-cyan-400/30"></div>
+          </div>
 
           <motion.div 
             initial={{ opacity: 0, y: 20 }} 
