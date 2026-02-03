@@ -13,6 +13,7 @@ export default function CalEmbed() {
     <Cal
       namespace="discover-lilamaya"
       calLink="lilamaya/discover-lilamaya"
+      calOrigin="https://cal.eu"
       style={{ width: "100%", height: "100%", overflow: "scroll" }}
       config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true" }}
     />
