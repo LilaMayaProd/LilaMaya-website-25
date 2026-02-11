@@ -1,9 +1,9 @@
-import { useLanguage } from "@/contexts/LanguageContext";
+import { useTranslation } from "react-i18next";
 import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import Navigation from "@/components/Navigation";
 
 export default function WhatWeDo() {
-  const { t } = useLanguage();
+  const { t } = useTranslation();
 
   return (
     <div className="min-h-screen relative overflow-hidden">

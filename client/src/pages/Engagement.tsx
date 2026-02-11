@@ -1,13 +1,13 @@
 import Navigation from '@/components/Navigation';
 import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import Footer from '@/components/Footer';
-import { useLanguage } from '@/contexts/LanguageContext';
+import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 import { Link } from 'wouter';
 import { Globe, MessageCircle, Users, Award, Archive, TrendingUp } from 'lucide-react';
 
 export default function Engagement() {
-  const { t } = useLanguage();
+  const { t } = useTranslation();
 
   return (
     <div className="min-h-screen bg-[#00154f] relative">

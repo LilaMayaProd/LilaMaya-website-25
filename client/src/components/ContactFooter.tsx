@@ -1,8 +1,8 @@
-import { useLanguage } from '@/contexts/LanguageContext';
+import { useTranslation } from 'react-i18next';
 import { Link } from 'wouter';
 
 export default function ContactFooter() {
-  const { t } = useLanguage();
+  const { t } = useTranslation();
 
   return (
     <footer className="bg-blue-950/50 border-t border-blue-900/30 py-6">

@@ -1,13 +1,13 @@
 import Navigation from '@/components/Navigation';
 import AnimatedHeroBackground from '@/components/AnimatedHeroBackground';
 import Footer from '@/components/Footer';
-import { useLanguage } from '@/contexts/LanguageContext';
+import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 import { Link } from 'wouter';
 import { MessageCircle, MapPin, Settings, GraduationCap, Radio, Headphones, Lightbulb, TrendingUp, Users, Target } from 'lucide-react';
 
 export default function HowItWorks() {
-  const { t } = useLanguage();
+  const { t } = useTranslation();
 
   const steps = [
     { icon: MessageCircle, number: 1, titleKey: 'how_step1_title', descKey: 'how_step1_desc' },

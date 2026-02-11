@@ -46,7 +46,7 @@ export default function Creative() {
           className="relative z-10 w-full md:w-2/3"
         >
           <h1 className="text-5xl md:text-7xl font-bold tracking-tighter uppercase font-mono">
-            The Editorial Identity
+            {t('creative_hero_title')}
           </h1>
         </motion.div>
         <motion.div
@@ -56,7 +56,7 @@ export default function Creative() {
           className="relative z-10 w-full md:w-2/3 md:ml-auto md:text-right mt-4"
         >
           <h2 className="text-2xl md:text-3xl font-light text-cyan-300 tracking-wide">
-            From One-Off Rentals to Persistent Assets.
+            {t('creative_hero_subtitle')}
           </h2>
         </motion.div>
       </div>
@@ -64,20 +64,20 @@ export default function Creative() {
       {/* Main Content with Staggered Layout */}
       <main className="relative z-10 w-full overflow-hidden">
         <div className="container mx-auto px-4 flex flex-col items-center gap-16 md:gap-24">
-          <ContentBlock title="Editorial Polish at Institutional Scale" alignment="left">
-            Stop settling for "archival recordings." We bridge the gap between a live performance and the cinematic standards of CTV. By applying a consistent editorial eye to every broadcast, including seasonal showcases and artist spotlights, we ensure your digital identity carries the same weight as your physical architecture.
+          <ContentBlock title={t('creative_block1_title')} alignment="left">
+            {t('creative_block1_desc')}
           </ContentBlock>
 
-          <ContentBlock title="The 'Participatory' Bridge" alignment="right">
-            Digital natives don't want to watch; they want to inhabit. We deploy interactive formats that allow in-person and digital audiences to co-create the moment. This turns a transient one-night rental into a "Lean-Forward" Community of lifelong patrons who value access over mere observation.
+          <ContentBlock title={t('creative_block2_title')} alignment="right">
+            {t('creative_block2_desc')}
           </ContentBlock>
 
-          <ContentBlock title="Professional Visual Consistency" alignment="left">
-            Your venue becomes a Broadcast-Ready Destination. By offering visiting performers a turnkey, high-fidelity ecosystem, you move from being a simple stage provider to a high-value co-producer. You provide the storytelling coherence that top-tier touring talent now expects.
+          <ContentBlock title={t('creative_block3_title')} alignment="left">
+            {t('creative_block3_desc')}
           </ContentBlock>
 
-          <ContentBlock title="Automated Asset Maturation" alignment="right">
-            Our platform does not simply record; it curates. As the curtain falls, the system automatically refines the stream into a high-quality, correctly formatted VOD Asset. Your archive becomes a living, monetizable library, ready for your own premium tiers or our global distribution syndicate.
+          <ContentBlock title={t('creative_block4_title')} alignment="right">
+            {t('creative_block4_desc')}
           </ContentBlock>
         </div>
 
@@ -90,22 +90,22 @@ export default function Creative() {
             className="w-full py-32 mt-24 bg-black/75 backdrop-blur-xl border-y border-cyan-400/20"
         >
             <div className="container mx-auto px-4 text-center">
-                <h2 className="text-4xl font-bold mb-12 uppercase tracking-widest">Creative Structure for Every Vision</h2>
+                <h2 className="text-4xl font-bold mb-12 uppercase tracking-widest">{t('creative_structure_title')}</h2>
                 <p className="text-xl md:text-2xl font-light leading-relaxed max-w-4xl mx-auto mb-12">
-                    We help you move beyond simply hosting events and empower you to become an active curator of your digital presence.
+                    {t('creative_structure_desc')}
                 </p>
                 <div className="grid md:grid-cols-3 gap-8">
                     <div>
-                        <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">Series Architecture</h3>
-                        <p className="text-lg text-neutral-300">Turn disparate visiting acts into cohesive digital seasons that build long-term anticipation.</p>
+                        <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('creative_series_title')}</h3>
+                        <p className="text-lg text-neutral-300">{t('creative_series_desc')}</p>
                     </div>
                     <div>
-                        <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">Hybrid Synchronicity</h3>
-                        <p className="text-lg text-neutral-300">Design formats where the digital interaction enhances, rather than distracts from, the physical performance.</p>
+                        <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('creative_hybrid_title')}</h3>
+                        <p className="text-lg text-neutral-300">{t('creative_hybrid_desc')}</p>
                     </div>
                     <div>
-                        <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">Legacy Building</h3>
-                        <p className="text-lg text-neutral-300">Every table read, post-show Q&A, and live performance is captured and polished, turning "one-time events" into a permanent digital estate.</p>
+                        <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('creative_legacy_title')}</h3>
+                        <p className="text-lg text-neutral-300">{t('creative_legacy_desc')}</p>
                     </div>
                 </div>
             </div>
