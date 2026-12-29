@@ -1,10 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "@fontsource/monaspace-neon";
 @import "@fontsource/monaspace-neon/400.css";
 @import "@fontsource/monaspace-neon/700.css";
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap');
 
 @custom-variant dark (&:is(.dark *));
 
@@ -32,266 +29,114 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
+  --font-display: "Syne", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Monaspace Neon", ui-monospace, SFMono-Regular, monospace;
 }
 
-:root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
-}
-
+:root,
 .dark {
-  /* LilaMaya brand colors: deep blues, black, forest greens, brilliant yellow highlights */
-  --primary: #f4af1b; /* Brilliant yellow */
-  --primary-foreground: oklch(0.10 0.08 250);
-  --sidebar-primary: oklch(0.35 0.10 160); /* Forest green */
-  --sidebar-primary-foreground: oklch(0.95 0.01 90);
-  --background: #00154f; /* Deep navy blue background */
-  --foreground: oklch(0.98 0.01 90); /* Bright white */
-  --card: oklch(0.18 0.08 250);
-  --card-foreground: oklch(0.98 0.01 90);
-  --popover: oklch(0.18 0.08 250);
-  --popover-foreground: oklch(0.98 0.01 90);
-  --secondary: oklch(0.35 0.10 160); /* Forest green */
-  --secondary-foreground: oklch(0.98 0.01 90);
-  --muted: oklch(0.25 0.06 250);
-  --muted-foreground: oklch(0.65 0.04 250);
-  --accent: oklch(0.85 0.20 100); /* Brilliant yellow */
-  --accent-foreground: oklch(0.10 0.08 250);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.30 0.08 250);
-  --input: oklch(0.30 0.08 250);
-  --ring: oklch(0.85 0.20 100);
-  --chart-1: oklch(0.50 0.15 250);
-  --chart-2: oklch(0.40 0.12 160);
-  --chart-3: oklch(0.60 0.10 95);
-  --chart-4: oklch(0.30 0.08 250);
-  --chart-5: oklch(0.85 0.20 100);
-  --sidebar: oklch(0.15 0.08 250);
-  --sidebar-foreground: oklch(0.98 0.01 90);
-  --sidebar-accent: oklch(0.25 0.08 250);
-  --sidebar-accent-foreground: oklch(0.98 0.01 90);
-  --sidebar-border: oklch(0.30 0.08 250);
-  --sidebar-ring: oklch(0.85 0.20 100);
+  --radius: 0.5rem;
+  --background: #0b0d10;
+  --foreground: #f4f1ea;
+  --card: #12151b;
+  --card-foreground: #f4f1ea;
+  --popover: #141820;
+  --popover-foreground: #f4f1ea;
+  --primary: #e5a93c;
+  --primary-foreground: #0b0d10;
+  --secondary: #191e27;
+  --secondary-foreground: #e5e1d8;
+  --muted: #171b22;
+  --muted-foreground: #9ca3af;
+  --accent: #e5a93c;
+  --accent-foreground: #0b0d10;
+  --destructive: #d94b4b;
+  --destructive-foreground: #ffffff;
+  --border: rgba(244, 241, 234, 0.1);
+  --input: rgba(244, 241, 234, 0.14);
+  --ring: #e5a93c;
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border;
   }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0d10;
+    color: #f4f1ea;
+  }
+
   body {
-    @apply bg-background text-foreground;
-    font-family: 'Roboto', sans-serif;
+    background-color: #0b0d10;
+    color: #f4f1ea;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
   }
-  
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Monaspace Neon', 'Courier New', monospace;
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
   }
-  
-  nav, nav * {
-    font-family: 'Monaspace Neon', 'Courier New', monospace;
-  }
-  
-  button, [role="button"], [type="button"], [type="submit"], [type="reset"] {
-    font-family: 'Monaspace Neon', 'Courier New', monospace;
-  }
-  
-  select, option {
-    font-family: 'Monaspace Neon', 'Courier New', monospace;
-  }
-  
-  /* Call-to-action elements */
-  a[class*="bg-yellow"], a[class*="bg-blue"], .cta, [class*="cta-"] {
-    font-family: 'Monaspace Neon', 'Courier New', monospace;
-  }
+
   button:not(:disabled),
-  [role="button"]:not([aria-disabled="true"]),
-  [type="button"]:not(:disabled),
-  [type="submit"]:not(:disabled),
-  [type="reset"]:not(:disabled),
   a[href],
-  select:not(:disabled),
-  input[type="checkbox"]:not(:disabled),
-  input[type="radio"]:not(:disabled) {
-    @apply cursor-pointer;
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e5a93c;
+    outline-offset: 2px;
   }
 }
 
 @layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
   .container {
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
-    padding-right: 1rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
   }
 
   @media (min-width: 640px) {
     .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
-      padding-right: 1.5rem;
+      padding-left: 1.75rem;
+      padding-right: 1.75rem;
     }
   }
 
   @media (min-width: 1024px) {
     .container {
-      padding-left: 2rem; /* 32px - desktop padding */
-      padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
+      padding-left: 2.5rem;
+      padding-right: 2.5rem;
+      max-width: 1240px;
     }
   }
-}
 
-/* Fade-in animations for service boxes */
-@keyframes fadeInRight {
-  from {
-    opacity: 0;
-    transform: translateX(40px);
+  .stage-surface {
+    background:
+      radial-gradient(ellipse 70% 45% at 50% -10%, rgba(229, 169, 60, 0.08), transparent 70%),
+      linear-gradient(180deg, #0b0d10 0%, #0e1116 100%);
   }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
 
-@keyframes fadeInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-40px);
+  .editorial-panel {
+    background: linear-gradient(180deg, rgba(22, 26, 34, 0.92) 0%, rgba(15, 18, 24, 0.96) 100%);
+    border: 1px solid rgba(244, 241, 234, 0.09);
   }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
 
-.animate-fade-in-right {
-  animation: fadeInRight 0.8s ease-out;
-}
-
-.animate-fade-in-left {
-  animation: fadeInLeft 0.8s ease-out;
-}
-
-
-/* Mobile-specific fixes for hero section */
-@media (max-width: 1023px) {
-  /* Ensure text doesn't overflow on mobile */
-  h1, h2, h3, h4, h5, h6 {
-    overflow-wrap: break-word;
-    word-wrap: break-word;
-    hyphens: auto;
-  }
-  
-  /* Prevent horizontal scrolling */
-  body {
-    overflow-x: hidden;
-  }
-  
-  /* Ensure container doesn't cause overflow */
-  .container {
-    max-width: 100%;
-  }
-}
-
-/* Enhanced mobile typography - prevent word breaking on small screens */
-@media (max-width: 639px) {
-  /* Reduce large heading sizes on mobile to prevent word breaks */
-  h2.text-5xl,
-  h2[class*="text-5xl"] {
-    font-size: 2.25rem !important; /* 36px instead of 48px */
-    line-height: 2.5rem !important;
-  }
-  
-  h2.text-6xl,
-  h2[class*="text-6xl"] {
-    font-size: 2.5rem !important; /* 40px instead of 60px */
-    line-height: 2.75rem !important;
-  }
-  
-  h3.text-3xl,
-  h3[class*="text-3xl"] {
-    font-size: 1.5rem !important; /* 24px instead of 30px */
-    line-height: 2rem !important;
-  }
-  
-  h3.text-4xl,
-  h3[class*="text-4xl"] {
-    font-size: 1.75rem !important; /* 28px instead of 36px */
-    line-height: 2.25rem !important;
-  }
-  
-  /* Better word breaking for all headings on mobile */
-  h1, h2, h3, h4, h5, h6 {
-    word-break: normal;
-    overflow-wrap: break-word;
-    hyphens: manual;
-    -webkit-hyphens: manual;
-    -moz-hyphens: manual;
-  }
-}
-
-/* Fix for gradient text on mobile Safari */
-@supports (-webkit-background-clip: text) {
-  .bg-clip-text {
-    -webkit-background-clip: text;
-    background-clip: text;
+  .kicker-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #e5a93c;
   }
 }

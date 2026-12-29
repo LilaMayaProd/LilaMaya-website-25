@@ -5,7 +5,12 @@ export default function CalEmbed() {
   useEffect(() => {
     (async function () {
       const cal = await getCalApi({ namespace: "discover-lilamaya" });
-      cal("ui", { hideEventTypeDetails: false, layout: "month_view" });
+      cal("ui", {
+        theme: "dark",
+        styles: { branding: { brandColor: "#E5A93C" } },
+        hideEventTypeDetails: false,
+        layout: "month_view",
+      });
     })();
   }, []);
 
@@ -14,8 +19,8 @@ export default function CalEmbed() {
       namespace="discover-lilamaya"
       calLink="lilamaya/discover-lilamaya"
       calOrigin="https://cal.eu"
-      style={{ width: "100%", height: "100%", overflow: "scroll" }}
-      config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true" }}
+      style={{ width: "100%", height: "100%", overflow: "auto" }}
+      config={{ layout: "month_view", useSlotsViewOnSmallScreen: "true", theme: "dark" }}
     />
   );
 }

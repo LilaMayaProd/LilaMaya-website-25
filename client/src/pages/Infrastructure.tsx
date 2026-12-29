@@ -1,110 +1,119 @@
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
-import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { ElementRef, useRef } from "react";
-
-// Reusable animated section component
-const AnimatedSection = ({ children, className = "" }) => {
-  const ref = useRef<ElementRef<"section">>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-
-  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
-  const y = useTransform(scrollYProgress, [0, 0.2], [50, 0]);
-
-  return (
-    <motion.section
-      ref={ref}
-      style={{ opacity, y }}
-      className={`relative z-10 w-full py-24 bg-black/30 backdrop-blur-xl border-y border-cyan-400/20 ${className}`}
-    >
-      <div className="container mx-auto px-4">
-        {children}
-      </div>
-    </motion.section>
-  );
-};
+import { Camera, Cpu, Radio, Sliders } from "lucide-react";
+import { usePageMeta } from "@/hooks/usePageMeta";
+import CtaBand from "@/components/CtaBand";
 
 export default function Infrastructure() {
   const { t } = useTranslation();
 
+  usePageMeta({
+    title: t("meta_tech_title"),
+    description: t("meta_tech_desc"),
+  });
+
+  const features = [
+    {
+      icon: Camera,
+      title: t("tech_f1_title"),
+      desc: t("tech_f1_desc"),
+    },
+    {
+      icon: Cpu,
+      title: t("tech_f2_title"),
+      desc: t("tech_f2_desc"),
+    },
+    {
+      icon: Radio,
+      title: t("tech_f3_title"),
+      desc: t("tech_f3_desc"),
+    },
+    {
+      icon: Sliders,
+      title: t("tech_f4_title"),
+      desc: t("tech_f4_desc"),
+    },
+  ];
+
   return (
-    <div className="min-h-screen bg-[#0a0a2e] text-white font-sans">
-      <Navigation />
-
-      {/* Fixed background for the entire page */}
-      <div className="fixed inset-0 w-full h-full z-0">
-        <AnimatedHeroBackground />
-      </div>
-
-      {/* Hero Section */}
-      <div className="h-screen w-full relative flex flex-col justify-center items-center text-center p-4">
-        <div className="relative z-10 space-y-6 max-w-4xl">
-          <h1 className="text-5xl md:text-7xl font-bold tracking-tighter uppercase font-mono">
-            {t('infra_hero_title')}
-          </h1>
-          <h2 className="text-2xl md:text-3xl font-light text-cyan-300 tracking-wide">
-            {t('infra_hero_subtitle')}
-          </h2>
-        </div>
-      </div>
-
-      {/* Main Content */}
-      <main className="relative z-10 flex flex-col gap-32">
-
-        <AnimatedSection>
-          <div className="text-center max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('infra_architecture_title')}</h2>
-            <p className="text-xl md:text-2xl font-light leading-relaxed">
-              {t('infra_architecture_desc')}
+    <main className="stage-surface">
+      {/* Header */}
+      <section className="py-16 sm:py-24 border-b border-white/[0.08]">
+        <div className="container space-y-10">
+          <div className="max-w-3xl space-y-5">
+            <p className="kicker-label">{t("tech_kicker")}</p>
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-[#F4F1EA] leading-[1.08]">
+              {t("tech_hero_title")}
+            </h1>
+            <p className="text-base sm:text-lg text-[#B5BAC4] leading-relaxed">
+              {t("tech_hero_subtitle")}
             </p>
           </div>
-        </AnimatedSection>
 
-        <AnimatedSection>
-          <div className="grid md:grid-cols-2 gap-12 text-left">
-            {/* Feature 1 */}
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} viewport={{ once: true }}>
-              <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('infra_feature1_title')}</h3>
-              <p className="text-lg text-neutral-300">{t('infra_feature1_desc')}</p>
-            </motion.div>
+          <figure className="space-y-3">
+            <div className="overflow-hidden rounded-xl border border-white/10 bg-[#12151B]">
+              <img
+                src="/images/studio-rig.jpg"
+                alt="Venue control desk with quad-view 4K monitor and wall-mounted PTZ camera overlooking stage"
+                className="w-full h-auto max-h-[540px] object-cover"
+              />
+            </div>
+            <figcaption className="font-mono text-xs text-[#8E96A4]">
+              {t("tech_image_caption")}
+            </figcaption>
+          </figure>
+        </div>
+      </section>
 
-            {/* Feature 2 */}
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} viewport={{ once: true }}>
-              <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('infra_feature2_title')}</h3>
-              <p className="text-lg text-neutral-300">{t('infra_feature2_desc')}</p>
-            </motion.div>
+      {/* Core Specs */}
+      <section className="py-16 md:py-24 border-b border-white/[0.08]">
+        <div className="container space-y-12">
+          <h2 className="text-2xl sm:text-4xl font-bold text-[#F4F1EA]">
+            {t("tech_specs_title")}
+          </h2>
 
-            {/* Feature 3 */}
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }} viewport={{ once: true }}>
-              <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('infra_feature3_title')}</h3>
-              <p className="text-lg text-neutral-300">{t('infra_feature3_desc')}</p>
-            </motion.div>
-
-            {/* Feature 4 */}
-            <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.4 }} viewport={{ once: true }}>
-              <h3 className="text-2xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{t('infra_feature4_title')}</h3>
-              <p className="text-lg text-neutral-300">{t('infra_feature4_desc')}</p>
-            </motion.div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            {features.map((item) => {
+              const Icon = item.icon;
+              return (
+                <article
+                  key={item.title}
+                  className="editorial-panel rounded-xl p-7 sm:p-8 space-y-4"
+                >
+                  <div className="w-10 h-10 rounded-lg bg-[#E5A93C]/10 border border-[#E5A93C]/25 flex items-center justify-center text-[#E5A93C]">
+                    <Icon size={20} />
+                  </div>
+                  <h3 className="text-xl font-bold text-[#F4F1EA]">{item.title}</h3>
+                  <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                    {item.desc}
+                  </p>
+                </article>
+              );
+            })}
           </div>
-        </AnimatedSection>
+        </div>
+      </section>
 
-        <AnimatedSection>
-          <div className="text-center">
-            <h2 className="text-3xl font-bold text-white mb-6">{t('infra_cta_title')}</h2>
-            <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">{t('infra_cta_desc')}</p>
-            <a href="/contact?subject=White Paper Request" className="inline-block bg-cyan-400 text-black px-12 py-4 text-lg font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105">
-              {t('infra_cta_button')}
-            </a>
+      {/* Existing Gear Compatibility */}
+      <section className="py-16 md:py-20 border-b border-white/[0.08] bg-[#0F1218]">
+        <div className="container">
+          <div className="max-w-3xl space-y-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#F4F1EA]">
+              {t("tech_add_title")}
+            </h2>
+            <p className="text-base sm:text-lg text-[#B5BAC4] leading-relaxed">
+              {t("tech_add_desc")}
+            </p>
           </div>
-        </AnimatedSection>
+        </div>
+      </section>
 
-        <Footer />
-      </main>
-    </div>
+      <CtaBand
+        title={t("tech_cta_title")}
+        description={t("tech_cta_desc")}
+        buttonLabel={t("tech_cta_button")}
+        href="/contact?topic=tech"
+        eventSource="infrastructure_cta"
+      />
+    </main>
   );
 }
