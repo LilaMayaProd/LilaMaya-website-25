@@ -1,57 +1,66 @@
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
-import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
+import { usePageMeta } from "@/hooks/usePageMeta";
 
 export default function Legal() {
   const { t } = useTranslation();
 
+  usePageMeta({
+    title: t("meta_legal_title"),
+    description: t("meta_legal_desc"),
+  });
+
   return (
-    <div className="min-h-screen bg-[#0a0a2e] text-white font-sans">
-      <Navigation />
-
-      <div className="fixed inset-0 w-full h-full z-0">
-        <AnimatedHeroBackground />
-      </div>
-
-      <main className="relative z-10 w-full overflow-hidden">
-        <div className="container mx-auto px-4 py-32">
-          <h1 className="text-5xl md:text-6xl font-bold text-center mb-16 tracking-tighter uppercase font-mono">
-            {t("legal_title")}
-          </h1>
-
-          <div className="max-w-4xl mx-auto space-y-12">
-            <div className="bg-[#0a0a2e]/70 border border-cyan-400/20 rounded-xl p-8 backdrop-blur-md">
-              <h2 className="text-2xl font-bold text-cyan-300 mb-4 uppercase tracking-wider">{t("legal_publisher_title")}</h2>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_owner_name")}</p>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_owner_description")}</p>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_email")}</p>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_address")}</p>
+    <main className="stage-surface">
+      <section className="py-16 sm:py-24">
+        <div className="container">
+          <div className="max-w-3xl space-y-10">
+            <div className="space-y-4">
+              <p className="kicker-label">{t("legal_kicker")}</p>
+              <h1 className="text-3xl sm:text-5xl font-bold text-[#F4F1EA]">
+                {t("legal_title")}
+              </h1>
             </div>
 
-            <div className="bg-[#0a0a2e]/70 border border-cyan-400/20 rounded-xl p-8 backdrop-blur-md">
-              <h2 className="text-2xl font-bold text-cyan-300 mb-4 uppercase tracking-wider">{t("legal_hosting_title")}</h2>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_hosting_name")}</p>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_hosting_address")}</p>
-            </div>
+            <div className="space-y-6">
+              <article className="editorial-panel rounded-xl p-6 sm:p-8 space-y-2.5">
+                <h2 className="text-lg font-bold text-[#E5A93C]">{t("legal_pub_title")}</h2>
+                <p className="text-sm sm:text-base text-[#D4D0C8] leading-relaxed">
+                  {t("legal_pub_owner")}
+                </p>
+                <p className="text-sm sm:text-base text-[#B5BAC4]">{t("legal_pub_email")}</p>
+                <p className="text-sm text-[#8E96A4]">{t("legal_pub_address")}</p>
+              </article>
 
-            <div className="bg-[#0a0a2e]/70 border border-cyan-400/20 rounded-xl p-8 backdrop-blur-md">
-              <p className="text-neutral-400 italic leading-relaxed">{t("legal_initiative_note")}</p>
-            </div>
+              <article className="editorial-panel rounded-xl p-6 sm:p-8 space-y-2.5">
+                <h2 className="text-lg font-bold text-[#E5A93C]">{t("legal_host_title")}</h2>
+                <p className="text-sm sm:text-base text-[#D4D0C8]">{t("legal_host_name")}</p>
+                <p className="text-sm text-[#B5BAC4]">{t("legal_host_address")}</p>
+              </article>
 
-            <div className="bg-[#0a0a2e]/70 border border-cyan-400/20 rounded-xl p-8 backdrop-blur-md">
-              <h2 className="text-2xl font-bold text-cyan-300 mb-4 uppercase tracking-wider">{t("legal_intellectual_title")}</h2>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_intellectual_content")}</p>
-            </div>
+              <article className="editorial-panel rounded-xl p-6 sm:p-8 space-y-2.5">
+                <h2 className="text-lg font-bold text-[#E5A93C]">{t("legal_ip_title")}</h2>
+                <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                  {t("legal_ip_body")}
+                </p>
+              </article>
 
-            <div className="bg-[#0a0a2e]/70 border border-cyan-400/20 rounded-xl p-8 backdrop-blur-md">
-              <h2 className="text-2xl font-bold text-cyan-300 mb-4 uppercase tracking-wider">{t("legal_data_title")}</h2>
-              <p className="text-neutral-300 leading-relaxed">{t("legal_data_content")}</p>
+              <article className="editorial-panel rounded-xl p-6 sm:p-8 space-y-2.5">
+                <h2 className="text-lg font-bold text-[#E5A93C]">{t("legal_privacy_title")}</h2>
+                <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                  {t("legal_privacy_body")}
+                </p>
+              </article>
+
+              <article className="editorial-panel rounded-xl p-6 sm:p-8 space-y-2.5">
+                <h2 className="text-lg font-bold text-[#E5A93C]">{t("legal_analytics_title")}</h2>
+                <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                  {t("legal_analytics_body")}
+                </p>
+              </article>
             </div>
           </div>
         </div>
-        <Footer />
-      </main>
-    </div>
+      </section>
+    </main>
   );
 }

@@ -1,117 +1,89 @@
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
-import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
-import { motion } from "framer-motion";
-
-// Reusable animated card component for this page's specific layout
-const ValueCard = ({ title, children, index }: { title: string; children: React.ReactNode; index: number }) => {
-  const variants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut", delay: index * 0.15 } },
-  };
-
-  return (
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 0.5 }}
-      variants={variants}
-      className="w-full max-w-4xl mx-auto p-8 space-y-4 bg-[#0a0a2e]/80 border border-cyan-400/20 rounded-lg backdrop-blur-md shadow-2xl shadow-black/50"
-    >
-      <h3 className="text-3xl font-bold uppercase tracking-widest text-cyan-300 mb-4">{title}</h3>
-      <div className="text-lg text-neutral-300 leading-relaxed space-y-4">{children}</div>
-    </motion.div>
-  );
-};
+import { ShieldCheck } from "lucide-react";
+import { usePageMeta } from "@/hooks/usePageMeta";
+import CtaBand from "@/components/CtaBand";
 
 export default function Monetisation() {
   const { t } = useTranslation();
 
+  usePageMeta({
+    title: t("meta_monetisation_title"),
+    description: t("meta_monetisation_desc"),
+  });
+
+  const layers = [
+    { tag: t("mon_layer1_tag"), title: t("mon_layer1_title"), desc: t("mon_layer1_desc") },
+    { tag: t("mon_layer2_tag"), title: t("mon_layer2_title"), desc: t("mon_layer2_desc") },
+    { tag: t("mon_layer3_tag"), title: t("mon_layer3_title"), desc: t("mon_layer3_desc") },
+    { tag: t("mon_layer4_tag"), title: t("mon_layer4_title"), desc: t("mon_layer4_desc") },
+  ];
+
   return (
-    <div className="min-h-screen bg-[#0a0a2e] text-white font-sans">
-      <Navigation />
-
-      {/* Fixed background for the entire page */}
-      <div className="fixed inset-0 w-full h-full z-0">
-        <AnimatedHeroBackground />
-      </div>
-
-      {/* Hero Section */}
-      <div className="h-screen w-full relative flex flex-col justify-center items-center text-center p-4">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="relative z-10 space-y-6 max-w-5xl"
-        >
-          <h1 className="text-5xl md:text-7xl font-bold tracking-tighter uppercase font-mono">
-            {t('monetisation_hero_title')}
-          </h1>
-          <h2 className="text-2xl md:text-3xl font-light text-cyan-300 tracking-wide">
-            {t('monetisation_hero_subtitle')}
-          </h2>
-        </motion.div>
-      </div>
-
-      {/* Main Content with Cascading Cards */}
-      <main className="relative z-10 w-full overflow-hidden">
-        <div className="container mx-auto px-4 flex flex-col items-center gap-16 md:gap-24">
-          
-          <ValueCard title={t('monetisation_card1_title')} index={0}>
-            <p>{t('monetisation_card1_p1')}</p>
-            <p>{t('monetisation_card1_p2')}</p>
-          </ValueCard>
-
-          <ValueCard title={t('monetisation_card2_title')} index={1}>
-            <p>{t('monetisation_card2_p1')}</p>
-            <p>{t('monetisation_card2_p2')}</p>
-          </ValueCard>
-
-          <ValueCard title={t('monetisation_card3_title')} index={2}>
-            <p>{t('monetisation_card3_p1')}</p>
-            <p>{t('monetisation_card3_p2')}</p>
-          </ValueCard>
-
-          <ValueCard title={t('monetisation_card4_title')} index={3}>
-            <p><b>{t('monetisation_card4_subtitle1')}</b> {t('monetisation_card4_p1')}</p>
-            <p><b>{t('monetisation_card4_subtitle2')}</b> {t('monetisation_card4_p2')}</p>
-            <p><b>{t('monetisation_card4_subtitle3')}</b> {t('monetisation_card4_p3')}</p>
-          </ValueCard>
-
+    <main className="stage-surface">
+      <section className="py-16 sm:py-24 border-b border-white/[0.08]">
+        <div className="container">
+          <div className="max-w-3xl space-y-5">
+            <p className="kicker-label">{t("mon_kicker")}</p>
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-[#F4F1EA] leading-[1.08] break-words">
+              {t("mon_hero_title")}
+            </h1>
+            <p className="text-base sm:text-lg text-[#B5BAC4] leading-relaxed">
+              {t("mon_hero_subtitle")}
+            </p>
+          </div>
         </div>
+      </section>
 
-        {/* Final Comparison Section */}
-        <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.8 }}
-            className="w-full py-32 mt-24"
-        >
-            <div className="container mx-auto px-4 text-center">
-                <h2 className="text-4xl font-bold mb-12 uppercase tracking-widest">{t('monetisation_comparison_title')}</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-0 border-2 border-cyan-700/50 font-mono text-lg max-w-4xl mx-auto">
-                    <div className="p-4 bg-black/50 text-center border-b-2 border-cyan-700/50">
-                        <h3 className="font-bold text-neutral-400">{t('monetisation_traditional_title')}</h3>
-                    </div>
-                    <div className="p-4 bg-cyan-900/30 text-center border-b-2 border-l-2 border-cyan-700/50">
-                        <h3 className="font-bold text-cyan-300">{t('monetisation_lilamaya_title')}</h3>
-                    </div>
-                    <div className="p-4 border-t-2 border-cyan-700/50 text-neutral-400 text-left">{t('monetisation_row1_traditional')}</div>
-                    <div className="p-4 border-t-2 border-l-2 border-cyan-700/50 text-cyan-300 text-left">{t('monetisation_row1_lilamaya')}</div>
-                    <div className="p-4 border-t-2 border-cyan-700/50 text-neutral-400 text-left">{t('monetisation_row2_traditional')}</div>
-                    <div className="p-4 border-t-2 border-l-2 border-cyan-700/50 text-cyan-300 text-left">{t('monetisation_row2_lilamaya')}</div>
-                    <div className="p-4 border-t-2 border-cyan-700/50 text-neutral-400 text-left">{t('monetisation_row3_traditional')}</div>
-                    <div className="p-4 border-t-2 border-l-2 border-cyan-700/50 text-cyan-300 text-left">{t('monetisation_row3_lilamaya')}</div>
-                    <div className="p-4 border-t-2 border-cyan-700/50 text-neutral-400 text-left">{t('monetisation_row4_traditional')}</div>
-                    <div className="p-4 border-t-2 border-l-2 border-cyan-700/50 text-cyan-300 text-left">{t('monetisation_row4_lilamaya')}</div>
-                </div>
+      {/* Four-Layer Realistic Revenue Stack */}
+      <section className="py-16 md:py-24 border-b border-white/[0.08]">
+        <div className="container">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            {layers.map((layer) => (
+              <article
+                key={layer.tag}
+                className="editorial-panel rounded-xl p-7 sm:p-9 space-y-4"
+              >
+                <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C]">
+                  {layer.tag}
+                </p>
+                <h2 className="text-xl sm:text-2xl font-bold text-[#F4F1EA]">
+                  {layer.title}
+                </h2>
+                <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                  {layer.desc}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Grounded Rights Workflows */}
+      <section className="py-16 md:py-20 border-b border-white/[0.08] bg-[#0F1218]">
+        <div className="container">
+          <div className="max-w-3xl flex flex-col sm:flex-row items-start gap-5">
+            <div className="w-11 h-11 rounded-lg bg-[#E5A93C]/10 border border-[#E5A93C]/25 flex items-center justify-center text-[#E5A93C] shrink-0">
+              <ShieldCheck size={22} />
             </div>
-        </motion.div>
+            <div className="space-y-3">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#F4F1EA]">
+                {t("mon_rights_title")}
+              </h2>
+              <p className="text-base text-[#B5BAC4] leading-relaxed">
+                {t("mon_rights_desc")}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <Footer />
-      </main>
-    </div>
+      <CtaBand
+        title={t("mon_cta_title")}
+        description={t("mon_cta_desc")}
+        buttonLabel={t("mon_cta_button")}
+        href="/contact?topic=models"
+        eventSource="monetisation_cta"
+      />
+    </main>
   );
 }

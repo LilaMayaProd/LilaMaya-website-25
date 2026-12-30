@@ -1,42 +1,97 @@
-import { useTranslation } from 'react-i18next';
-import { Link } from 'wouter';
+import { useTranslation } from "react-i18next";
+import { Link } from "wouter";
+import { ArrowRight } from "lucide-react";
+import { trackEvent } from "@/utils/analytics";
 
 export default function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer className="relative z-10 w-full py-12 bg-black/75 backdrop-blur-xl border-t border-cyan-400/20 mt-48">
-      <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-3 gap-8 text-center md:text-left">
-          {/* Left: Brand & Tagline */}
-          <div>
-            <h3 className="font-bold text-xl text-white mb-2">LilaMaya</h3>
-            <p className="text-neutral-400 text-sm">{t('hero_subtitle')}</p>
+    <footer className="border-t border-white/[0.08] bg-[#080A0D] mt-20">
+      <div className="container py-14 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8">
+          {/* Brand */}
+          <div className="md:col-span-5 space-y-4">
+            <Link href="/" className="inline-flex items-center gap-2.5 text-[#F4F1EA]">
+              <span
+                className="w-2.5 h-2.5 rounded-[2px] bg-[#E5A93C]"
+                aria-hidden="true"
+              />
+              <span className="font-[Syne] font-bold text-xl tracking-tight">LilaMaya</span>
+            </Link>
+            <p className="text-sm text-[#9CA3AF] leading-relaxed max-w-sm">
+              {t("footer_tagline")}
+            </p>
+            <p className="text-xs font-mono text-[#7A8291]">
+              info@lilamaya.org · {t("footer_location")}
+            </p>
           </div>
 
-          {/* Center: Quick Links */}
-          <div>
-            <h4 className="font-bold uppercase tracking-widest text-cyan-300 mb-4">Menu</h4>
-            <div className="flex flex-col gap-2 text-neutral-300">
-              <Link href="/" className="hover:text-white transition-colors">{t('nav_home')}</Link>
-              <Link href="/about" className="hover:text-white transition-colors">{t('nav_about')}</Link>
-              <Link href="/contact" className="hover:text-white transition-colors">{t('nav_contact')}</Link>
-            </div>
+          {/* Navigation */}
+          <div className="md:col-span-3 space-y-3">
+            <h2 className="font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C]">
+              {t("footer_nav_heading")}
+            </h2>
+            <ul className="space-y-2.5 text-sm text-[#C7C3BA]">
+              <li>
+                <Link href="/infrastructure" className="hover:text-[#F4F1EA] transition-colors">
+                  {t("nav_technology")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/creative" className="hover:text-[#F4F1EA] transition-colors">
+                  {t("nav_creative")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/monetisation" className="hover:text-[#F4F1EA] transition-colors">
+                  {t("nav_monetisation")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/process" className="hover:text-[#F4F1EA] transition-colors">
+                  {t("nav_process")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-[#F4F1EA] transition-colors">
+                  {t("nav_about")}
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-[#F4F1EA] transition-colors">
+                  {t("nav_contact")}
+                </Link>
+              </li>
+            </ul>
           </div>
 
-          {/* Right: Call to Action */}
-          <div className="text-center md:text-right">
-            <h4 className="font-bold uppercase tracking-widest text-cyan-300 mb-4">Take the Next Step</h4>
-            <a 
-              href="/contact" 
-              className="inline-block bg-cyan-400 text-black px-8 py-3 text-base font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105"
+          {/* Founding Venue CTA */}
+          <div className="md:col-span-4 space-y-4">
+            <h2 className="font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C]">
+              {t("footer_cta_heading")}
+            </h2>
+            <p className="text-sm text-[#9CA3AF] leading-relaxed">
+              {t("footer_cta_desc")}
+            </p>
+            <Link
+              href="/contact?topic=assessment"
+              onClick={() => trackEvent("footer_cta_click")}
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-[#E5A93C] text-[#0B0D10] text-sm font-semibold hover:bg-[#F2C15A] transition-colors text-center"
             >
-              {t('contact_cta_button')}
-            </a>
+              <span>{t("footer_cta_button")}</span>
+              <ArrowRight size={16} />
+            </Link>
           </div>
         </div>
-        <div className="border-t border-cyan-900/50 mt-8 pt-6 text-center text-xs text-neutral-500">
-          <p>&copy; {new Date().getFullYear()} LilaMaya. All Rights Reserved. | <Link href="/legal" className="hover:text-white">Legal Notice</Link></p>
+
+        <div className="border-t border-white/[0.08] mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#7A8291]">
+          <p>
+            &copy; {new Date().getFullYear()} LilaMaya. {t("footer_rights")}
+          </p>
+          <Link href="/legal" className="hover:text-[#F4F1EA] transition-colors">
+            {t("footer_legal")}
+          </Link>
         </div>
       </div>
     </footer>

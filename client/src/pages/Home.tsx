@@ -1,181 +1,333 @@
-import { useTranslation, Trans } from "react-i18next";
-import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
-import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { ElementRef, useRef, ReactNode } from "react";
-
-// Brutalist highlight component for key phrases - using Syne font (brutalist-inspired)
-const BrutalistHighlight = ({ children }: { children?: ReactNode }) => (
-  <span 
-    className="text-cyan-400 font-extrabold"
-    style={{ fontFamily: "'Syne', sans-serif", fontWeight: 800 }}
-  >
-    {children}
-  </span>
-);
-
-// Reusable animated section component
-interface AnimatedSectionProps {
-  children: ReactNode;
-  className?: string;
-}
-
-const AnimatedSection = ({ children, className = "" }: AnimatedSectionProps) => {
-  const ref = useRef<ElementRef<"section">>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-
-  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
-  const y = useTransform(scrollYProgress, [0, 0.2], [50, 0]);
-
-  return (
-    <motion.section
-      ref={ref}
-      style={{ opacity, y }}
-      className={`relative z-10 w-full py-24 bg-black/30 backdrop-blur-xl border-y border-cyan-400/20 ${className}`}
-    >
-      <div className="container mx-auto px-4">
-        {children}
-      </div>
-    </motion.section>
-  );
-};
+import { useTranslation } from "react-i18next";
+import { Link } from "wouter";
+import { ArrowRight, Check } from "lucide-react";
+import { usePageMeta } from "@/hooks/usePageMeta";
+import { trackEvent } from "@/utils/analytics";
+import CtaBand from "@/components/CtaBand";
 
 export default function Home() {
   const { t } = useTranslation();
-  const heroRef = useRef<ElementRef<"div">>(null);
 
-  const { scrollYProgress: heroScrollProgress } = useScroll({
-    target: heroRef,
-    offset: ["start start", "end start"],
+  usePageMeta({
+    title: t("meta_home_title"),
+    description: t("meta_home_desc"),
   });
-  const heroContentOpacity = useTransform(
-    heroScrollProgress,
-    [0, 0.5, 0.8],
-    [1, 1, 0]
-  );
+
+  const proofItems = [
+    { label: t("home_proof_1_label"), value: t("home_proof_1_value") },
+    { label: t("home_proof_2_label"), value: t("home_proof_2_value") },
+    { label: t("home_proof_3_label"), value: t("home_proof_3_value") },
+    { label: t("home_proof_4_label"), value: t("home_proof_4_value") },
+  ];
+
+  const models = [
+    {
+      tag: t("home_model1_tag"),
+      title: t("home_model1_title"),
+      desc: t("home_model1_desc"),
+      bullets: [t("home_model1_b1"), t("home_model1_b2"), t("home_model1_b3")],
+      highlighted: true,
+    },
+    {
+      tag: t("home_model2_tag"),
+      title: t("home_model2_title"),
+      desc: t("home_model2_desc"),
+      bullets: [t("home_model2_b1"), t("home_model2_b2"), t("home_model2_b3")],
+      highlighted: false,
+    },
+    {
+      tag: t("home_model3_tag"),
+      title: t("home_model3_title"),
+      desc: t("home_model3_desc"),
+      bullets: [t("home_model3_b1"), t("home_model3_b2"), t("home_model3_b3")],
+      highlighted: false,
+    },
+  ];
+
+  const comparisonRows = [1, 2, 3, 4, 5].map((i) => ({
+    label: t(`home_comp_r${i}_label`),
+    traditional: t(`home_comp_r${i}_trad`),
+    lilamaya: t(`home_comp_r${i}_lm`),
+  }));
 
   return (
-    <div className="min-h-screen bg-[#0a0a2e] text-white font-sans">
-      <Navigation />
+    <main className="stage-surface">
+      {/* Editorial Cinematic Hero */}
+      <section className="relative overflow-hidden border-b border-white/[0.08]">
+        <div className="absolute inset-0">
+          <img
+            src="/images/stage-hero.jpg"
+            alt="Live European concert hall stage with a discreet balcony-mounted 4K PTZ camera"
+            className="w-full h-full object-cover object-center opacity-50"
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(90deg, rgba(11,13,16,0.96) 0%, rgba(11,13,16,0.84) 55%, rgba(11,13,16,0.52) 100%)",
+            }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(11,13,16,0.2) 0%, rgba(11,13,16,0.85) 100%)",
+            }}
+          />
+        </div>
 
-      {/* Fixed background for the entire page */}
-      <div className="fixed inset-0 w-full h-full z-0">
-        <AnimatedHeroBackground />
-      </div>
-
-      {/* Hero Section */}
-      <div
-        ref={heroRef}
-        className="h-screen w-full relative flex flex-col justify-center items-center text-center p-4"
-      >
-        <motion.div
-          className="relative z-10 space-y-6"
-          style={{ opacity: heroContentOpacity }}
-        >
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter uppercase font-mono">
-            {t("hero_title")}
-          </h1>
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-light text-cyan-300 tracking-wide">
-            {t("hero_subtitle")}
-          </h2>
-          <a
-            href="/contact"
-            className="inline-block bg-cyan-400 text-black px-12 py-4 text-lg font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105"
-          >
-            {t("hero_cta")}
-          </a>
-        </motion.div>
-      </div>
-
-      {/* Main Content - Starts after the hero section */}
-      <main className="relative z-10 flex flex-col gap-48">
-
-        <AnimatedSection>
-          <p className="text-2xl md:text-3xl lg:text-4xl font-bold leading-relaxed text-center max-w-4xl mx-auto font-mono tracking-tight">
-            <Trans
-              i18nKey="core_philosophy_text"
-              components={{
-                highlight1: <BrutalistHighlight />,
-                highlight2: <BrutalistHighlight />,
-                highlight3: <BrutalistHighlight />,
-              }}
-            />
-          </p>
-        </AnimatedSection>
-
-        <AnimatedSection>
-          <div className="grid md:grid-cols-4 gap-8 text-center">
-            {[1, 2, 3, 4].map((item) => (
-              <motion.div
-                key={item}
-                className="border border-cyan-900/50 p-6 space-y-4"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: item * 0.1 }}
-                viewport={{ once: true }}
+        <div className="container relative z-10 py-20 sm:py-28 lg:py-32">
+          <div className="max-w-3xl space-y-6">
+            <p className="kicker-label">{t("home_kicker")}</p>
+            <h1 className="text-3xl sm:text-5xl lg:text-[3.75rem] font-bold text-[#F4F1EA] leading-[1.08]">
+              {t("home_hero_title")}
+            </h1>
+            <p className="text-base sm:text-lg lg:text-xl text-[#D4D0C8] leading-relaxed max-w-2xl">
+              {t("home_hero_subtitle")}
+            </p>
+            <div className="pt-2 flex flex-col sm:flex-row gap-3.5">
+              <Link
+                href="/contact?topic=assessment"
+                onClick={() => trackEvent("hero_primary_cta_click")}
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-md bg-[#E5A93C] text-[#0B0D10] font-semibold text-sm sm:text-base hover:bg-[#F2C15A] transition-colors"
               >
-                <div className="text-7xl font-thin text-cyan-400">{item}</div>
-                <h3 className="text-xl font-bold uppercase tracking-widest text-cyan-300 h-16 flex items-center justify-center">
-                  {t(`process_step${item}_title`)}
-                </h3>
-                <p className="text-base text-neutral-400">
-                  {t(`process_step${item}_desc`)}
+                <span>{t("home_cta_primary")}</span>
+                <ArrowRight size={18} />
+              </Link>
+              <a
+                href="#models"
+                className="inline-flex items-center justify-center px-6 py-3.5 rounded-md border border-white/15 bg-white/[0.04] text-[#F4F1EA] font-medium text-sm sm:text-base hover:bg-white/[0.08] transition-colors"
+              >
+                {t("home_cta_secondary")}
+              </a>
+            </div>
+            <p className="pt-4 font-mono text-xs text-[#9CA3AF]">
+              {t("home_hero_caption")}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Key Facts Strip */}
+      <section className="border-b border-white/[0.08] bg-[#0F1218]">
+        <div className="container py-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            {proofItems.map((item) => (
+              <div key={item.label} className="space-y-1">
+                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#8E96A4]">
+                  {item.label}
                 </p>
-              </motion.div>
+                <p className="text-base sm:text-lg font-semibold text-[#F4F1EA]">
+                  {item.value}
+                </p>
+              </div>
             ))}
           </div>
-        </AnimatedSection>
+        </div>
+      </section>
 
-        <AnimatedSection>
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="p-8 border border-cyan-400/30 bg-black/30">
-              <h3 className="text-3xl font-bold mb-4 text-cyan-300">{t("advantage_artistic_title")}</h3>
-              <p className="text-lg text-neutral-300">{t("advantage_artistic_desc")}</p>
-            </div>
-            <div className="p-8 border border-cyan-400/30 bg-black/30">
-              <h3 className="text-3xl font-bold mb-4 text-cyan-300">{t("advantage_technical_title")}</h3>
-              <p className="text-lg text-neutral-300">{t("advantage_technical_desc")}</p>
-            </div>
-            <div className="p-8 border border-cyan-400/30 bg-black/30">
-              <h3 className="text-3xl font-bold mb-4 text-cyan-300">{t("advantage_admin_title")}</h3>
-              <p className="text-lg text-neutral-300">{t("advantage_admin_desc")}</p>
-            </div>
+      {/* Problem Statement */}
+      <section className="py-16 md:py-24 border-b border-white/[0.08]">
+        <div className="container">
+          <div className="max-w-3xl space-y-5">
+            <p className="kicker-label">{t("home_problem_kicker")}</p>
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#F4F1EA] leading-tight">
+              {t("home_problem_title")}
+            </h2>
+            <p className="text-base sm:text-lg text-[#B5BAC4] leading-relaxed">
+              {t("home_problem_body")}
+            </p>
           </div>
-        </AnimatedSection>
+        </div>
+      </section>
 
-        <AnimatedSection>
-          <h2 className="text-4xl font-bold text-center mb-12 uppercase tracking-widest">
-            {t("comparison_table_title")}
-          </h2>
-          <div className="grid grid-cols-2 gap-0 border-2 border-cyan-700/50 font-mono text-lg max-w-5xl mx-auto">
-            <div className="p-4 bg-black/30 text-center border-b-2 border-cyan-700/50">
-              <h3 className="font-bold text-neutral-400">{t("comparison_traditional_title")}</h3>
-            </div>
-            <div className="p-4 bg-black/30 text-center border-b-2 border-l-2 border-cyan-700/50">
-              <h3 className="font-bold text-cyan-300">{t("comparison_lilamaya_title")}</h3>
-            </div>
-            {[1, 2, 3, 4, 5].map((i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0 }}
-                whileInView={{ opacity: 1 }}
-                transition={{ duration: 0.5, delay: i * 0.2 }}
-                viewport={{ once: true }}
-                className="contents"
+      {/* Two Venue Archetypes */}
+      <section className="py-16 md:py-24 border-b border-white/[0.08]">
+        <div className="container space-y-12">
+          <div className="max-w-2xl space-y-3">
+            <p className="kicker-label">{t("home_archetypes_kicker")}</p>
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#F4F1EA] leading-tight">
+              {t("home_archetypes_title")}
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+            <article className="editorial-panel rounded-xl p-7 sm:p-9 flex flex-col justify-between space-y-6">
+              <div className="space-y-4">
+                <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C]">
+                  {t("home_arch1_tag")}
+                </p>
+                <h3 className="text-xl sm:text-2xl font-bold text-[#F4F1EA]">
+                  {t("home_arch1_title")}
+                </h3>
+                <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                  {t("home_arch1_desc")}
+                </p>
+              </div>
+              <ul className="space-y-2.5 pt-4 border-t border-white/[0.08] text-sm text-[#DDD9D0]">
+                {[t("home_arch1_point1"), t("home_arch1_point2"), t("home_arch1_point3")].map(
+                  (pt) => (
+                    <li key={pt} className="flex items-start gap-2.5">
+                      <Check size={16} className="text-[#E5A93C] shrink-0 mt-0.5" />
+                      <span>{pt}</span>
+                    </li>
+                  )
+                )}
+              </ul>
+            </article>
+
+            <article className="editorial-panel rounded-xl p-7 sm:p-9 flex flex-col justify-between space-y-6">
+              <div className="space-y-4">
+                <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C]">
+                  {t("home_arch2_tag")}
+                </p>
+                <h3 className="text-xl sm:text-2xl font-bold text-[#F4F1EA]">
+                  {t("home_arch2_title")}
+                </h3>
+                <p className="text-sm sm:text-base text-[#B5BAC4] leading-relaxed">
+                  {t("home_arch2_desc")}
+                </p>
+              </div>
+              <ul className="space-y-2.5 pt-4 border-t border-white/[0.08] text-sm text-[#DDD9D0]">
+                {[t("home_arch2_point1"), t("home_arch2_point2"), t("home_arch2_point3")].map(
+                  (pt) => (
+                    <li key={pt} className="flex items-start gap-2.5">
+                      <Check size={16} className="text-[#E5A93C] shrink-0 mt-0.5" />
+                      <span>{pt}</span>
+                    </li>
+                  )
+                )}
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* Flexible Commercial Models */}
+      <section id="models" className="py-16 md:py-24 border-b border-white/[0.08]">
+        <div className="container space-y-12">
+          <div className="max-w-3xl space-y-3">
+            <p className="kicker-label">{t("home_models_kicker")}</p>
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#F4F1EA] leading-tight">
+              {t("home_models_title")}
+            </h2>
+            <p className="text-base sm:text-lg text-[#A8B0BC] leading-relaxed">
+              {t("home_models_subtitle")}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            {models.map((model) => (
+              <div
+                key={model.title}
+                className={`rounded-xl p-7 flex flex-col justify-between space-y-6 ${
+                  model.highlighted
+                    ? "bg-[#171C26] border border-[#E5A93C]/40"
+                    : "editorial-panel"
+                }`}
               >
-                <div className="p-4 border-t-2 border-cyan-700/50 text-neutral-400">{t(`comparison_row${i}_traditional`)}</div>
-                <div className="p-4 border-t-2 border-l-2 border-cyan-700/50 text-cyan-300">{t(`comparison_row${i}_lilamaya`)}</div>
-              </motion.div>
+                <div className="space-y-3">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#E5A93C]">
+                    {model.tag}
+                  </p>
+                  <h3 className="text-xl font-bold text-[#F4F1EA]">{model.title}</h3>
+                  <p className="text-sm text-[#B5BAC4] leading-relaxed">{model.desc}</p>
+                </div>
+                <ul className="space-y-2.5 pt-4 border-t border-white/[0.08] text-sm text-[#DDD9D0]">
+                  {model.bullets.map((bullet) => (
+                    <li key={bullet} className="flex items-start gap-2.5">
+                      <Check size={15} className="text-[#E5A93C] shrink-0 mt-0.5" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
-        </AnimatedSection>
+        </div>
+      </section>
 
-        <Footer />
-      </main>
-    </div>
+      {/* Old Way vs LilaMaya Comparison */}
+      <section className="py-16 md:py-24 border-b border-white/[0.08]">
+        <div className="container space-y-10">
+          <div className="max-w-2xl space-y-3">
+            <p className="kicker-label">{t("home_comparison_kicker")}</p>
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#F4F1EA] leading-tight">
+              {t("home_comparison_title")}
+            </h2>
+          </div>
+
+          {/* Desktop table */}
+          <div className="hidden md:block overflow-hidden rounded-xl border border-white/10 bg-[#11151C]">
+            <table className="w-full text-left border-collapse">
+              <thead>
+                <tr className="border-b border-white/10 bg-[#161B24]">
+                  <th className="py-4 px-6 font-mono text-xs uppercase tracking-[0.14em] text-[#8E96A4] w-1/5">
+                    &nbsp;
+                  </th>
+                  <th className="py-4 px-6 font-mono text-xs uppercase tracking-[0.14em] text-[#9CA3AF] w-2/5 border-l border-white/10">
+                    {t("home_comp_col_trad")}
+                  </th>
+                  <th className="py-4 px-6 font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C] w-2/5 border-l border-white/10">
+                    {t("home_comp_col_lm")}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {comparisonRows.map((row) => (
+                  <tr key={row.label} className="border-b border-white/[0.07] last:border-b-0">
+                    <td className="py-4 px-6 font-mono text-xs uppercase tracking-wider text-[#D4D0C8]">
+                      {row.label}
+                    </td>
+                    <td className="py-4 px-6 text-sm text-[#9CA3AF] border-l border-white/[0.07]">
+                      {row.traditional}
+                    </td>
+                    <td className="py-4 px-6 text-sm text-[#F4F1EA] font-medium border-l border-white/[0.07] bg-[#E5A93C]/[0.03]">
+                      {row.lilamaya}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          {/* Mobile paired cards (zero squished columns or unlabeled rows) */}
+          <div className="md:hidden space-y-4">
+            {comparisonRows.map((row) => (
+              <div
+                key={row.label}
+                className="editorial-panel rounded-xl p-5 space-y-3.5"
+              >
+                <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#E5A93C]">
+                  {row.label}
+                </p>
+                <div className="space-y-1">
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-[#8E96A4]">
+                    {t("home_comp_col_trad")}
+                  </p>
+                  <p className="text-sm text-[#9CA3AF]">{row.traditional}</p>
+                </div>
+                <div className="pt-3 border-t border-white/[0.08] space-y-1">
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-[#E5A93C]">
+                    {t("home_comp_col_lm")}
+                  </p>
+                  <p className="text-sm text-[#F4F1EA] font-medium">{row.lilamaya}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Founding Venue CTA */}
+      <CtaBand
+        kicker={t("home_founding_kicker")}
+        title={t("home_founding_title")}
+        description={t("home_founding_desc")}
+        buttonLabel={t("home_founding_cta")}
+        href="/contact?topic=assessment"
+        eventSource="home_founding"
+      />
+    </main>
   );
 }

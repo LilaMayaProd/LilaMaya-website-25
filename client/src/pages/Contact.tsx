@@ -1,168 +1,408 @@
+import { useState, useEffect, FormEvent, ChangeEvent } from "react";
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/Navigation";
-import Footer from "@/components/Footer";
-import AnimatedHeroBackground from "@/components/AnimatedHeroBackground";
+import { CheckCircle2, AlertCircle, Send, Mail } from "lucide-react";
 import CalEmbed from "@/components/CalEmbed";
-import { motion } from "framer-motion";
-import { useState } from "react";
+import { usePageMeta } from "@/hooks/usePageMeta";
+import { trackEvent } from "@/utils/analytics";
+
+const VALID_TOPICS = ["assessment", "tech", "models", "touring", "other"] as const;
+type TopicKey = (typeof VALID_TOPICS)[number];
+
+interface FormState {
+  name: string;
+  email: string;
+  organization: string;
+  city: string;
+  capacity: string;
+  topic: TopicKey;
+  message: string;
+  botcheck: string;
+}
+
+function getInitialTopic(): TopicKey {
+  if (typeof window === "undefined") return "assessment";
+  const params = new URLSearchParams(window.location.search);
+  const raw = (params.get("topic") || params.get("subject") || "").toLowerCase();
+  if ((VALID_TOPICS as readonly string[]).includes(raw)) {
+    return raw as TopicKey;
+  }
+  if (raw.includes("white") || raw.includes("tech")) return "tech";
+  if (raw.includes("model") || raw.includes("rev")) return "models";
+  if (raw.includes("tour")) return "touring";
+  return "assessment";
+}
 
 export default function Contact() {
-  const { t } = useTranslation();
-  const [formData, setFormData] = useState({
+  const { t, i18n } = useTranslation();
+
+  usePageMeta({
+    title: t("meta_contact_title"),
+    description: t("meta_contact_desc"),
+  });
+
+  const [formData, setFormData] = useState<FormState>({
     name: "",
     email: "",
     organization: "",
+    city: "",
+    capacity: "",
+    topic: getInitialTopic(),
     message: "",
+    botcheck: "",
   });
-  const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    // In a real app, this would send to a backend.
-    console.log("Form submitted:", formData);
-    setSubmitted(true);
-    setTimeout(() => {
-      setFormData({ name: "", email: "", organization: "", message: "" });
-      setSubmitted(false);
-    }, 4000);
+  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+
+  useEffect(() => {
+    setFormData((prev) => ({ ...prev, topic: getInitialTopic() }));
+  }, []);
+
+  const handleChange = (
+    e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
+  const buildMailtoHref = () => {
+    const subject = encodeURIComponent(
+      `[LilaMaya] ${formData.organization || formData.name || "Venue Inquiry"}`
+    );
+    const body = encodeURIComponent(
+      [
+        `Name: ${formData.name}`,
+        `Email: ${formData.email}`,
+        `Venue/Org: ${formData.organization}`,
+        `City/Country: ${formData.city}`,
+        `Capacity: ${formData.capacity}`,
+        `Topic: ${formData.topic}`,
+        "",
+        formData.message,
+      ].join("\n")
+    );
+    return `mailto:info@lilamaya.org?subject=${subject}&body=${body}`;
+  };
+
+  const handleSubmit = async (e: FormEvent) => {
+    e.preventDefault();
+    if (formData.botcheck) return;
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
+    if (!accessKey || accessKey === "your_web3forms_access_key_here") {
+      setStatus("error");
+      return;
+    }
+
+    setStatus("submitting");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `[LilaMaya Inquiry] ${formData.organization || formData.name} (${formData.capacity || "Venue"})`,
+          from_name: "LilaMaya Website",
+          replyto: formData.email,
+          name: formData.name,
+          email: formData.email,
+          organization: formData.organization,
+          city: formData.city,
+          capacity: formData.capacity,
+          topic: formData.topic,
+          language: i18n.language,
+          message: formData.message,
+          botcheck: false,
+        }),
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        setStatus("success");
+        trackEvent("contact_form_submitted", {
+          topic: formData.topic,
+          capacity: formData.capacity || "unspecified",
+          lang: i18n.language,
+        });
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
+  };
+
+  const resetForm = () => {
+    setFormData({
+      name: "",
+      email: "",
+      organization: "",
+      city: "",
+      capacity: "",
+      topic: "assessment",
+      message: "",
+      botcheck: "",
+    });
+    setStatus("idle");
   };
 
   return (
-    <div className="min-h-screen bg-[#0a0a2e] text-white font-sans">
-      <Navigation />
-
-      <div className="fixed inset-0 w-full h-full z-0">
-        <AnimatedHeroBackground />
-      </div>
-
-      <main className="relative z-10 w-full overflow-hidden">
-        <div className="container mx-auto px-4">
-
-          <motion.section 
-            initial={{ opacity: 0 }} 
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1.0 }}
-            className="py-48 text-center"
-          >
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tighter uppercase font-mono mb-4">
-              {t('contact_title')}
+    <main className="stage-surface">
+      {/* Header */}
+      <section className="py-16 sm:py-24 border-b border-white/[0.08]">
+        <div className="container">
+          <div className="max-w-3xl space-y-4">
+            <p className="kicker-label">{t("contact_kicker")}</p>
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-[#F4F1EA] leading-[1.08]">
+              {t("contact_title")}
             </h1>
-            <p className="text-xl md:text-2xl font-light text-cyan-300 max-w-3xl mx-auto">
-              {t('contact_subtitle')}
+            <p className="text-base sm:text-lg text-[#B5BAC4] leading-relaxed">
+              {t("contact_subtitle")}
             </p>
-          </motion.section>
+          </div>
+        </div>
+      </section>
 
-          {/* Cal.com Booking Section */}
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }} 
-            whileInView={{ opacity: 1, y: 0 }} 
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 1.0 }}
-            className="max-w-4xl mx-auto mb-16"
-          >
-            <h2 className="text-3xl font-bold text-cyan-300 mb-6 text-center">
-              {t('contact_schedule_title')}
+      {/* Cal.com Discovery Call */}
+      <section className="py-14 md:py-20 border-b border-white/[0.08]">
+        <div className="container space-y-8">
+          <div className="max-w-2xl space-y-2">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#F4F1EA]">
+              {t("contact_cal_title")}
             </h2>
-            <p className="text-lg text-neutral-300 mb-8 text-center">
-              {t('contact_schedule_description')}
+            <p className="text-sm sm:text-base text-[#A8B0BC] leading-relaxed">
+              {t("contact_cal_desc")}
             </p>
-            <div className="bg-[#0a0a2e]/80 border border-cyan-400/20 rounded-xl p-4 md:p-8 backdrop-blur-lg min-h-[600px]">
-              <CalEmbed />
-            </div>
-          </motion.div>
-
-          {/* Divider */}
-          <div className="max-w-3xl mx-auto my-16 flex items-center gap-4">
-            <div className="flex-1 h-px bg-cyan-400/30"></div>
-            <span className="text-cyan-300 text-lg font-medium">{t('contact_or_message')}</span>
-            <div className="flex-1 h-px bg-cyan-400/30"></div>
           </div>
 
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }} 
-            whileInView={{ opacity: 1, y: 0 }} 
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 1.0 }}
-            className="max-w-3xl mx-auto bg-[#0a0a2e]/80 border border-cyan-400/20 rounded-xl p-8 md:p-12 backdrop-blur-lg"
-          >
-            {submitted ? (
-              <div className="text-center py-12">
-                <h2 className="text-3xl font-bold text-cyan-300 mb-4">{t('contact_thank_you')}</h2>
-                <p className="text-lg text-neutral-300">{t('contact_message_sent')}</p>
-              </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-8">
-                <div>
-                  <label htmlFor="name" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_your_name')}</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-5 py-3 bg-cyan-950/50 border-2 border-cyan-400/30 rounded-lg text-white focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/50 transition-all duration-300"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="email" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_your_email')}</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-5 py-3 bg-cyan-950/50 border-2 border-cyan-400/30 rounded-lg text-white focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/50 transition-all duration-300"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="organization" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_organization')}</label>
-                  <input
-                    type="text"
-                    id="organization"
-                    name="organization"
-                    value={formData.organization}
-                    onChange={handleChange}
-                    className="w-full px-5 py-3 bg-cyan-950/50 border-2 border-cyan-400/30 rounded-lg text-white focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/50 transition-all duration-300"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="message" className="block text-lg font-medium text-cyan-300 mb-2">{t('contact_your_message')}</label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    rows={6}
-                    className="w-full px-5 py-3 bg-cyan-950/50 border-2 border-cyan-400/30 rounded-lg text-white focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/50 transition-all duration-300 resize-none"
-                  />
-                </div>
-                <div className="text-center pt-8">
-                  <p className="text-neutral-400 mb-6">{t('contact_email_note')} <a href="mailto:info@lilamaya.org" className="text-cyan-300 hover:text-white underline">info@lilamaya.org</a>.</p>
-                </div>
-                <div className="text-center pt-4">
+          <div className="editorial-panel rounded-xl p-3 sm:p-5 overflow-hidden">
+            <CalEmbed />
+          </div>
+        </div>
+      </section>
+
+      {/* Written Inquiry via Web3Forms */}
+      <section className="py-14 md:py-20">
+        <div className="container">
+          <div className="max-w-3xl mx-auto space-y-8">
+            <div className="flex items-center gap-4">
+              <div className="flex-1 h-px bg-white/10" />
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#8E96A4]">
+                {t("contact_or_divider")}
+              </span>
+              <div className="flex-1 h-px bg-white/10" />
+            </div>
+
+            <div className="editorial-panel rounded-xl p-6 sm:p-10 space-y-6">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#F4F1EA]">
+                {t("contact_form_title")}
+              </h2>
+
+              {status === "success" ? (
+                <div className="py-10 text-center space-y-4">
+                  <CheckCircle2 size={44} className="text-[#E5A93C] mx-auto" />
+                  <h3 className="text-2xl font-bold text-[#F4F1EA]">
+                    {t("contact_success_title")}
+                  </h3>
+                  <p className="text-base text-[#B5BAC4] max-w-md mx-auto">
+                    {t("contact_success_desc")}
+                  </p>
                   <button
-                    type="submit"
-                    className="inline-block bg-cyan-400 text-black px-12 py-4 text-lg font-bold uppercase hover:bg-white hover:text-black transition-colors tracking-widest transform hover:scale-105 rounded-lg"
+                    type="button"
+                    onClick={resetForm}
+                    className="mt-2 inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-white/15 text-sm font-medium text-[#F4F1EA] hover:bg-white/5 transition-colors"
                   >
-                    {t('contact_send_button')}
+                    {t("contact_send_another")}
                   </button>
                 </div>
-              </form>
-            )}
-          </motion.div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-5">
+                  {/* Honeypot field for Web3Forms spam filtering */}
+                  <input
+                    type="text"
+                    name="botcheck"
+                    value={formData.botcheck}
+                    onChange={handleChange}
+                    tabIndex={-1}
+                    autoComplete="off"
+                    className="hidden"
+                    aria-hidden="true"
+                  />
 
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div className="space-y-2">
+                      <label htmlFor="contact-name" className="block text-sm font-medium text-[#E5E1D8]">
+                        {t("contact_name")} *
+                      </label>
+                      <input
+                        id="contact-name"
+                        name="name"
+                        type="text"
+                        required
+                        value={formData.name}
+                        onChange={handleChange}
+                        placeholder={t("contact_name_placeholder")}
+                        className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] placeholder:text-[#6B7280] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors"
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <label htmlFor="contact-email" className="block text-sm font-medium text-[#E5E1D8]">
+                        {t("contact_email")} *
+                      </label>
+                      <input
+                        id="contact-email"
+                        name="email"
+                        type="email"
+                        required
+                        value={formData.email}
+                        onChange={handleChange}
+                        placeholder={t("contact_email_placeholder")}
+                        className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] placeholder:text-[#6B7280] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div className="space-y-2">
+                      <label htmlFor="contact-org" className="block text-sm font-medium text-[#E5E1D8]">
+                        {t("contact_org")} *
+                      </label>
+                      <input
+                        id="contact-org"
+                        name="organization"
+                        type="text"
+                        required
+                        value={formData.organization}
+                        onChange={handleChange}
+                        placeholder={t("contact_org_placeholder")}
+                        className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] placeholder:text-[#6B7280] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors"
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <label htmlFor="contact-city" className="block text-sm font-medium text-[#E5E1D8]">
+                        {t("contact_city")}
+                      </label>
+                      <input
+                        id="contact-city"
+                        name="city"
+                        type="text"
+                        value={formData.city}
+                        onChange={handleChange}
+                        placeholder={t("contact_city_placeholder")}
+                        className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] placeholder:text-[#6B7280] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div className="space-y-2">
+                      <label htmlFor="contact-capacity" className="block text-sm font-medium text-[#E5E1D8]">
+                        {t("contact_capacity")}
+                      </label>
+                      <select
+                        id="contact-capacity"
+                        name="capacity"
+                        value={formData.capacity}
+                        onChange={handleChange}
+                        className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors"
+                      >
+                        <option value="">{t("contact_cap_select")}</option>
+                        <option value="50-200">{t("contact_cap_50_200")}</option>
+                        <option value="200-500">{t("contact_cap_200_500")}</option>
+                        <option value="500-1000">{t("contact_cap_500_1000")}</option>
+                        <option value="other">{t("contact_cap_other")}</option>
+                      </select>
+                    </div>
+
+                    <div className="space-y-2">
+                      <label htmlFor="contact-topic" className="block text-sm font-medium text-[#E5E1D8]">
+                        {t("contact_topic")}
+                      </label>
+                      <select
+                        id="contact-topic"
+                        name="topic"
+                        value={formData.topic}
+                        onChange={handleChange}
+                        className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors"
+                      >
+                        <option value="assessment">{t("contact_topic_assessment")}</option>
+                        <option value="tech">{t("contact_topic_tech")}</option>
+                        <option value="models">{t("contact_topic_models")}</option>
+                        <option value="touring">{t("contact_topic_touring")}</option>
+                        <option value="other">{t("contact_topic_other")}</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div className="space-y-2">
+                    <label htmlFor="contact-message" className="block text-sm font-medium text-[#E5E1D8]">
+                      {t("contact_message")} *
+                    </label>
+                    <textarea
+                      id="contact-message"
+                      name="message"
+                      required
+                      rows={5}
+                      value={formData.message}
+                      onChange={handleChange}
+                      placeholder={t("contact_message_placeholder")}
+                      className="w-full px-4 py-3 rounded-md bg-[#0C0F14] border border-white/15 text-[#F4F1EA] placeholder:text-[#6B7280] text-sm focus:border-[#E5A93C] focus:outline-none transition-colors resize-y"
+                    />
+                  </div>
+
+                  {status === "error" && (
+                    <div
+                      role="alert"
+                      className="rounded-lg border border-[#D94B4B]/40 bg-[#D94B4B]/10 p-4 flex items-start gap-3 text-sm text-[#FCA5A5]"
+                    >
+                      <AlertCircle size={18} className="shrink-0 mt-0.5 text-[#D94B4B]" />
+                      <div className="space-y-2">
+                        <p>{t("contact_error_generic")}</p>
+                        <a
+                          href={buildMailtoHref()}
+                          className="inline-flex items-center gap-1.5 text-[#F4F1EA] underline hover:text-[#E5A93C]"
+                        >
+                          <Mail size={14} />
+                          <span>info@lilamaya.org</span>
+                        </a>
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="pt-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <p className="text-xs text-[#9CA3AF]">
+                      {t("contact_direct_note")}{" "}
+                      <a
+                        href="mailto:info@lilamaya.org"
+                        className="text-[#E5A93C] hover:underline"
+                      >
+                        info@lilamaya.org
+                      </a>
+                    </p>
+
+                    <button
+                      type="submit"
+                      disabled={status === "submitting"}
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-[#E5A93C] text-[#0B0D10] font-semibold text-sm hover:bg-[#F2C15A] disabled:opacity-60 transition-colors"
+                    >
+                      <Send size={15} />
+                      <span>
+                        {status === "submitting" ? t("contact_sending") : t("contact_send")}
+                      </span>
+                    </button>
+                  </div>
+                </form>
+              )}
+            </div>
+          </div>
         </div>
-        <div className="mt-48">
-          <Footer />
-        </div>
-      </main>
-    </div>
+      </section>
+    </main>
   );
 }
